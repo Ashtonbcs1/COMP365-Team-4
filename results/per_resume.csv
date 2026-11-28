@@ -1,0 +1,41 @@
+resume_id,mode,domain_proxy_p_at_3,ranked_ids,missed_skills
+R007,literal,1.0,J001|J002|J003,time management
+R008,literal,1.0,J001|J002|J003,sql|testing
+R009,literal,1.0,J002|J003|J004,javascript|testing
+R010,literal,1.0,J001|J002|J003,testing|time management
+R017,literal,1.0,J005|J006|J007,data visualization|sql|time management
+R018,literal,1.0,J005|J006|J007,
+R019,literal,1.0,J005|J006|J007,
+R020,literal,1.0,J006|J007|J008,sql|statistics|time management
+R027,literal,0.3333333333333333,J009|J001|J005,networking|security|time management
+R028,literal,0.6666666666666666,J001|J009|J011,networking|testing
+R029,literal,1.0,J009|J010|J011,security
+R030,literal,1.0,J010|J009|J011,time management
+R037,literal,0.3333333333333333,J005|J006|J016,time management
+R038,literal,0.0,J005|J006|J007,communication|sql
+R039,literal,1.0,J013|J015|J016,communication|project management
+R040,literal,1.0,J013|J014|J015,data visualization|sql|time management
+R047,literal,1.0,J019|J018|J020,time management
+R048,literal,1.0,J018|J017|J019,project management|thermodynamics
+R049,literal,1.0,J017|J018|J019,manufacturing|testing
+R050,literal,1.0,J018|J017|J019,time management
+R007,aliases,1.0,J001|J002|J003,time management
+R008,aliases,1.0,J001|J002|J003,
+R009,aliases,1.0,J004|J002|J003,
+R010,aliases,1.0,J001|J002|J003,time management
+R017,aliases,1.0,J005|J006|J007,time management
+R018,aliases,1.0,J005|J006|J007,
+R019,aliases,1.0,J005|J006|J007,
+R020,aliases,1.0,J006|J005|J007,time management
+R027,aliases,1.0,J009|J010|J011,time management
+R028,aliases,1.0,J009|J011|J012,
+R029,aliases,1.0,J009|J010|J011,
+R030,aliases,1.0,J010|J009|J011,time management
+R037,aliases,0.3333333333333333,J005|J006|J016,time management
+R038,aliases,0.3333333333333333,J005|J006|J013,
+R039,aliases,1.0,J013|J014|J015,
+R040,aliases,1.0,J016|J014|J015,time management
+R047,aliases,1.0,J019|J018|J020,time management
+R048,aliases,1.0,J018|J019|J017,
+R049,aliases,1.0,J017|J018|J019,
+R050,aliases,1.0,J018|J017|J019,time management

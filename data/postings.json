@@ -1,0 +1,282 @@
+[
+  {
+    "id": "J001",
+    "domain": "software",
+    "title": "Synthetic Software Internship 1",
+    "text": "Educational mock posting. Desired skills: python, java, git, sql, javascript. Student project experience welcome.",
+    "expected_skills": [
+      "python",
+      "java",
+      "git",
+      "sql",
+      "javascript"
+    ],
+    "source": "synthetic mock posting; not an employer or current vacancy"
+  },
+  {
+    "id": "J002",
+    "domain": "software",
+    "title": "Synthetic Software Internship 2",
+    "text": "Educational mock posting. Desired skills: java, git, sql, javascript, html. Student project experience welcome.",
+    "expected_skills": [
+      "java",
+      "git",
+      "sql",
+      "javascript",
+      "html"
+    ],
+    "source": "synthetic mock posting; not an employer or current vacancy"
+  },
+  {
+    "id": "J003",
+    "domain": "software",
+    "title": "Synthetic Software Internship 3",
+    "text": "Educational mock posting. Desired skills: git, sql, javascript, html, css. Student project experience welcome.",
+    "expected_skills": [
+      "git",
+      "sql",
+      "javascript",
+      "html",
+      "css"
+    ],
+    "source": "synthetic mock posting; not an employer or current vacancy"
+  },
+  {
+    "id": "J004",
+    "domain": "software",
+    "title": "Synthetic Software Internship 4",
+    "text": "Educational mock posting. Desired skills: sql, javascript, html, css, testing. Student project experience welcome.",
+    "expected_skills": [
+      "sql",
+      "javascript",
+      "html",
+      "css",
+      "testing"
+    ],
+    "source": "synthetic mock posting; not an employer or current vacancy"
+  },
+  {
+    "id": "J005",
+    "domain": "data",
+    "title": "Synthetic Data Internship 1",
+    "text": "Educational mock posting. Desired skills: python, sql, excel, statistics, tableau. Student project experience welcome.",
+    "expected_skills": [
+      "python",
+      "sql",
+      "excel",
+      "statistics",
+      "tableau"
+    ],
+    "source": "synthetic mock posting; not an employer or current vacancy"
+  },
+  {
+    "id": "J006",
+    "domain": "data",
+    "title": "Synthetic Data Internship 2",
+    "text": "Educational mock posting. Desired skills: sql, excel, statistics, tableau, pandas. Student project experience welcome.",
+    "expected_skills": [
+      "sql",
+      "excel",
+      "statistics",
+      "tableau",
+      "pandas"
+    ],
+    "source": "synthetic mock posting; not an employer or current vacancy"
+  },
+  {
+    "id": "J007",
+    "domain": "data",
+    "title": "Synthetic Data Internship 3",
+    "text": "Educational mock posting. Desired skills: excel, statistics, tableau, pandas, machine learning. Student project experience welcome.",
+    "expected_skills": [
+      "excel",
+      "statistics",
+      "tableau",
+      "pandas",
+      "machine learning"
+    ],
+    "source": "synthetic mock posting; not an employer or current vacancy"
+  },
+  {
+    "id": "J008",
+    "domain": "data",
+    "title": "Synthetic Data Internship 4",
+    "text": "Educational mock posting. Desired skills: statistics, tableau, pandas, machine learning, data visualization. Student project experience welcome.",
+    "expected_skills": [
+      "statistics",
+      "tableau",
+      "pandas",
+      "machine learning",
+      "data visualization"
+    ],
+    "source": "synthetic mock posting; not an employer or current vacancy"
+  },
+  {
+    "id": "J009",
+    "domain": "cybersecurity",
+    "title": "Synthetic Cybersecurity Internship 1",
+    "text": "Educational mock posting. Desired skills: python, linux, networking, security, wireshark. Student project experience welcome.",
+    "expected_skills": [
+      "python",
+      "linux",
+      "networking",
+      "security",
+      "wireshark"
+    ],
+    "source": "synthetic mock posting; not an employer or current vacancy"
+  },
+  {
+    "id": "J010",
+    "domain": "cybersecurity",
+    "title": "Synthetic Cybersecurity Internship 2",
+    "text": "Educational mock posting. Desired skills: linux, networking, security, wireshark, incident response. Student project experience welcome.",
+    "expected_skills": [
+      "linux",
+      "networking",
+      "security",
+      "wireshark",
+      "incident response"
+    ],
+    "source": "synthetic mock posting; not an employer or current vacancy"
+  },
+  {
+    "id": "J011",
+    "domain": "cybersecurity",
+    "title": "Synthetic Cybersecurity Internship 3",
+    "text": "Educational mock posting. Desired skills: networking, security, wireshark, incident response, git. Student project experience welcome.",
+    "expected_skills": [
+      "networking",
+      "security",
+      "wireshark",
+      "incident response",
+      "git"
+    ],
+    "source": "synthetic mock posting; not an employer or current vacancy"
+  },
+  {
+    "id": "J012",
+    "domain": "cybersecurity",
+    "title": "Synthetic Cybersecurity Internship 4",
+    "text": "Educational mock posting. Desired skills: security, wireshark, incident response, git, testing. Student project experience welcome.",
+    "expected_skills": [
+      "security",
+      "wireshark",
+      "incident response",
+      "git",
+      "testing"
+    ],
+    "source": "synthetic mock posting; not an employer or current vacancy"
+  },
+  {
+    "id": "J013",
+    "domain": "business",
+    "title": "Synthetic Business Internship 1",
+    "text": "Educational mock posting. Desired skills: excel, communication, project management, accounting, marketing. Student project experience welcome.",
+    "expected_skills": [
+      "excel",
+      "communication",
+      "project management",
+      "accounting",
+      "marketing"
+    ],
+    "source": "synthetic mock posting; not an employer or current vacancy"
+  },
+  {
+    "id": "J014",
+    "domain": "business",
+    "title": "Synthetic Business Internship 2",
+    "text": "Educational mock posting. Desired skills: communication, project management, accounting, marketing, data visualization. Student project experience welcome.",
+    "expected_skills": [
+      "communication",
+      "project management",
+      "accounting",
+      "marketing",
+      "data visualization"
+    ],
+    "source": "synthetic mock posting; not an employer or current vacancy"
+  },
+  {
+    "id": "J015",
+    "domain": "business",
+    "title": "Synthetic Business Internship 3",
+    "text": "Educational mock posting. Desired skills: project management, accounting, marketing, data visualization, statistics. Student project experience welcome.",
+    "expected_skills": [
+      "project management",
+      "accounting",
+      "marketing",
+      "data visualization",
+      "statistics"
+    ],
+    "source": "synthetic mock posting; not an employer or current vacancy"
+  },
+  {
+    "id": "J016",
+    "domain": "business",
+    "title": "Synthetic Business Internship 4",
+    "text": "Educational mock posting. Desired skills: accounting, marketing, data visualization, statistics, sql. Student project experience welcome.",
+    "expected_skills": [
+      "accounting",
+      "marketing",
+      "data visualization",
+      "statistics",
+      "sql"
+    ],
+    "source": "synthetic mock posting; not an employer or current vacancy"
+  },
+  {
+    "id": "J017",
+    "domain": "mechanical",
+    "title": "Synthetic Mechanical Internship 1",
+    "text": "Educational mock posting. Desired skills: cad, solidworks, matlab, manufacturing, thermodynamics. Student project experience welcome.",
+    "expected_skills": [
+      "cad",
+      "solidworks",
+      "matlab",
+      "manufacturing",
+      "thermodynamics"
+    ],
+    "source": "synthetic mock posting; not an employer or current vacancy"
+  },
+  {
+    "id": "J018",
+    "domain": "mechanical",
+    "title": "Synthetic Mechanical Internship 2",
+    "text": "Educational mock posting. Desired skills: solidworks, matlab, manufacturing, thermodynamics, testing. Student project experience welcome.",
+    "expected_skills": [
+      "solidworks",
+      "matlab",
+      "manufacturing",
+      "thermodynamics",
+      "testing"
+    ],
+    "source": "synthetic mock posting; not an employer or current vacancy"
+  },
+  {
+    "id": "J019",
+    "domain": "mechanical",
+    "title": "Synthetic Mechanical Internship 3",
+    "text": "Educational mock posting. Desired skills: matlab, manufacturing, thermodynamics, testing, project management. Student project experience welcome.",
+    "expected_skills": [
+      "matlab",
+      "manufacturing",
+      "thermodynamics",
+      "testing",
+      "project management"
+    ],
+    "source": "synthetic mock posting; not an employer or current vacancy"
+  },
+  {
+    "id": "J020",
+    "domain": "mechanical",
+    "title": "Synthetic Mechanical Internship 4",
+    "text": "Educational mock posting. Desired skills: manufacturing, thermodynamics, testing, project management, excel. Student project experience welcome.",
+    "expected_skills": [
+      "manufacturing",
+      "thermodynamics",
+      "testing",
+      "project management",
+      "excel"
+    ],
+    "source": "synthetic mock posting; not an employer or current vacancy"
+  }
+]

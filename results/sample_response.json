@@ -1,0 +1,47 @@
+{
+  "mode": "literal",
+  "rankings": [
+    {
+      "posting_id": "J001",
+      "title": "Synthetic Software Internship 1",
+      "score": 0.6,
+      "matched_skills": [
+        "java",
+        "python",
+        "sql"
+      ],
+      "missing_skills": [
+        "git",
+        "javascript"
+      ]
+    },
+    {
+      "posting_id": "J002",
+      "title": "Synthetic Software Internship 2",
+      "score": 0.4,
+      "matched_skills": [
+        "java",
+        "sql"
+      ],
+      "missing_skills": [
+        "git",
+        "html",
+        "javascript"
+      ]
+    },
+    {
+      "posting_id": "J003",
+      "title": "Synthetic Software Internship 3",
+      "score": 0.4,
+      "matched_skills": [
+        "css",
+        "sql"
+      ],
+      "missing_skills": [
+        "git",
+        "html",
+        "javascript"
+      ]
+    }
+  ]
+}

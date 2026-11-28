@@ -1,0 +1,767 @@
+[
+  {
+    "id": "R001",
+    "domain": "software",
+    "split": "development",
+    "text": "Synthetic student profile software-01. Education: undergraduate coursework. Project: campus resource tracker. Applied JavaScript, HTML, Java, Git, time management. Completed 2 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "javascript",
+      "html",
+      "java",
+      "git",
+      "time management"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R002",
+    "domain": "software",
+    "split": "development",
+    "text": "Synthetic student profile software-02. Education: undergraduate coursework. Project: student club dashboard. Applied Structured Query Language, CSS, Python, HTML, JS. Completed 3 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "sql",
+      "css",
+      "python",
+      "html",
+      "javascript"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R003",
+    "domain": "software",
+    "split": "development",
+    "text": "Synthetic student profile software-03. Education: undergraduate coursework. Project: coursework prototype. Applied Python, JavaScript, Java, HTML, version control with Git, quality assurance. Completed 4 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "python",
+      "javascript",
+      "java",
+      "html",
+      "git",
+      "testing"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R004",
+    "domain": "software",
+    "split": "development",
+    "text": "Synthetic student profile software-04. Education: undergraduate coursework. Project: community service tool. Applied SQL, CSS, JavaScript, Java, time management. Completed 5 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "sql",
+      "css",
+      "javascript",
+      "java",
+      "time management"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R005",
+    "domain": "software",
+    "split": "development",
+    "text": "Synthetic student profile software-05. Education: undergraduate coursework. Project: capstone design study. Applied CSS, quality assurance, Java, SQL, Python. Completed 6 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "css",
+      "testing",
+      "java",
+      "sql",
+      "python"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R006",
+    "domain": "software",
+    "split": "development",
+    "text": "Synthetic student profile software-06. Education: undergraduate coursework. Project: laboratory analysis. Applied SQL, Python, version control with Git, testing, HTML, Java. Completed 7 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "sql",
+      "python",
+      "git",
+      "testing",
+      "html",
+      "java"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R007",
+    "domain": "software",
+    "split": "test",
+    "text": "Synthetic student profile software-07. Education: undergraduate coursework. Project: team planning exercise. Applied CSS, Python, Java, SQL, time management. Completed 8 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "css",
+      "python",
+      "java",
+      "sql",
+      "time management"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R008",
+    "domain": "software",
+    "split": "test",
+    "text": "Synthetic student profile software-08. Education: undergraduate coursework. Project: independent portfolio project. Applied Git, Structured Query Language, CSS, Java, quality assurance. Completed 9 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "git",
+      "sql",
+      "css",
+      "java",
+      "testing"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R009",
+    "domain": "software",
+    "split": "test",
+    "text": "Synthetic student profile software-09. Education: undergraduate coursework. Project: workshop demonstration. Applied HTML, SQL, JS, Java, quality assurance, CSS. Completed 10 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "html",
+      "sql",
+      "javascript",
+      "java",
+      "testing",
+      "css"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R010",
+    "domain": "software",
+    "split": "test",
+    "text": "Synthetic student profile software-10. Education: undergraduate coursework. Project: research practice exercise. Applied quality assurance, SQL, Git, Java, time management. Completed 11 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "testing",
+      "sql",
+      "git",
+      "java",
+      "time management"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R011",
+    "domain": "data",
+    "split": "development",
+    "text": "Synthetic student profile data-01. Education: undergraduate coursework. Project: campus resource tracker. Applied pandas, statistics, visual analytics, Python, time management. Completed 2 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "pandas",
+      "statistics",
+      "data visualization",
+      "python",
+      "time management"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R012",
+    "domain": "data",
+    "split": "development",
+    "text": "Synthetic student profile data-02. Education: undergraduate coursework. Project: student club dashboard. Applied Tableau, machine learning, pandas, Python, visual analytics. Completed 3 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "tableau",
+      "machine learning",
+      "pandas",
+      "python",
+      "data visualization"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R013",
+    "domain": "data",
+    "split": "development",
+    "text": "Synthetic student profile data-03. Education: undergraduate coursework. Project: coursework prototype. Applied statistical analysis, visual analytics, Excel, ML, pandas, Structured Query Language. Completed 4 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "statistics",
+      "data visualization",
+      "excel",
+      "machine learning",
+      "pandas",
+      "sql"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R014",
+    "domain": "data",
+    "split": "development",
+    "text": "Synthetic student profile data-04. Education: undergraduate coursework. Project: community service tool. Applied Tableau, data visualization, Excel, machine learning, time management. Completed 5 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "tableau",
+      "data visualization",
+      "excel",
+      "machine learning",
+      "time management"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R015",
+    "domain": "data",
+    "split": "development",
+    "text": "Synthetic student profile data-05. Education: undergraduate coursework. Project: capstone design study. Applied Tableau, Python, visual analytics, Excel, statistical analysis. Completed 6 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "tableau",
+      "python",
+      "data visualization",
+      "excel",
+      "statistics"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R016",
+    "domain": "data",
+    "split": "development",
+    "text": "Synthetic student profile data-06. Education: undergraduate coursework. Project: laboratory analysis. Applied pandas, Microsoft Excel, machine learning, SQL, data visualization, Python. Completed 7 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "pandas",
+      "excel",
+      "machine learning",
+      "sql",
+      "data visualization",
+      "python"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R017",
+    "domain": "data",
+    "split": "test",
+    "text": "Synthetic student profile data-07. Education: undergraduate coursework. Project: team planning exercise. Applied visual analytics, Structured Query Language, Microsoft Excel, Tableau, time management. Completed 8 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "data visualization",
+      "sql",
+      "excel",
+      "tableau",
+      "time management"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R018",
+    "domain": "data",
+    "split": "test",
+    "text": "Synthetic student profile data-08. Education: undergraduate coursework. Project: independent portfolio project. Applied SQL, statistics, Microsoft Excel, Python, pandas. Completed 9 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "sql",
+      "statistics",
+      "excel",
+      "python",
+      "pandas"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R019",
+    "domain": "data",
+    "split": "test",
+    "text": "Synthetic student profile data-09. Education: undergraduate coursework. Project: workshop demonstration. Applied Python, Microsoft Excel, statistics, pandas, machine learning, SQL. Completed 10 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "python",
+      "excel",
+      "statistics",
+      "pandas",
+      "machine learning",
+      "sql"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R020",
+    "domain": "data",
+    "split": "test",
+    "text": "Synthetic student profile data-10. Education: undergraduate coursework. Project: research practice exercise. Applied Structured Query Language, pandas, statistical analysis, Tableau, time management. Completed 11 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "sql",
+      "pandas",
+      "statistics",
+      "tableau",
+      "time management"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R021",
+    "domain": "cybersecurity",
+    "split": "development",
+    "text": "Synthetic student profile cybersecurity-01. Education: undergraduate coursework. Project: campus resource tracker. Applied Python, incident response, Linux, Wireshark, time management. Completed 2 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "python",
+      "incident response",
+      "linux",
+      "wireshark",
+      "time management"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R022",
+    "domain": "cybersecurity",
+    "split": "development",
+    "text": "Synthetic student profile cybersecurity-02. Education: undergraduate coursework. Project: student club dashboard. Applied version control with Git, incident response, security, Linux, Wireshark. Completed 3 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "git",
+      "incident response",
+      "security",
+      "linux",
+      "wireshark"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R023",
+    "domain": "cybersecurity",
+    "split": "development",
+    "text": "Synthetic student profile cybersecurity-03. Education: undergraduate coursework. Project: coursework prototype. Applied quality assurance, Python, Git, networking, Wireshark, security. Completed 4 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "testing",
+      "python",
+      "git",
+      "networking",
+      "wireshark",
+      "security"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R024",
+    "domain": "cybersecurity",
+    "split": "development",
+    "text": "Synthetic student profile cybersecurity-04. Education: undergraduate coursework. Project: community service tool. Applied Wireshark, computer networks, information protection, incident handling, time management. Completed 5 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "wireshark",
+      "networking",
+      "security",
+      "incident response",
+      "time management"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R025",
+    "domain": "cybersecurity",
+    "split": "development",
+    "text": "Synthetic student profile cybersecurity-05. Education: undergraduate coursework. Project: capstone design study. Applied Wireshark, security, networking, Linux, incident response. Completed 6 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "wireshark",
+      "security",
+      "networking",
+      "linux",
+      "incident response"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R026",
+    "domain": "cybersecurity",
+    "split": "development",
+    "text": "Synthetic student profile cybersecurity-06. Education: undergraduate coursework. Project: laboratory analysis. Applied Linux, incident handling, Python, quality assurance, computer networks, information protection. Completed 7 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "linux",
+      "incident response",
+      "python",
+      "testing",
+      "networking",
+      "security"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R027",
+    "domain": "cybersecurity",
+    "split": "test",
+    "text": "Synthetic student profile cybersecurity-07. Education: undergraduate coursework. Project: team planning exercise. Applied Python, information protection, computer networks, Wireshark, time management. Completed 8 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "python",
+      "security",
+      "networking",
+      "wireshark",
+      "time management"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R028",
+    "domain": "cybersecurity",
+    "split": "test",
+    "text": "Synthetic student profile cybersecurity-08. Education: undergraduate coursework. Project: independent portfolio project. Applied computer networks, Wireshark, Python, version control with Git, quality assurance. Completed 9 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "networking",
+      "wireshark",
+      "python",
+      "git",
+      "testing"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R029",
+    "domain": "cybersecurity",
+    "split": "test",
+    "text": "Synthetic student profile cybersecurity-09. Education: undergraduate coursework. Project: workshop demonstration. Applied information protection, incident response, version control with Git, Wireshark, Linux, Python. Completed 10 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "security",
+      "incident response",
+      "git",
+      "wireshark",
+      "linux",
+      "python"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R030",
+    "domain": "cybersecurity",
+    "split": "test",
+    "text": "Synthetic student profile cybersecurity-10. Education: undergraduate coursework. Project: research practice exercise. Applied networking, incident response, Linux, testing, time management. Completed 11 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "networking",
+      "incident response",
+      "linux",
+      "testing",
+      "time management"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R031",
+    "domain": "business",
+    "split": "development",
+    "text": "Synthetic student profile business-01. Education: undergraduate coursework. Project: campus resource tracker. Applied SQL, presentations, accounting, Microsoft Excel, time management. Completed 2 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "sql",
+      "communication",
+      "accounting",
+      "excel",
+      "time management"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R032",
+    "domain": "business",
+    "split": "development",
+    "text": "Synthetic student profile business-02. Education: undergraduate coursework. Project: student club dashboard. Applied Structured Query Language, presentations, statistics, data visualization, marketing. Completed 3 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "sql",
+      "communication",
+      "statistics",
+      "data visualization",
+      "marketing"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R033",
+    "domain": "business",
+    "split": "development",
+    "text": "Synthetic student profile business-03. Education: undergraduate coursework. Project: coursework prototype. Applied presentations, project coordination, Microsoft Excel, Structured Query Language, data visualization, statistics. Completed 4 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "communication",
+      "project management",
+      "excel",
+      "sql",
+      "data visualization",
+      "statistics"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R034",
+    "domain": "business",
+    "split": "development",
+    "text": "Synthetic student profile business-04. Education: undergraduate coursework. Project: community service tool. Applied Structured Query Language, Microsoft Excel, statistics, data visualization, time management. Completed 5 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "sql",
+      "excel",
+      "statistics",
+      "data visualization",
+      "time management"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R035",
+    "domain": "business",
+    "split": "development",
+    "text": "Synthetic student profile business-05. Education: undergraduate coursework. Project: capstone design study. Applied project management, presentations, bookkeeping, data visualization, statistics. Completed 6 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "project management",
+      "communication",
+      "accounting",
+      "data visualization",
+      "statistics"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R036",
+    "domain": "business",
+    "split": "development",
+    "text": "Synthetic student profile business-06. Education: undergraduate coursework. Project: laboratory analysis. Applied SQL, statistical analysis, project coordination, marketing, bookkeeping, Excel. Completed 7 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "sql",
+      "statistics",
+      "project management",
+      "marketing",
+      "accounting",
+      "excel"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R037",
+    "domain": "business",
+    "split": "test",
+    "text": "Synthetic student profile business-07. Education: undergraduate coursework. Project: team planning exercise. Applied data visualization, SQL, Microsoft Excel, statistics, time management. Completed 8 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "data visualization",
+      "sql",
+      "excel",
+      "statistics",
+      "time management"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R038",
+    "domain": "business",
+    "split": "test",
+    "text": "Synthetic student profile business-08. Education: undergraduate coursework. Project: independent portfolio project. Applied statistics, presentations, marketing, Excel, Structured Query Language. Completed 9 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "statistics",
+      "communication",
+      "marketing",
+      "excel",
+      "sql"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R039",
+    "domain": "business",
+    "split": "test",
+    "text": "Synthetic student profile business-09. Education: undergraduate coursework. Project: workshop demonstration. Applied Excel, marketing, project coordination, accounting, presentations, statistics. Completed 10 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "excel",
+      "marketing",
+      "project management",
+      "accounting",
+      "communication",
+      "statistics"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R040",
+    "domain": "business",
+    "split": "test",
+    "text": "Synthetic student profile business-10. Education: undergraduate coursework. Project: research practice exercise. Applied Structured Query Language, marketing, visual analytics, accounting, time management. Completed 11 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "sql",
+      "marketing",
+      "data visualization",
+      "accounting",
+      "time management"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R041",
+    "domain": "mechanical",
+    "split": "development",
+    "text": "Synthetic student profile mechanical-01. Education: undergraduate coursework. Project: campus resource tracker. Applied testing, thermal science, SolidWorks, Excel, time management. Completed 2 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "testing",
+      "thermodynamics",
+      "solidworks",
+      "excel",
+      "time management"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R042",
+    "domain": "mechanical",
+    "split": "development",
+    "text": "Synthetic student profile mechanical-02. Education: undergraduate coursework. Project: student club dashboard. Applied MATLAB, project management, computer-aided design, SolidWorks, thermal science. Completed 3 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "matlab",
+      "project management",
+      "cad",
+      "solidworks",
+      "thermodynamics"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R043",
+    "domain": "mechanical",
+    "split": "development",
+    "text": "Synthetic student profile mechanical-03. Education: undergraduate coursework. Project: coursework prototype. Applied SolidWorks, Microsoft Excel, thermal science, project management, manufacturing, CAD. Completed 4 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "solidworks",
+      "excel",
+      "thermodynamics",
+      "project management",
+      "manufacturing",
+      "cad"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R044",
+    "domain": "mechanical",
+    "split": "development",
+    "text": "Synthetic student profile mechanical-04. Education: undergraduate coursework. Project: community service tool. Applied Microsoft Excel, MATLAB, production processes, quality assurance, time management. Completed 5 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "excel",
+      "matlab",
+      "manufacturing",
+      "testing",
+      "time management"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R045",
+    "domain": "mechanical",
+    "split": "development",
+    "text": "Synthetic student profile mechanical-05. Education: undergraduate coursework. Project: capstone design study. Applied CAD, SolidWorks, Excel, quality assurance, production processes. Completed 6 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "cad",
+      "solidworks",
+      "excel",
+      "testing",
+      "manufacturing"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R046",
+    "domain": "mechanical",
+    "split": "development",
+    "text": "Synthetic student profile mechanical-06. Education: undergraduate coursework. Project: laboratory analysis. Applied thermodynamics, production processes, SolidWorks, testing, Excel, CAD. Completed 7 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "thermodynamics",
+      "manufacturing",
+      "solidworks",
+      "testing",
+      "excel",
+      "cad"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R047",
+    "domain": "mechanical",
+    "split": "test",
+    "text": "Synthetic student profile mechanical-07. Education: undergraduate coursework. Project: team planning exercise. Applied testing, manufacturing, project management, MATLAB, time management. Completed 8 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "testing",
+      "manufacturing",
+      "project management",
+      "matlab",
+      "time management"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R048",
+    "domain": "mechanical",
+    "split": "test",
+    "text": "Synthetic student profile mechanical-08. Education: undergraduate coursework. Project: independent portfolio project. Applied thermal science, SolidWorks, MATLAB, testing, project coordination. Completed 9 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "thermodynamics",
+      "solidworks",
+      "matlab",
+      "testing",
+      "project management"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R049",
+    "domain": "mechanical",
+    "split": "test",
+    "text": "Synthetic student profile mechanical-09. Education: undergraduate coursework. Project: workshop demonstration. Applied thermodynamics, CAD, quality assurance, SolidWorks, MATLAB, production processes. Completed 10 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "thermodynamics",
+      "cad",
+      "testing",
+      "solidworks",
+      "matlab",
+      "manufacturing"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  },
+  {
+    "id": "R050",
+    "domain": "mechanical",
+    "split": "test",
+    "text": "Synthetic student profile mechanical-10. Education: undergraduate coursework. Project: research practice exercise. Applied SolidWorks, Excel, testing, MATLAB, time management. Completed 11 deliverables and documented the project workflow.",
+    "expected_skills": [
+      "solidworks",
+      "excel",
+      "testing",
+      "matlab",
+      "time management"
+    ],
+    "source": "synthetic fixture authored for checkpoint; no real person",
+    "label_method": "generator-authored skill list and domain; not independent human labels"
+  }
+]

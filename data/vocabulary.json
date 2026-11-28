@@ -1,0 +1,104 @@
+{
+  "python": [
+    "Python"
+  ],
+  "java": [
+    "Java"
+  ],
+  "git": [
+    "Git",
+    "version control with Git"
+  ],
+  "sql": [
+    "SQL",
+    "Structured Query Language"
+  ],
+  "javascript": [
+    "JavaScript",
+    "JS"
+  ],
+  "html": [
+    "HTML"
+  ],
+  "css": [
+    "CSS"
+  ],
+  "testing": [
+    "testing",
+    "quality assurance"
+  ],
+  "excel": [
+    "Excel",
+    "Microsoft Excel"
+  ],
+  "statistics": [
+    "statistics",
+    "statistical analysis"
+  ],
+  "tableau": [
+    "Tableau"
+  ],
+  "pandas": [
+    "pandas"
+  ],
+  "machine learning": [
+    "machine learning",
+    "ML"
+  ],
+  "data visualization": [
+    "data visualization",
+    "visual analytics"
+  ],
+  "linux": [
+    "Linux"
+  ],
+  "networking": [
+    "networking",
+    "computer networks"
+  ],
+  "security": [
+    "security",
+    "information protection"
+  ],
+  "wireshark": [
+    "Wireshark"
+  ],
+  "incident response": [
+    "incident response",
+    "incident handling"
+  ],
+  "communication": [
+    "communication",
+    "presentations"
+  ],
+  "project management": [
+    "project management",
+    "project coordination"
+  ],
+  "accounting": [
+    "accounting",
+    "bookkeeping"
+  ],
+  "marketing": [
+    "marketing",
+    "market research"
+  ],
+  "cad": [
+    "CAD",
+    "computer-aided design"
+  ],
+  "solidworks": [
+    "SolidWorks"
+  ],
+  "matlab": [
+    "MATLAB"
+  ],
+  "manufacturing": [
+    "manufacturing",
+    "production processes"
+  ],
+  "thermodynamics": [
+    "thermodynamics",
+    "thermal science"
+  ]
+}

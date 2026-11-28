@@ -1,0 +1,141 @@
+{
+  "dataset": {
+    "resumes": 50,
+    "unique_resume_texts": 50,
+    "development": 30,
+    "test": 20,
+    "mock_postings": 20
+  },
+  "python": "3.12.14",
+  "metrics": {
+    "literal": {
+      "tp": 71,
+      "fp": 0,
+      "fn": 34,
+      "micro_precision": 1.0,
+      "micro_recall": 0.6761904761904762,
+      "micro_f1": 0.8068181818181819,
+      "domain_proxy_p_at_3": 0.8666666666666666
+    },
+    "aliases": {
+      "tp": 95,
+      "fp": 0,
+      "fn": 10,
+      "micro_precision": 1.0,
+      "micro_recall": 0.9047619047619048,
+      "micro_f1": 0.9500000000000001,
+      "domain_proxy_p_at_3": 0.9333333333333333
+    }
+  },
+  "sample": {
+    "resume": {
+      "id": "R007",
+      "domain": "software",
+      "split": "test",
+      "text": "Synthetic student profile software-07. Education: undergraduate coursework. Project: team planning exercise. Applied CSS, Python, Java, SQL, time management. Completed 8 deliverables and documented the project workflow.",
+      "expected_skills": [
+        "css",
+        "python",
+        "java",
+        "sql",
+        "time management"
+      ],
+      "source": "synthetic fixture authored for checkpoint; no real person",
+      "label_method": "generator-authored skill list and domain; not independent human labels"
+    },
+    "literal": [
+      {
+        "posting_id": "J001",
+        "title": "Synthetic Software Internship 1",
+        "score": 0.6,
+        "matched_skills": [
+          "java",
+          "python",
+          "sql"
+        ],
+        "missing_skills": [
+          "git",
+          "javascript"
+        ]
+      },
+      {
+        "posting_id": "J002",
+        "title": "Synthetic Software Internship 2",
+        "score": 0.4,
+        "matched_skills": [
+          "java",
+          "sql"
+        ],
+        "missing_skills": [
+          "git",
+          "html",
+          "javascript"
+        ]
+      },
+      {
+        "posting_id": "J003",
+        "title": "Synthetic Software Internship 3",
+        "score": 0.4,
+        "matched_skills": [
+          "css",
+          "sql"
+        ],
+        "missing_skills": [
+          "git",
+          "html",
+          "javascript"
+        ]
+      }
+    ],
+    "aliases": [
+      {
+        "posting_id": "J001",
+        "title": "Synthetic Software Internship 1",
+        "score": 0.6,
+        "matched_skills": [
+          "java",
+          "python",
+          "sql"
+        ],
+        "missing_skills": [
+          "git",
+          "javascript"
+        ]
+      },
+      {
+        "posting_id": "J002",
+        "title": "Synthetic Software Internship 2",
+        "score": 0.4,
+        "matched_skills": [
+          "java",
+          "sql"
+        ],
+        "missing_skills": [
+          "git",
+          "html",
+          "javascript"
+        ]
+      },
+      {
+        "posting_id": "J003",
+        "title": "Synthetic Software Internship 3",
+        "score": 0.4,
+        "matched_skills": [
+          "css",
+          "sql"
+        ],
+        "missing_skills": [
+          "git",
+          "html",
+          "javascript"
+        ]
+      }
+    ]
+  },
+  "caveat": "Synthetic generator labels and shared vocabulary create circularity. Domain proxy is not human relevance. No independent held-out real-world evaluation.",
+  "sha256": {
+    "vocabulary.json": "c8f3628618a32514aedb46691f79374f7b15cbe34ea866bd22a59d75d8542ee7",
+    "resumes.json": "bb604705b44d92de0522dd2fdda3b6bd0cbc222f11d1e94c33ac3ab3539ed603",
+    "postings.json": "c0c44228cd4fd77a1617c9fdf20a6d8512b83e799310ff62f1f8e00fbeb4eaac"
+  }
+}
