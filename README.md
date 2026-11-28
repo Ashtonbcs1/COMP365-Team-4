@@ -1,42 +1,101 @@
-# Internship Match Tool — Team 4 checkpoint prototype
+# Internship Match Tool (COMP 365, Team 4)
 
-This is a newly prepared, executed baseline artifact for COMP 365. It is not evidence of earlier team implementation or verified contributions by individual teammates. Assigned roles come from the pitch; completed contributions must be reviewed by the team. All 50 resume records are synthetic templates, and all 20 postings are mock vacancies. No real applicant or employer is represented. These compact resume fixtures do not establish realistic diversity or fulfill independent human review.
+Ranks internship postings for one student resume, explains which skills matched and which are missing,
+and compares six matching methods against the Checkpoint 1 keyword baseline.
 
-## Run locally
-Requires Python 3.10+; uses only Python standard-library modules. No pip install, account, API key, external service, or model download is needed.
+> All resumes and postings are synthetic. No real applicant or employer is represented. Scores are
+> application guidance, not hiring predictions. Relevance labels come from a fixed rubric, not human raters.
 
-Unzip, open a terminal in the internship_match folder, and run:
+## Quick start
 
-    python matcher.py --resume-id R007
-    python matcher.py --resume-id R007 --mode aliases
-    python evaluate.py
-    python -m unittest discover -p "test_*.py"
+```
+pip install -r requirements.txt          # Python 3.10+; tested on 3.13, CPU only
+streamlit run app.py                     # web app: upload/paste a resume, see top matches
+python matcher.py --resume-id R008       # command line, hybrid method, JSON output
+python matcher.py --resume-file my_resume.pdf --method keyword_alias
+python -m unittest discover -s tests     # 8 tests
+python scripts/evaluate.py --stage cp3   # reproduces results/cp3/metrics.json (about 2 minutes)
+```
+The first run downloads two models from Hugging Face (about 90 MB and 440 MB).
 
-To use a resume that you have permission to process, save it as a UTF-8 text file:
+## What is in the box
 
-    python matcher.py --resume-file my_resume.txt --mode aliases
+| Path | What it does |
+|---|---|
+| `app.py` | Streamlit app: upload .pdf/.docx/.txt, paste text, or pick a sample; top matches; evidence; what to learn next; 1-5 rating form |
+| `matcher.py` | Command-line ranking for one resume |
+| `im/skills.py` | Skill extraction: literal keywords, aliases, negation filter, Sentence-BERT semantic matching |
+| `im/rank.py` | Six ranking methods (see below) |
+| `im/io.py` | Reads .txt, .pdf (pypdf), .docx (python-docx) |
+| `scripts/skill_spec.py` | Hand-written skill list, aliases, and held-out paraphrases |
+| `scripts/build_vocabulary.py` | Builds `data/vocabulary.json` from the spec + O*NET 30.0 + ESCO API |
+| `scripts/generate_data.py` | Builds 60 resumes, 36 postings, and relevance labels (seed 365) |
+| `scripts/evaluate.py` | Skill P/R/F1 and ranking P@3, nDCG@3, Hit@1, bootstrap CIs, ablation, error list |
+| `scripts/stress_test.py` | Red-team cases: negation, keyword stuffing, off-domain resume, typos, paraphrase-only |
+| `scripts/make_figures.py`, `scripts/screenshot_app.py` | Black-and-white report figure; app screenshot |
+| `usability/` | Study protocol and analysis script for the 10-student rating study (not yet run) |
+| `results/cp1`, `results/cp2`, `results/cp3` | Saved outputs at each checkpoint |
 
-The program accepts plain text, not PDF/DOCX. It prints a JSON response with three ranked mock postings, coverage scores, matched skills, and missing skills. For custom postings, use --postings your_postings.json; supply an array of objects with id, title, and text. Empty inputs return zero-coverage matches, not recommendations; users should reject empty or uninformative inputs.
+## Data
 
-## Included files
-- matcher.py: literal skill matching and curated alias normalization.
-- generate_data.py: deterministic synthetic fixture generator (seed 365); rerunning overwrites data files.
-- evaluate.py: regenerates results/metrics.json and results/per_resume.csv.
-- test_matcher.py: five tests, including a documented negation limitation.
-- data/resumes.json: 50 distinct text records, five broad domains, 30 development and 20 test IDs.
-- data/postings.json: 20 mock postings (four per domain).
-- data/vocabulary.json: hand-defined demonstration vocabulary and aliases; NOT an O*NET or ESCO export.
-- results/: actual executed output, sample rankings, chart, per-record diagnostics, and test log.
+* **Skill vocabulary (71 skills, 208 aliases).** 46 skills are tied to exact O*NET 30.0 Technology Skills
+  names (for example "Dassault Systemes SolidWorks"); 20 concept skills add labels from ESCO (for example
+  "utilise machine learning"); the rest are team-curated. Raw O*NET files and ESCO API responses are cached
+  in `data/sources/`. O*NET is CC BY 4.0 (onetcenter.org). ESCO is published by the European Commission.
+* **60 synthetic resumes** across 6 fields (software, data, cybersecurity, business, mechanical,
+  electrical) and 12 target sub-roles: 36 development, 24 test. Test resumes use separate sentence
+  templates and separate paraphrases, so tuning on development never sees test wording.
+  Skill mentions use canonical names (194), aliases (203), or paraphrases outside the vocabulary (39).
+  18 resumes include a skill the student says they do not have; 12 include a cross-field project.
+* **36 synthetic postings** (3 per sub-role), each listing 5 required and 1 preferred skill.
+* **Relevance rubric** (`data/relevance.json`): 3 = posting is the student's target sub-role, 2 = same field,
+  1 = adjacent or secondary field, 0 = other. A posting counts as relevant for P@3 when grade >= 2.
 
-## Scoring and evaluation
-Score = number of matching canonical skills / number of recognized posting skills. Higher coverage sorts first; ties sort by posting ID. Scores are not hiring probabilities. Literal mode uses canonical names; aliases mode recognizes listed alternative spellings. Neither mode uses embeddings or a learned model.
+## Methods
 
-Skill precision/recall/F1 compare predicted skills with generator-authored expected skills. Micro scores pool counts over 20 test records. Domain-proxy precision@3 counts top-three postings with the same generator-assigned domain, then averages across resumes. This is NOT human-labeled relevance. Shared vocabulary, repeated templates, and generator labels make these optimistic diagnostics. The test split is disjoint by resume ID but NOT independent by author, template, or source. No tuning claim or generalization claim is made. Ten intentionally included time-management labels are outside the demonstration vocabulary.
+| Method | Score |
+|---|---|
+| `keyword_literal` (CP1 baseline) | share of posting skills found by exact skill name |
+| `keyword_alias` | same, with aliases and a negation filter ("no experience with X") |
+| `tfidf` | TF-IDF cosine similarity, word 1-2 grams |
+| `sbert` | Sentence-BERT `all-MiniLM-L6-v2` cosine similarity of mean clause embeddings |
+| `jobbert` | Same with `TechWolf/JobBERT-v2` |
+| `hybrid` | 0.2 x skill coverage + 0.8 x Sentence-BERT similarity (weight tuned on development) |
+| `hybrid_no_semantic_skills` | ablation: hybrid with keyword-only skill coverage |
 
-Next: expand and review 50+ fuller consented or diverse synthetic resumes, import documented O*NET/ESCO resources, obtain permissioned postings, independently label relevance, separate sources/templates across splits, implement sentence embeddings, and conduct ten student usability sessions. The feedback's numerical target is represented by 50 synthetic records only; the intended realism and annotation quality remain to be confirmed.
+Semantic skill extraction masks keyword hits, slides 6-word windows over the rest of the text, and gives
+each window to its single closest skill if cosine >= 0.70 (threshold tuned on development F1).
 
-## Dependencies and provenance
-Runtime: Python standard library (argparse, csv, hashlib, json, pathlib, platform, random, re, unittest). No external model, API, or copied repository code. The report chart was produced with Matplotlib as a reporting dependency; it is not needed to run the matcher. No O*NET/ESCO data has been downloaded or incorporated. Proposed sources from the pitch: https://www.onetcenter.org/ and https://esco.ec.europa.eu/ . See the separately supplied assistance disclosure for tool-assistance details.
+## Results on the 24 test resumes (results/cp3/metrics.json)
 
-## Responsible interpretation
-This educational tool prioritizes postings for review. It does not rank candidates, decide hiring eligibility, infer protected traits, or guarantee suitability. It misses unseen wording, does not understand negation or proficiency, and can score keyword stuffing highly. Do not publish personal resume data. No instructor-accessible repository or hosted app is claimed; submit this ZIP directly.
+| Method | P@3 | nDCG@3 (95% CI) | Target at rank 1 |
+|---|---|---|---|
+| Keyword, literal (baseline) | 0.92 | 0.86 (0.81-0.91) | 0.83 |
+| Keyword + aliases + negation | 0.99 | 0.93 (0.88-0.98) | 0.92 |
+| TF-IDF | 0.93 | 0.82 (0.75-0.89) | 0.83 |
+| Sentence-BERT | 0.89 | 0.81 (0.72-0.89) | 0.75 |
+| JobBERT-v2 | 0.93 | 0.87 (0.79-0.93) | 0.79 |
+| **Hybrid** | **1.00** | **0.98 (0.94-1.00)** | **0.96** |
+
+Hybrid minus keyword+aliases: +0.043 nDCG@3, paired bootstrap 95% CI 0.016 to 0.079 (6 wins, 18 ties, 0 losses).
+
+Skill extraction (micro F1): literal 0.77, aliases 0.93, aliases + negation 0.95, + semantic 0.95.
+Negation filter removes all 6 false positives from "no experience with X" sentences.
+At the tuned threshold the semantic layer recovers 1 of 15 paraphrase-only skills; at 0.55 it recovers 7 of 15
+with F1 0.956, but that threshold was not chosen by development data, so it is reported only as sensitivity.
+
+## Known limitations
+
+* Synthetic data written by one generator; the domains are cleanly separated, which flatters every method.
+  Results must be confirmed on real, consented resumes and real postings with human relevance ratings.
+* The ablation shows the hybrid's gain comes from blending keyword coverage with Sentence-BERT similarity,
+  not from semantic skill extraction.
+* Keyword methods reward keyword stuffing (a list of skill names scores 1.0); the hybrid does not (0.37).
+* Misspellings ("Pyhton") are missed by keywords. Proficiency level is ignored.
+* Usability study (10 testers, clarity >= 4/5) has not been run; the app and protocol are ready.
+
+## Provenance and AI assistance
+Built for COMP 365 (AI-use mode: Green). Code was written with help from Claude (Anthropic), an AI assistant;
+see the team's separate AI assistance disclosure. Libraries: sentence-transformers, PyTorch, scikit-learn,
+NumPy, pypdf, python-docx, Streamlit, Matplotlib. Models: sentence-transformers/all-MiniLM-L6-v2 (Apache 2.0),
+TechWolf/JobBERT-v2 (MIT). References: Reimers and Gurevych (2019) Sentence-BERT; O*NET 30.0; ESCO.

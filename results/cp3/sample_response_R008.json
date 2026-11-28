@@ -1,0 +1,56 @@
+{
+  "method": "hybrid",
+  "rankings": [
+    {
+      "posting_id": "J005",
+      "title": "Platform Services Intern",
+      "score": 0.7539220174153646,
+      "matched_skills": [
+        "aws",
+        "git",
+        "java",
+        "rest api"
+      ],
+      "missing_skills": [
+        "python",
+        "unit testing"
+      ],
+      "skill_coverage": 0.6666666666666666,
+      "semantic_similarity": 0.7757358551025391
+    },
+    {
+      "posting_id": "J004",
+      "title": "Back-End Software Engineering Intern",
+      "score": 0.7413573265075684,
+      "matched_skills": [
+        "git",
+        "node.js",
+        "rest api"
+      ],
+      "missing_skills": [
+        "object-oriented programming",
+        "sql",
+        "unit testing"
+      ],
+      "skill_coverage": 0.5,
+      "semantic_similarity": 0.8016966581344604
+    },
+    {
+      "posting_id": "J006",
+      "title": "Software Engineer Intern (Server)",
+      "score": 0.7329625129699707,
+      "matched_skills": [
+        "git",
+        "java",
+        "node.js"
+      ],
+      "missing_skills": [
+        "python",
+        "sql",
+        "unit testing"
+      ],
+      "skill_coverage": 0.5,
+      "semantic_similarity": 0.7912031412124634
+    }
+  ]
+}

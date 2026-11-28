@@ -1,0 +1,454 @@
+{
+ "hybrid_top1_score_on_test_resumes": {
+  "min": 0.693,
+  "max": 0.836
+ },
+ "negation": {
+  "input": "Computer science student. No hands-on experience with Python, Java, or SQL yet; planning to learn them. Built a personal website with HTML and CSS.",
+  "skills_literal": [
+   "css",
+   "html",
+   "java",
+   "python",
+   "sql"
+  ],
+  "skills_aliases_negation": [
+   "css",
+   "html"
+  ],
+  "skills_semantic": [
+   "css",
+   "html"
+  ],
+  "skills_semantic_at_0.55": [
+   "css",
+   "html"
+  ],
+  "keyword_literal": [
+   [
+    "J006",
+    "Software Engineer Intern (Server)",
+    0.6
+   ],
+   [
+    "J002",
+    "Web UI Engineering Intern",
+    0.5
+   ],
+   [
+    "J009",
+    "Reporting Analyst Intern",
+    0.4
+   ]
+  ],
+  "keyword_alias": [
+   [
+    "J002",
+    "Web UI Engineering Intern",
+    0.333
+   ],
+   [
+    "J001",
+    "Front-End Developer Intern",
+    0.167
+   ],
+   [
+    "J003",
+    "User Interface Developer Intern",
+    0.0
+   ]
+  ],
+  "sbert": [
+   [
+    "J033",
+    "Hardware Design Intern",
+    0.65
+   ],
+   [
+    "J006",
+    "Software Engineer Intern (Server)",
+    0.643
+   ],
+   [
+    "J031",
+    "Device Software Intern",
+    0.634
+   ]
+  ],
+  "hybrid": [
+   [
+    "J002",
+    "Web UI Engineering Intern",
+    0.571
+   ],
+   [
+    "J033",
+    "Hardware Design Intern",
+    0.52
+   ],
+   [
+    "J006",
+    "Software Engineer Intern (Server)",
+    0.515
+   ]
+  ]
+ },
+ "keyword_stuffing": {
+  "input": "Python Java SQL REST API Docker Git AWS Linux unit testing OOP Node.js Python Java SQL Docker AWS.",
+  "skills_literal": [
+   "aws",
+   "docker",
+   "git",
+   "java",
+   "linux",
+   "node.js",
+   "python",
+   "rest api",
+   "sql",
+   "unit testing"
+  ],
+  "skills_aliases_negation": [
+   "aws",
+   "docker",
+   "git",
+   "java",
+   "linux",
+   "node.js",
+   "object-oriented programming",
+   "python",
+   "rest api",
+   "sql",
+   "unit testing"
+  ],
+  "skills_semantic": [
+   "aws",
+   "docker",
+   "git",
+   "java",
+   "linux",
+   "node.js",
+   "object-oriented programming",
+   "python",
+   "rest api",
+   "sql",
+   "unit testing"
+  ],
+  "skills_semantic_at_0.55": [
+   "aws",
+   "docker",
+   "git",
+   "java",
+   "linux",
+   "node.js",
+   "object-oriented programming",
+   "python",
+   "rest api",
+   "sql",
+   "unit testing"
+  ],
+  "keyword_literal": [
+   [
+    "J005",
+    "Platform Services Intern",
+    1.0
+   ],
+   [
+    "J006",
+    "Software Engineer Intern (Server)",
+    1.0
+   ],
+   [
+    "J001",
+    "Front-End Developer Intern",
+    0.75
+   ]
+  ],
+  "keyword_alias": [
+   [
+    "J004",
+    "Back-End Software Engineering Intern",
+    1.0
+   ],
+   [
+    "J005",
+    "Platform Services Intern",
+    1.0
+   ],
+   [
+    "J006",
+    "Software Engineer Intern (Server)",
+    1.0
+   ]
+  ],
+  "sbert": [
+   [
+    "J005",
+    "Platform Services Intern",
+    0.21
+   ],
+   [
+    "J006",
+    "Software Engineer Intern (Server)",
+    0.189
+   ],
+   [
+    "J004",
+    "Back-End Software Engineering Intern",
+    0.182
+   ]
+  ],
+  "hybrid": [
+   [
+    "J005",
+    "Platform Services Intern",
+    0.368
+   ],
+   [
+    "J006",
+    "Software Engineer Intern (Server)",
+    0.351
+   ],
+   [
+    "J004",
+    "Back-End Software Engineering Intern",
+    0.346
+   ]
+  ]
+ },
+ "off_domain": {
+  "input": "Nursing student. Completed clinical rotations in pediatrics and adult health. Certified in CPR and basic life support. Volunteered at a community health fair taking blood pressure readings.",
+  "skills_literal": [],
+  "skills_aliases_negation": [],
+  "skills_semantic": [],
+  "skills_semantic_at_0.55": [],
+  "keyword_literal": [
+   [
+    "J001",
+    "Front-End Developer Intern",
+    0.0
+   ],
+   [
+    "J002",
+    "Web UI Engineering Intern",
+    0.0
+   ],
+   [
+    "J003",
+    "User Interface Developer Intern",
+    0.0
+   ]
+  ],
+  "keyword_alias": [
+   [
+    "J001",
+    "Front-End Developer Intern",
+    0.0
+   ],
+   [
+    "J002",
+    "Web UI Engineering Intern",
+    0.0
+   ],
+   [
+    "J003",
+    "User Interface Developer Intern",
+    0.0
+   ]
+  ],
+  "sbert": [
+   [
+    "J024",
+    "Supply Chain Analyst Intern",
+    0.428
+   ],
+   [
+    "J008",
+    "Business Intelligence Intern",
+    0.385
+   ],
+   [
+    "J022",
+    "Business Operations Intern",
+    0.385
+   ]
+  ],
+  "hybrid": [
+   [
+    "J024",
+    "Supply Chain Analyst Intern",
+    0.343
+   ],
+   [
+    "J008",
+    "Business Intelligence Intern",
+    0.308
+   ],
+   [
+    "J022",
+    "Business Operations Intern",
+    0.308
+   ]
+  ]
+ },
+ "typos": {
+  "input": "Built a web app with Reactt and Javscript, styled it with CSS, and deployed a Pyhton back end.",
+  "skills_literal": [
+   "css"
+  ],
+  "skills_aliases_negation": [
+   "css"
+  ],
+  "skills_semantic": [
+   "css"
+  ],
+  "skills_semantic_at_0.55": [
+   "css",
+   "react"
+  ],
+  "keyword_literal": [
+   [
+    "J002",
+    "Web UI Engineering Intern",
+    0.25
+   ],
+   [
+    "J001",
+    "Front-End Developer Intern",
+    0.0
+   ],
+   [
+    "J003",
+    "User Interface Developer Intern",
+    0.0
+   ]
+  ],
+  "keyword_alias": [
+   [
+    "J002",
+    "Web UI Engineering Intern",
+    0.167
+   ],
+   [
+    "J001",
+    "Front-End Developer Intern",
+    0.0
+   ],
+   [
+    "J003",
+    "User Interface Developer Intern",
+    0.0
+   ]
+  ],
+  "sbert": [
+   [
+    "J001",
+    "Front-End Developer Intern",
+    0.42
+   ],
+   [
+    "J003",
+    "User Interface Developer Intern",
+    0.358
+   ],
+   [
+    "J002",
+    "Web UI Engineering Intern",
+    0.321
+   ]
+  ],
+  "hybrid": [
+   [
+    "J001",
+    "Front-End Developer Intern",
+    0.336
+   ],
+   [
+    "J002",
+    "Web UI Engineering Intern",
+    0.29
+   ],
+   [
+    "J003",
+    "User Interface Developer Intern",
+    0.286
+   ]
+  ]
+ },
+ "paraphrase_only": {
+  "input": "Packaged the service into portable containers, wrote automated tests for each function, and tracked code changes with branches and pull requests. Exposed HTTP endpoints for a campus app.",
+  "skills_literal": [],
+  "skills_aliases_negation": [],
+  "skills_semantic": [],
+  "skills_semantic_at_0.55": [
+   "docker"
+  ],
+  "keyword_literal": [
+   [
+    "J001",
+    "Front-End Developer Intern",
+    0.0
+   ],
+   [
+    "J002",
+    "Web UI Engineering Intern",
+    0.0
+   ],
+   [
+    "J003",
+    "User Interface Developer Intern",
+    0.0
+   ]
+  ],
+  "keyword_alias": [
+   [
+    "J001",
+    "Front-End Developer Intern",
+    0.0
+   ],
+   [
+    "J002",
+    "Web UI Engineering Intern",
+    0.0
+   ],
+   [
+    "J003",
+    "User Interface Developer Intern",
+    0.0
+   ]
+  ],
+  "sbert": [
+   [
+    "J005",
+    "Platform Services Intern",
+    0.439
+   ],
+   [
+    "J002",
+    "Web UI Engineering Intern",
+    0.428
+   ],
+   [
+    "J006",
+    "Software Engineer Intern (Server)",
+    0.418
+   ]
+  ],
+  "hybrid": [
+   [
+    "J005",
+    "Platform Services Intern",
+    0.351
+   ],
+   [
+    "J002",
+    "Web UI Engineering Intern",
+    0.342
+   ],
+   [
+    "J006",
+    "Software Engineer Intern (Server)",
+    0.334
+   ]
+  ]
+ }
+}

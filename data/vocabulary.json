@@ -22,6 +22,31 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "data": [
+    "Business Intelligence Analysts",
+    "Data Scientists"
+   ],
+   "cyber": [
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ],
+   "business": [
+    "Management Analysts"
+   ],
+   "mechanical": [
+    "Industrial Engineers",
+    "Mechanical Engineers"
+   ],
+   "electrical": [
+    "Computer Hardware Engineers",
+    "Electrical Engineers"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -45,6 +70,26 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "data": [
+    "Business Intelligence Analysts",
+    "Data Scientists"
+   ],
+   "cyber": [
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ],
+   "business": [
+    "Management Analysts"
+   ],
+   "electrical": [
+    "Computer Hardware Engineers"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -68,6 +113,23 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "data": [
+    "Business Intelligence Analysts",
+    "Data Scientists"
+   ],
+   "cyber": [
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ],
+   "business": [
+    "Management Analysts"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -83,6 +145,12 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -101,6 +169,12 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -122,6 +196,19 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "cyber": [
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ],
+   "business": [
+    "Management Analysts"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -144,6 +231,22 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "data": [
+    "Business Intelligence Analysts"
+   ],
+   "cyber": [
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ],
+   "business": [
+    "Management Analysts"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -164,6 +267,15 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "business": [
+    "Management Analysts"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -192,6 +304,30 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "data": [
+    "Business Intelligence Analysts",
+    "Data Scientists"
+   ],
+   "cyber": [
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ],
+   "business": [
+    "Financial and Investment Analysts",
+    "Management Analysts"
+   ],
+   "mechanical": [
+    "Industrial Engineers"
+   ],
+   "electrical": [
+    "Computer Hardware Engineers"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -218,6 +354,29 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "data": [
+    "Business Intelligence Analysts",
+    "Data Scientists"
+   ],
+   "cyber": [
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ],
+   "business": [
+    "Management Analysts"
+   ],
+   "mechanical": [
+    "Industrial Engineers"
+   ],
+   "electrical": [
+    "Computer Hardware Engineers"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -232,6 +391,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": null,
   "source": "team-curated"
  },
@@ -252,6 +412,19 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "data": [
+    "Data Scientists"
+   ],
+   "cyber": [
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -277,6 +450,23 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "data": [
+    "Business Intelligence Analysts",
+    "Data Scientists"
+   ],
+   "cyber": [
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ],
+   "business": [
+    "Management Analysts"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -305,6 +495,30 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "data": [
+    "Business Intelligence Analysts",
+    "Data Scientists"
+   ],
+   "cyber": [
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ],
+   "business": [
+    "Management Analysts"
+   ],
+   "mechanical": [
+    "Industrial Engineers"
+   ],
+   "electrical": [
+    "Computer Hardware Engineers",
+    "Electrical Engineers"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -327,6 +541,18 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "business": [
+    "Management Analysts"
+   ],
+   "mechanical": [
+    "Industrial Engineers"
+   ]
+  },
   "esco": {
    "uri": "http://data.europa.eu/esco/skill/7961413f-61d0-4722-9cd9-20a050a29899",
    "title": "perform software unit testing",
@@ -347,6 +573,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": {
    "uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
    "title": "use object-oriented programming",
@@ -370,6 +597,12 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -395,6 +628,30 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "data": [
+    "Business Intelligence Analysts",
+    "Data Scientists"
+   ],
+   "cyber": [
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ],
+   "business": [
+    "Management Analysts"
+   ],
+   "mechanical": [
+    "Mechanical Engineers"
+   ],
+   "electrical": [
+    "Computer Hardware Engineers",
+    "Electrical Engineers"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -421,6 +678,31 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "data": [
+    "Business Intelligence Analysts",
+    "Data Scientists"
+   ],
+   "cyber": [
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ],
+   "business": [
+    "Management Analysts"
+   ],
+   "mechanical": [
+    "Industrial Engineers",
+    "Mechanical Engineers"
+   ],
+   "electrical": [
+    "Computer Hardware Engineers",
+    "Electrical Engineers"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -450,6 +732,32 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "data": [
+    "Business Intelligence Analysts",
+    "Data Scientists"
+   ],
+   "cyber": [
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ],
+   "business": [
+    "Financial and Investment Analysts",
+    "Management Analysts"
+   ],
+   "mechanical": [
+    "Industrial Engineers",
+    "Mechanical Engineers"
+   ],
+   "electrical": [
+    "Computer Hardware Engineers",
+    "Electrical Engineers"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -471,6 +779,24 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "data": [
+    "Business Intelligence Analysts",
+    "Data Scientists"
+   ],
+   "cyber": [
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ],
+   "business": [
+    "Financial and Investment Analysts",
+    "Management Analysts"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -492,6 +818,19 @@
    "Management Analysts",
    "Software Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers"
+   ],
+   "data": [
+    "Business Intelligence Analysts",
+    "Data Scientists"
+   ],
+   "business": [
+    "Financial and Investment Analysts",
+    "Management Analysts"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -516,6 +855,24 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "data": [
+    "Business Intelligence Analysts",
+    "Data Scientists"
+   ],
+   "business": [
+    "Financial and Investment Analysts",
+    "Management Analysts"
+   ],
+   "mechanical": [
+    "Industrial Engineers",
+    "Mechanical Engineers"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -532,6 +889,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": {
    "uri": "http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833",
    "title": "statistics",
@@ -555,6 +913,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": {
    "uri": "http://data.europa.eu/esco/skill/c3e36d05-8ae8-447f-bb2b-6f9409f85389",
    "title": "deliver visual presentation of data",
@@ -582,6 +941,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": {
    "uri": "http://data.europa.eu/esco/skill/2b92a5b2-6758-4ee3-9fb4-b6387a55cc8f",
    "title": "perform data analysis",
@@ -610,6 +970,7 @@
   ],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": {
    "uri": "http://data.europa.eu/esco/skill/8369c2d6-c100-4cf6-bd83-9668d8678433",
    "title": "utilise machine learning",
@@ -631,6 +992,14 @@
    "Data Scientists",
    "Software Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers"
+   ],
+   "data": [
+    "Data Scientists"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -645,6 +1014,7 @@
    "Scikit-learn"
   ],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -659,6 +1029,7 @@
    "pandas"
   ],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -674,6 +1045,7 @@
    "Jupyter Notebook"
   ],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -686,6 +1058,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": null,
   "source": "team-curated"
  },
@@ -708,6 +1081,23 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "data": [
+    "Business Intelligence Analysts",
+    "Data Scientists"
+   ],
+   "cyber": [
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ],
+   "business": [
+    "Management Analysts"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -720,6 +1110,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": null,
   "source": "team-curated"
  },
@@ -734,6 +1125,7 @@
    "Wireshark"
   ],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -748,6 +1140,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": null,
   "source": "team-curated"
  },
@@ -777,6 +1170,31 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "data": [
+    "Business Intelligence Analysts",
+    "Data Scientists"
+   ],
+   "cyber": [
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ],
+   "business": [
+    "Management Analysts"
+   ],
+   "mechanical": [
+    "Industrial Engineers",
+    "Mechanical Engineers"
+   ],
+   "electrical": [
+    "Computer Hardware Engineers",
+    "Electrical Engineers"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -796,6 +1214,15 @@
    "Network and Computer Systems Administrators",
    "Software Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers"
+   ],
+   "cyber": [
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -817,6 +1244,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": {
    "uri": "http://data.europa.eu/esco/skill/e5b5053e-0ef6-4c4e-a3f2-42f955f4322c",
    "title": "implement a firewall",
@@ -844,6 +1272,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": {
    "uri": "http://data.europa.eu/esco/skill/f4a85869-1855-45d5-a43c-7ee8cd451996",
    "title": "perform security vulnerability assessments",
@@ -866,6 +1295,7 @@
    "Metasploit"
   ],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -880,6 +1310,7 @@
    "Tenable Nessus"
   ],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -894,6 +1325,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": {
    "uri": "http://data.europa.eu/esco/skill/bd14968e-e409-45af-b362-3495ed7b10e0",
    "title": "cloud technologies",
@@ -913,6 +1345,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": null,
   "source": "team-curated"
  },
@@ -932,6 +1365,11 @@
   "onet_hot_technology_in": [
    "Financial and Investment Analysts"
   ],
+  "onet_hot_technology_by_domain": {
+   "business": [
+    "Financial and Investment Analysts"
+   ]
+  },
   "esco": {
    "uri": "http://data.europa.eu/esco/skill/ecc18804-a466-40d9-98b4-fba5cd67dd4b",
    "title": "accounting",
@@ -963,6 +1401,30 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "data": [
+    "Business Intelligence Analysts"
+   ],
+   "cyber": [
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ],
+   "business": [
+    "Financial and Investment Analysts",
+    "Management Analysts"
+   ],
+   "mechanical": [
+    "Industrial Engineers",
+    "Mechanical Engineers"
+   ],
+   "electrical": [
+    "Electrical Engineers"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -990,6 +1452,31 @@
    "Network and Computer Systems Administrators",
    "Software Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers"
+   ],
+   "data": [
+    "Business Intelligence Analysts",
+    "Data Scientists"
+   ],
+   "cyber": [
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ],
+   "business": [
+    "Financial and Investment Analysts",
+    "Management Analysts"
+   ],
+   "mechanical": [
+    "Industrial Engineers",
+    "Mechanical Engineers"
+   ],
+   "electrical": [
+    "Computer Hardware Engineers",
+    "Electrical Engineers"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -1012,6 +1499,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": {
    "uri": "http://data.europa.eu/esco/skill/74688c5d-2af1-4f7a-9d1c-00e808eaa1e6",
    "title": "budgetary principles",
@@ -1064,6 +1552,30 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "data": [
+    "Business Intelligence Analysts"
+   ],
+   "cyber": [
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ],
+   "business": [
+    "Financial and Investment Analysts",
+    "Management Analysts"
+   ],
+   "mechanical": [
+    "Industrial Engineers",
+    "Mechanical Engineers"
+   ],
+   "electrical": [
+    "Electrical Engineers"
+   ]
+  },
   "esco": {
    "uri": "http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388",
    "title": "project management",
@@ -1107,6 +1619,30 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "data": [
+    "Business Intelligence Analysts"
+   ],
+   "cyber": [
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ],
+   "business": [
+    "Financial and Investment Analysts",
+    "Management Analysts"
+   ],
+   "mechanical": [
+    "Industrial Engineers",
+    "Mechanical Engineers"
+   ],
+   "electrical": [
+    "Electrical Engineers"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -1121,6 +1657,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": {
    "uri": "http://data.europa.eu/esco/skill/8770350e-746f-4adb-9556-18ca68104be6",
    "title": "market research",
@@ -1145,6 +1682,15 @@
    "Industrial Engineers",
    "Mechanical Engineers"
   ],
+  "onet_hot_technology_by_domain": {
+   "mechanical": [
+    "Industrial Engineers",
+    "Mechanical Engineers"
+   ],
+   "electrical": [
+    "Electrical Engineers"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -1165,6 +1711,16 @@
    "Industrial Engineers",
    "Mechanical Engineers"
   ],
+  "onet_hot_technology_by_domain": {
+   "mechanical": [
+    "Industrial Engineers",
+    "Mechanical Engineers"
+   ],
+   "electrical": [
+    "Computer Hardware Engineers",
+    "Electrical Engineers"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -1178,6 +1734,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": {
    "uri": "http://data.europa.eu/esco/skill/e3688cae-7a28-4405-88b5-6b87179e0d76",
    "title": "interpret geometric dimensions and tolerances",
@@ -1197,6 +1754,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": null,
   "source": "team-curated"
  },
@@ -1214,6 +1772,7 @@
    "Ansys Fluent"
   ],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -1240,6 +1799,31 @@
    "Software Developers",
    "Web Developers"
   ],
+  "onet_hot_technology_by_domain": {
+   "software": [
+    "Software Developers",
+    "Web Developers"
+   ],
+   "data": [
+    "Business Intelligence Analysts",
+    "Data Scientists"
+   ],
+   "cyber": [
+    "Information Security Analysts"
+   ],
+   "business": [
+    "Financial and Investment Analysts",
+    "Management Analysts"
+   ],
+   "mechanical": [
+    "Industrial Engineers",
+    "Mechanical Engineers"
+   ],
+   "electrical": [
+    "Computer Hardware Engineers",
+    "Electrical Engineers"
+   ]
+  },
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -1253,6 +1837,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": null,
   "source": "team-curated"
  },
@@ -1268,6 +1853,7 @@
    "PTC Creo Parametric"
   ],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -1288,6 +1874,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": {
    "uri": "http://data.europa.eu/esco/skill/0550431f-9c8b-4204-9c45-59bc5feacf06",
    "title": "continuous improvement philosophies",
@@ -1312,6 +1899,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": null,
   "source": "team-curated"
  },
@@ -1324,6 +1912,7 @@
    "Minitab"
   ],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -1342,6 +1931,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": {
    "uri": "http://data.europa.eu/esco/skill/6468e5fb-f3be-4025-87be-4b6556755c61",
    "title": "programmable logic controller",
@@ -1365,6 +1955,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": {
    "uri": "http://data.europa.eu/esco/skill/2180bd8c-86de-4889-8165-adac902eee9d",
    "title": "embedded systems",
@@ -1385,6 +1976,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": null,
   "source": "team-curated"
  },
@@ -1400,6 +1992,7 @@
    "Verilog"
   ],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -1417,6 +2010,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": {
    "uri": "http://data.europa.eu/esco/skill/9ba355be-f119-42b6-a7d6-52f6ce2e4a3f",
    "title": "design circuits using CAD",
@@ -1450,6 +2044,7 @@
    "Altium Designer"
   ],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": {
    "uri": "http://data.europa.eu/esco/skill/77bf865e-6360-424f-9d77-ce03918c7dcf",
    "title": "design circuit boards",
@@ -1476,6 +2071,7 @@
    "MathWorks Simulink"
   ],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -1491,6 +2087,7 @@
    "National Instruments LabVIEW"
   ],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": null,
   "source": "O*NET 30.0"
  },
@@ -1504,6 +2101,7 @@
   "case_sensitive_aliases": [],
   "onet_examples": [],
   "onet_hot_technology_in": [],
+  "onet_hot_technology_by_domain": {},
   "esco": {
    "uri": "http://data.europa.eu/esco/skill/cfa2be0d-96d5-4017-a866-962efb9c5070",
    "title": "signal processing",

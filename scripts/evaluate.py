@@ -92,6 +92,36 @@ def bootstrap_ci(rows, k, n=2000, seed=365):
     return [ms[int(0.025 * n)], ms[int(0.975 * n) - 1]]
 
 
+def paired_diff(a_rows, b_rows, n=2000, seed=365):
+    """Mean nDCG@3 difference (a - b) over the same resumes, with a paired bootstrap 95% CI."""
+    rng = random.Random(seed)
+    d = [x["ndcg_at_3"] - y["ndcg_at_3"] for x, y in zip(a_rows, b_rows)]
+    ms = sorted(sum(rng.choice(d) for _ in d) / len(d) for _ in range(n))
+    return {"mean": sum(d) / len(d), "ci95": [ms[int(0.025 * n)], ms[int(0.975 * n) - 1]],
+            "wins": sum(v > 1e-9 for v in d), "ties": sum(abs(v) <= 1e-9 for v in d), "losses": sum(v < -1e-9 for v in d)}
+
+
+def by_domain(rows):
+    dom = {r["id"]: r["domain"] for r in RESUMES}
+    out = {}
+    for x in rows:
+        out.setdefault(dom[x["id"]], []).append(x["ndcg_at_3"])
+    return {k: round(sum(v) / len(v), 3) for k, v in out.items()}
+
+
+def errors(rows):
+    """Test resumes where the hybrid's top result is not the student's target sub-role."""
+    info = {r["id"]: r for r in RESUMES}
+    post = {p["id"]: p for p in POSTINGS}
+    out = []
+    for x in rows:
+        if x["target_hit_at_1"] < 1 or x["p_at_3"] < 1:
+            r = info[x["id"]]
+            out.append({"resume": x["id"], "target": r["target_subrole"], "secondary_domain": r["secondary_domain"],
+                        "top3": [(p, post[p]["subrole"], REL[x["id"]][p]) for p in x["top3"]]})
+    return out
+
+
 def tune_hybrid(thr):
     grid = [round(0.1 * i, 1) for i in range(11)]
     scores = {w: mean(run_method(DEV, "hybrid", {"semantic_threshold": thr, "hybrid_weight": w}), "ndcg_at_3") for w in grid}
@@ -117,7 +147,7 @@ def main():
     if a.stage == "cp3":
         w, hybrid_scores = tune_hybrid(thr)
         params["hybrid_weight"] = w
-        methods += ["jobbert", "hybrid"]
+        methods += ["jobbert", "hybrid", "hybrid_no_semantic_skills"]
 
     per_resume, ranking = {}, {}
     for m in methods:
@@ -128,6 +158,17 @@ def main():
             ranking[m]["ndcg_at_3_95ci"] = bootstrap_ci(rows, "ndcg_at_3")
             ranking[m]["p_at_3_95ci"] = bootstrap_ci(rows, "p_at_3")
 
+    extra = {}
+    if a.stage == "cp3":
+        extra["paired_bootstrap_ndcg_diff"] = {
+            f"hybrid_minus_{b}": paired_diff(per_resume["hybrid"], per_resume[b]) for b in methods if b != "hybrid"}
+        extra["ndcg_by_domain"] = {m: by_domain(per_resume[m]) for m in methods}
+        extra["hybrid_errors"] = errors(per_resume["hybrid"])
+        extra["semantic_threshold_sensitivity_test"] = {
+            str(t): {k: round(v, 3) for k, v in prf(TEST, "semantic", t).items() if k in ("precision", "recall", "f1")}
+                    | {"paraphrase_only_recall": round(prf(TEST, "semantic", t)["recall_by_form"]["paraphrase_only"], 3)}
+            for t in (0.50, 0.55, 0.60, thr)}
+
     result = {
         "stage": a.stage,
         "dataset": {"resumes": len(RESUMES), "development": len(DEV), "test": len(TEST), "postings": len(POSTINGS),
@@ -137,6 +178,7 @@ def main():
                                  "hybrid_weight_dev_ndcg": hybrid_scores},
         "skill_extraction_test": extraction,
         "ranking_test": ranking,
+        **extra,
         "environment": {"python": platform.python_version(), "sbert_model": S.MODEL_NAME,
                         "jobbert_model": R.JOBBERT if a.stage == "cp3" else None, "runtime_seconds": round(time.time() - t0, 1)},
         "caveat": "Synthetic resumes/postings written by one generator; relevance from a target-role rubric, not human raters. "

@@ -10,7 +10,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 NAMES = {"keyword_literal": "Keyword (CP1 baseline)", "keyword_alias": "Keyword + aliases", "tfidf": "TF-IDF",
-         "sbert": "Sentence-BERT", "jobbert": "JobBERT-v2", "hybrid": "Hybrid (skills + SBERT)",
+         "sbert": "Sentence-BERT", "jobbert": "JobBERT-v2", "hybrid": "Hybrid (skills + SBERT)", "hybrid_no_semantic_skills": "Hybrid, keyword skills (ablation)",
          "literal": "Literal keywords", "aliases": "Aliases", "aliases+negation": "Aliases + negation",
          "semantic": "Aliases + negation + SBERT"}
 
@@ -23,10 +23,11 @@ def hbars(ax, labels, values, title, xlabel, ci=None, highlight=0):
                 hatch="///" if base else None)
         if ci:
             ax.plot(ci[i], [yi, yi], color="black", linewidth=1)
-        ax.text(min(v, 1.0) + 0.015, yi + (0.22 if ci else 0), f"{v:.2f}", va="center", fontsize=8)
+        x = max(v, ci[i][1]) if ci else v
+        ax.text(x + 0.02, yi, f"{v:.2f}", va="center", fontsize=8)
     ax.set_yticks(list(y))
     ax.set_yticklabels(labels, fontsize=8)
-    ax.set_xlim(0, 1.12)
+    ax.set_xlim(0, 1.15)
     ax.set_xlabel(xlabel, fontsize=8)
     ax.set_title(title, fontsize=9, loc="left")
     ax.tick_params(axis="x", labelsize=7)
@@ -42,7 +43,7 @@ def main():
     a = ap.parse_args()
     m = json.loads((ROOT / "results" / a.stage / "metrics.json").read_text())
     ex, rk = m["skill_extraction_test"], m["ranking_test"]
-    fig, axes = plt.subplots(1, 2, figsize=(7.2, 2.6), dpi=200)
+    fig, axes = plt.subplots(1, 2, figsize=(7.4, 2.9), dpi=200)
     hbars(axes[0], [NAMES[k] for k in ex], [v["f1"] for v in ex.values()], "Skill extraction (test resumes)", "Micro F1")
     cis = [v.get("ndcg_at_3_95ci") for v in rk.values()]
     hbars(axes[1], [NAMES[k] for k in rk], [v["ndcg_at_3"] for v in rk.values()], "Posting ranking (test resumes)",

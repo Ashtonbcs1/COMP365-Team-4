@@ -55,6 +55,9 @@ def main():
             raise SystemExit(f"{key}: O*NET example not found: {missing}")
         aliases = list(dict.fromkeys(s["aliases"] + [e for e in s["onet"] if e.lower() != s["label"].lower()]))
         hot_in = sorted({occ[c] for e in s["onet"] for c in hot.get(e, ()) if c in target_codes})
+        hot_by_domain = {d: sorted({occ[c] for e in s["onet"] for c in hot.get(e, ()) if c in codes})
+                         for d, codes in OCCUPATIONS.items()}
+        hot_by_domain = {d: v for d, v in hot_by_domain.items() if v}
         esco_info = None
         if key in ESCO_TITLES:
             title = ESCO_TITLES[key]
@@ -83,6 +86,7 @@ def main():
             "case_sensitive_aliases": s.get("case_aliases", []),
             "onet_examples": s["onet"],
             "onet_hot_technology_in": hot_in,
+            "onet_hot_technology_by_domain": hot_by_domain,
             "esco": esco_info,
             "source": "O*NET 30.0" if s["onet"] else ("ESCO + team" if esco_info else "team-curated"),
         }

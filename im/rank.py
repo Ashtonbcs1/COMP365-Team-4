@@ -7,6 +7,7 @@ sbert            Sentence-BERT (all-MiniLM-L6-v2) cosine similarity of mean-pool
 jobbert          Same as sbert but with TechWolf/JobBERT-v2, a model tuned on job-title text.
 hybrid           w * semantic skill coverage + (1 - w) * sbert similarity; w and the semantic threshold are
                  tuned on development resumes only.
+hybrid_no_semantic_skills  Ablation of hybrid: identical blend, but skill coverage uses keywords only.
 """
 from functools import lru_cache
 
@@ -76,8 +77,11 @@ def rank(text, postings, method="hybrid", params=None, top_k=None):
         rows = coverage_rows(found, postings, "aliases")  # explanations only; score is the similarity
         for r, s in zip(rows, sims):
             r["score"] = float(s)
-    elif method == "hybrid":
-        found = set(S.extract_semantic(text, params["semantic_threshold"]))
+    elif method in {"hybrid", "hybrid_no_semantic_skills"}:
+        if method == "hybrid":
+            found = set(S.extract_semantic(text, params["semantic_threshold"]))
+        else:  # ablation: same blend, but skills come from keywords only
+            found = set(S.extract_keywords(text, "aliases", negation=True))
         rows = coverage_rows(found, postings, "aliases")
         sims = similarity(text, postings, "sbert")
         w = params["hybrid_weight"]
