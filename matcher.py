@@ -1,37 +1,52 @@
-"""Deterministic keyword baseline and alias-normalized variant. No learned model."""
-import argparse, json, re
+"""Command-line matcher. Prints the top postings for one resume as JSON.
+
+  python matcher.py --resume-id R049 --method hybrid
+  python matcher.py --resume-file my_resume.pdf --method keyword_alias
+Scores are application guidance, not hiring probabilities.
+"""
+import argparse, json
 from pathlib import Path
-ROOT=Path(__file__).resolve().parent
-VOCAB=json.loads((ROOT/'data/vocabulary.json').read_text())
-def contains(text,phrase):
-    return re.search(r'(?<!\w)'+re.escape(phrase)+r'(?!\w)',text,re.I) is not None
 
-def extract(text,mode='literal'):
-    if mode not in {'literal','aliases'}: raise ValueError('Unknown mode')
-    return {skill for skill,aliases in VOCAB.items()
-            if any(contains(text,p) for p in ([skill] if mode=='literal' else [skill]+aliases))}
+from im import rank as R
+from im.io import read_path
 
-def rank(text,postings,mode='literal',top_k=3):
-    found=extract(text,mode); rows=[]
-    for job in postings:
-        required=extract(job['text'],mode)
-        overlap=found & required
-        rows.append({'posting_id':job['id'],'title':job['title'],
-                     'score':len(overlap)/len(required) if required else 0.0,
-                     'matched_skills':sorted(overlap),'missing_skills':sorted(required-found)})
-    return sorted(rows,key=lambda r:(-r['score'],r['posting_id']))[:top_k]
+ROOT = Path(__file__).resolve().parent
+METHODS = ["keyword_literal", "keyword_alias", "tfidf", "sbert", "jobbert", "hybrid"]
+
+
+def tuned_params():
+    """Use the development-tuned settings from the latest evaluation if present."""
+    for stage in ("cp3", "cp2"):
+        f = ROOT / "results" / stage / "metrics.json"
+        if f.exists():
+            t = json.loads(f.read_text())["tuned_on_development"]
+            return {"semantic_threshold": t["semantic_threshold"], "hybrid_weight": t["hybrid_weight"] or 0.5}
+    return {}
+
 
 def main():
-    p=argparse.ArgumentParser(description='Rank postings by skill coverage; scores are not hiring probabilities.')
-    p.add_argument('--resume-id',default='R007'); p.add_argument('--resume-file',type=Path)
-    p.add_argument('--postings',type=Path,default=ROOT/'data/postings.json')
-    p.add_argument('--mode',choices=['literal','aliases'],default='literal')
-    a=p.parse_args(); jobs=json.loads(a.postings.read_text())
-    if a.resume_file: text=a.resume_file.read_text()
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    src = ap.add_mutually_exclusive_group()
+    src.add_argument("--resume-id", default="R049")
+    src.add_argument("--resume-file", type=Path, help=".txt, .pdf, or .docx you have permission to use")
+    ap.add_argument("--postings", type=Path, default=ROOT / "data/postings.json")
+    ap.add_argument("--method", choices=METHODS, default="hybrid")
+    ap.add_argument("--top-k", type=int, default=3)
+    a = ap.parse_args()
+    postings = json.loads(a.postings.read_text())
+    if a.resume_file:
+        text = read_path(a.resume_file)
     else:
-        candidates=json.loads((ROOT/'data/resumes.json').read_text())
-        matches=[r for r in candidates if r['id']==a.resume_id]
-        if not matches: p.error('Unknown resume id')
-        text=matches[0]['text']
-    print(json.dumps({'mode':a.mode,'rankings':rank(text,jobs,a.mode)},indent=2))
-if __name__=='__main__': main()
+        match = [r for r in json.loads((ROOT / "data/resumes.json").read_text()) if r["id"] == a.resume_id]
+        if not match:
+            ap.error("unknown resume id")
+        text = match[0]["text"]
+    if len(text.split()) < 15:
+        print(json.dumps({"warning": "Resume text is too short to rank reliably (under 15 words)."}))
+        return
+    rows = R.rank(text, postings, a.method, tuned_params(), a.top_k)
+    print(json.dumps({"method": a.method, "rankings": rows}, indent=2))
+
+
+if __name__ == "__main__":
+    main()

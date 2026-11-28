@@ -1,0 +1,145 @@
+{
+ "stage": "cp2",
+ "dataset": {
+  "resumes": 60,
+  "development": 36,
+  "test": 24,
+  "postings": 36,
+  "vocabulary_skills": 71
+ },
+ "tuned_on_development": {
+  "semantic_threshold": 0.7,
+  "semantic_threshold_dev_f1": {
+   "0.4": 0.7977315689981095,
+   "0.42": 0.8203125,
+   "0.44": 0.843813387423935,
+   "0.46": 0.8742004264392323,
+   "0.48": 0.9030837004405285,
+   "0.5": 0.9086859688195991,
+   "0.52": 0.9293849658314352,
+   "0.54": 0.9354838709677419,
+   "0.56": 0.9398148148148149,
+   "0.58": 0.9417249417249417,
+   "0.6": 0.957345971563981,
+   "0.62": 0.957345971563981,
+   "0.64": 0.9596199524940617,
+   "0.66": 0.964200477326969,
+   "0.68": 0.964200477326969,
+   "0.7": 0.9665071770334929,
+   "0.72": 0.9665071770334929,
+   "0.74": 0.9665071770334929,
+   "0.76": 0.9665071770334929,
+   "0.78": 0.9665071770334929,
+   "0.8": 0.9665071770334929
+  },
+  "hybrid_weight": null,
+  "hybrid_weight_dev_ndcg": null
+ },
+ "skill_extraction_test": {
+  "literal": {
+   "tp": 94,
+   "fp": 3,
+   "fn": 54,
+   "precision": 0.9690721649484536,
+   "recall": 0.6351351351351351,
+   "f1": 0.7673469387755101,
+   "negated_skill_false_positives": 3,
+   "recall_by_form": {
+    "alias": 0.30357142857142855,
+    "literal": 1.0,
+    "paraphrase_only": 0.0
+   },
+   "skills_by_form": {
+    "literal": 77,
+    "alias": 56,
+    "paraphrase_only": 15
+   }
+  },
+  "aliases": {
+   "tp": 133,
+   "fp": 6,
+   "fn": 15,
+   "precision": 0.9568345323741008,
+   "recall": 0.8986486486486487,
+   "f1": 0.926829268292683,
+   "negated_skill_false_positives": 6,
+   "recall_by_form": {
+    "alias": 1.0,
+    "literal": 1.0,
+    "paraphrase_only": 0.0
+   },
+   "skills_by_form": {
+    "literal": 77,
+    "alias": 56,
+    "paraphrase_only": 15
+   }
+  },
+  "aliases+negation": {
+   "tp": 133,
+   "fp": 0,
+   "fn": 15,
+   "precision": 1.0,
+   "recall": 0.8986486486486487,
+   "f1": 0.9466192170818506,
+   "negated_skill_false_positives": 0,
+   "recall_by_form": {
+    "alias": 1.0,
+    "literal": 1.0,
+    "paraphrase_only": 0.0
+   },
+   "skills_by_form": {
+    "literal": 77,
+    "alias": 56,
+    "paraphrase_only": 15
+   }
+  },
+  "semantic": {
+   "tp": 134,
+   "fp": 0,
+   "fn": 14,
+   "precision": 1.0,
+   "recall": 0.9054054054054054,
+   "f1": 0.950354609929078,
+   "negated_skill_false_positives": 0,
+   "recall_by_form": {
+    "alias": 1.0,
+    "literal": 1.0,
+    "paraphrase_only": 0.06666666666666667
+   },
+   "skills_by_form": {
+    "literal": 77,
+    "alias": 56,
+    "paraphrase_only": 15
+   }
+  }
+ },
+ "ranking_test": {
+  "keyword_literal": {
+   "p_at_3": 0.9166666666666666,
+   "ndcg_at_3": 0.8593372338555173,
+   "target_hit_at_1": 0.8333333333333334
+  },
+  "keyword_alias": {
+   "p_at_3": 0.9861111111111112,
+   "ndcg_at_3": 0.9347570291091748,
+   "target_hit_at_1": 0.9166666666666666
+  },
+  "tfidf": {
+   "p_at_3": 0.9305555555555555,
+   "ndcg_at_3": 0.8243544070454517,
+   "target_hit_at_1": 0.8333333333333334
+  },
+  "sbert": {
+   "p_at_3": 0.8888888888888888,
+   "ndcg_at_3": 0.8100220488426645,
+   "target_hit_at_1": 0.75
+  }
+ },
+ "environment": {
+  "python": "3.13.18",
+  "sbert_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "jobbert_model": null,
+  "runtime_seconds": 36.2
+ },
+ "caveat": "Synthetic resumes/postings written by one generator; relevance from a target-role rubric, not human raters. Test resumes use separate sentence pools and paraphrases from development resumes."
+}

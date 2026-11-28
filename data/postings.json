@@ -1,282 +1,650 @@
 [
-  {
-    "id": "J001",
-    "domain": "software",
-    "title": "Synthetic Software Internship 1",
-    "text": "Educational mock posting. Desired skills: python, java, git, sql, javascript. Student project experience welcome.",
-    "expected_skills": [
-      "python",
-      "java",
-      "git",
-      "sql",
-      "javascript"
-    ],
-    "source": "synthetic mock posting; not an employer or current vacancy"
-  },
-  {
-    "id": "J002",
-    "domain": "software",
-    "title": "Synthetic Software Internship 2",
-    "text": "Educational mock posting. Desired skills: java, git, sql, javascript, html. Student project experience welcome.",
-    "expected_skills": [
-      "java",
-      "git",
-      "sql",
-      "javascript",
-      "html"
-    ],
-    "source": "synthetic mock posting; not an employer or current vacancy"
-  },
-  {
-    "id": "J003",
-    "domain": "software",
-    "title": "Synthetic Software Internship 3",
-    "text": "Educational mock posting. Desired skills: git, sql, javascript, html, css. Student project experience welcome.",
-    "expected_skills": [
-      "git",
-      "sql",
-      "javascript",
-      "html",
-      "css"
-    ],
-    "source": "synthetic mock posting; not an employer or current vacancy"
-  },
-  {
-    "id": "J004",
-    "domain": "software",
-    "title": "Synthetic Software Internship 4",
-    "text": "Educational mock posting. Desired skills: sql, javascript, html, css, testing. Student project experience welcome.",
-    "expected_skills": [
-      "sql",
-      "javascript",
-      "html",
-      "css",
-      "testing"
-    ],
-    "source": "synthetic mock posting; not an employer or current vacancy"
-  },
-  {
-    "id": "J005",
-    "domain": "data",
-    "title": "Synthetic Data Internship 1",
-    "text": "Educational mock posting. Desired skills: python, sql, excel, statistics, tableau. Student project experience welcome.",
-    "expected_skills": [
-      "python",
-      "sql",
-      "excel",
-      "statistics",
-      "tableau"
-    ],
-    "source": "synthetic mock posting; not an employer or current vacancy"
-  },
-  {
-    "id": "J006",
-    "domain": "data",
-    "title": "Synthetic Data Internship 2",
-    "text": "Educational mock posting. Desired skills: sql, excel, statistics, tableau, pandas. Student project experience welcome.",
-    "expected_skills": [
-      "sql",
-      "excel",
-      "statistics",
-      "tableau",
-      "pandas"
-    ],
-    "source": "synthetic mock posting; not an employer or current vacancy"
-  },
-  {
-    "id": "J007",
-    "domain": "data",
-    "title": "Synthetic Data Internship 3",
-    "text": "Educational mock posting. Desired skills: excel, statistics, tableau, pandas, machine learning. Student project experience welcome.",
-    "expected_skills": [
-      "excel",
-      "statistics",
-      "tableau",
-      "pandas",
-      "machine learning"
-    ],
-    "source": "synthetic mock posting; not an employer or current vacancy"
-  },
-  {
-    "id": "J008",
-    "domain": "data",
-    "title": "Synthetic Data Internship 4",
-    "text": "Educational mock posting. Desired skills: statistics, tableau, pandas, machine learning, data visualization. Student project experience welcome.",
-    "expected_skills": [
-      "statistics",
-      "tableau",
-      "pandas",
-      "machine learning",
-      "data visualization"
-    ],
-    "source": "synthetic mock posting; not an employer or current vacancy"
-  },
-  {
-    "id": "J009",
-    "domain": "cybersecurity",
-    "title": "Synthetic Cybersecurity Internship 1",
-    "text": "Educational mock posting. Desired skills: python, linux, networking, security, wireshark. Student project experience welcome.",
-    "expected_skills": [
-      "python",
-      "linux",
-      "networking",
-      "security",
-      "wireshark"
-    ],
-    "source": "synthetic mock posting; not an employer or current vacancy"
-  },
-  {
-    "id": "J010",
-    "domain": "cybersecurity",
-    "title": "Synthetic Cybersecurity Internship 2",
-    "text": "Educational mock posting. Desired skills: linux, networking, security, wireshark, incident response. Student project experience welcome.",
-    "expected_skills": [
-      "linux",
-      "networking",
-      "security",
-      "wireshark",
-      "incident response"
-    ],
-    "source": "synthetic mock posting; not an employer or current vacancy"
-  },
-  {
-    "id": "J011",
-    "domain": "cybersecurity",
-    "title": "Synthetic Cybersecurity Internship 3",
-    "text": "Educational mock posting. Desired skills: networking, security, wireshark, incident response, git. Student project experience welcome.",
-    "expected_skills": [
-      "networking",
-      "security",
-      "wireshark",
-      "incident response",
-      "git"
-    ],
-    "source": "synthetic mock posting; not an employer or current vacancy"
-  },
-  {
-    "id": "J012",
-    "domain": "cybersecurity",
-    "title": "Synthetic Cybersecurity Internship 4",
-    "text": "Educational mock posting. Desired skills: security, wireshark, incident response, git, testing. Student project experience welcome.",
-    "expected_skills": [
-      "security",
-      "wireshark",
-      "incident response",
-      "git",
-      "testing"
-    ],
-    "source": "synthetic mock posting; not an employer or current vacancy"
-  },
-  {
-    "id": "J013",
-    "domain": "business",
-    "title": "Synthetic Business Internship 1",
-    "text": "Educational mock posting. Desired skills: excel, communication, project management, accounting, marketing. Student project experience welcome.",
-    "expected_skills": [
-      "excel",
-      "communication",
-      "project management",
-      "accounting",
-      "marketing"
-    ],
-    "source": "synthetic mock posting; not an employer or current vacancy"
-  },
-  {
-    "id": "J014",
-    "domain": "business",
-    "title": "Synthetic Business Internship 2",
-    "text": "Educational mock posting. Desired skills: communication, project management, accounting, marketing, data visualization. Student project experience welcome.",
-    "expected_skills": [
-      "communication",
-      "project management",
-      "accounting",
-      "marketing",
-      "data visualization"
-    ],
-    "source": "synthetic mock posting; not an employer or current vacancy"
-  },
-  {
-    "id": "J015",
-    "domain": "business",
-    "title": "Synthetic Business Internship 3",
-    "text": "Educational mock posting. Desired skills: project management, accounting, marketing, data visualization, statistics. Student project experience welcome.",
-    "expected_skills": [
-      "project management",
-      "accounting",
-      "marketing",
-      "data visualization",
-      "statistics"
-    ],
-    "source": "synthetic mock posting; not an employer or current vacancy"
-  },
-  {
-    "id": "J016",
-    "domain": "business",
-    "title": "Synthetic Business Internship 4",
-    "text": "Educational mock posting. Desired skills: accounting, marketing, data visualization, statistics, sql. Student project experience welcome.",
-    "expected_skills": [
-      "accounting",
-      "marketing",
-      "data visualization",
-      "statistics",
-      "sql"
-    ],
-    "source": "synthetic mock posting; not an employer or current vacancy"
-  },
-  {
-    "id": "J017",
-    "domain": "mechanical",
-    "title": "Synthetic Mechanical Internship 1",
-    "text": "Educational mock posting. Desired skills: cad, solidworks, matlab, manufacturing, thermodynamics. Student project experience welcome.",
-    "expected_skills": [
-      "cad",
-      "solidworks",
-      "matlab",
-      "manufacturing",
-      "thermodynamics"
-    ],
-    "source": "synthetic mock posting; not an employer or current vacancy"
-  },
-  {
-    "id": "J018",
-    "domain": "mechanical",
-    "title": "Synthetic Mechanical Internship 2",
-    "text": "Educational mock posting. Desired skills: solidworks, matlab, manufacturing, thermodynamics, testing. Student project experience welcome.",
-    "expected_skills": [
-      "solidworks",
-      "matlab",
-      "manufacturing",
-      "thermodynamics",
-      "testing"
-    ],
-    "source": "synthetic mock posting; not an employer or current vacancy"
-  },
-  {
-    "id": "J019",
-    "domain": "mechanical",
-    "title": "Synthetic Mechanical Internship 3",
-    "text": "Educational mock posting. Desired skills: matlab, manufacturing, thermodynamics, testing, project management. Student project experience welcome.",
-    "expected_skills": [
-      "matlab",
-      "manufacturing",
-      "thermodynamics",
-      "testing",
-      "project management"
-    ],
-    "source": "synthetic mock posting; not an employer or current vacancy"
-  },
-  {
-    "id": "J020",
-    "domain": "mechanical",
-    "title": "Synthetic Mechanical Internship 4",
-    "text": "Educational mock posting. Desired skills: manufacturing, thermodynamics, testing, project management, excel. Student project experience welcome.",
-    "expected_skills": [
-      "manufacturing",
-      "thermodynamics",
-      "testing",
-      "project management",
-      "excel"
-    ],
-    "source": "synthetic mock posting; not an employer or current vacancy"
-  }
+ {
+  "id": "J001",
+  "domain": "software",
+  "subrole": "frontend",
+  "title": "Front-End Developer Intern",
+  "text": "Front-End Developer Intern at a university research center.\nWhat you will do: Turn design mockups into working screens. Improve page speed and accessibility.\nRequired: unit testing, HTML5, REST API, JS, Git.\nNice to have: React.js.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "git",
+   "html",
+   "javascript",
+   "rest api",
+   "unit testing"
+  ],
+  "preferred_skills": [
+   "react"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J002",
+  "domain": "software",
+  "subrole": "frontend",
+  "title": "Web UI Engineering Intern",
+  "text": "Web UI Engineering Intern at an automotive supplier.\nWhat you will do: Build pages customers use to manage their accounts. Improve page speed and accessibility.\nRequired: CSS, JS, HTML, version control, REST API.\nNice to have: unit testing.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "css",
+   "git",
+   "html",
+   "javascript",
+   "rest api"
+  ],
+  "preferred_skills": [
+   "unit testing"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J003",
+  "domain": "software",
+  "subrole": "frontend",
+  "title": "User Interface Developer Intern",
+  "text": "User Interface Developer Intern at an engineering consulting firm.\nWhat you will do: Turn design mockups into working screens. Build pages customers use to manage their accounts.\nRequired: REST API, JavaScript, TypeScript, Git, React.\nNice to have: Figma.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "git",
+   "javascript",
+   "react",
+   "rest api",
+   "typescript"
+  ],
+  "preferred_skills": [
+   "figma"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J004",
+  "domain": "software",
+  "subrole": "backend",
+  "title": "Back-End Software Engineering Intern",
+  "text": "Back-End Software Engineering Intern at an automotive supplier.\nWhat you will do: Help design data storage for new features. Write services that process orders and payments.\nRequired: Git, SQL, NodeJS, RESTful, unit testing.\nNice to have: object-oriented programming.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "git",
+   "node.js",
+   "rest api",
+   "sql",
+   "unit testing"
+  ],
+  "preferred_skills": [
+   "object-oriented programming"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J005",
+  "domain": "software",
+  "subrole": "backend",
+  "title": "Platform Services Intern",
+  "text": "Platform Services Intern at a health-care technology startup.\nWhat you will do: Improve reliability of internal tools. Help design data storage for new features.\nRequired: Git, Oracle Java, Python3, AWS, web APIs.\nNice to have: unit testing.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "aws",
+   "git",
+   "java",
+   "python",
+   "rest api"
+  ],
+  "preferred_skills": [
+   "unit testing"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J006",
+  "domain": "software",
+  "subrole": "backend",
+  "title": "Software Engineer Intern (Server)",
+  "text": "Software Engineer Intern (Server) at a utility company.\nWhat you will do: Write services that process orders and payments. Help design data storage for new features.\nRequired: Python, SQL, Git, Java, Express.js.\nNice to have: unit testing.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "git",
+   "java",
+   "node.js",
+   "python",
+   "sql"
+  ],
+  "preferred_skills": [
+   "unit testing"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J007",
+  "domain": "data",
+  "subrole": "analytics",
+  "title": "Data Analyst Intern",
+  "text": "Data Analyst Intern at an engineering consulting firm.\nWhat you will do: Track weekly performance indicators. Answer business questions with company records.\nRequired: Python3, statistics, data analysis, Excel, Tableau.\nNice to have: data viz.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "data analysis",
+   "excel",
+   "python",
+   "statistics",
+   "tableau"
+  ],
+  "preferred_skills": [
+   "data visualization"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J008",
+  "domain": "data",
+  "subrole": "analytics",
+  "title": "Business Intelligence Intern",
+  "text": "Business Intelligence Intern at a credit union.\nWhat you will do: Track weekly performance indicators. Answer business questions with company records.\nRequired: data analysis, Power BI, Python, data visualization, SQL.\nNice to have: Tableau.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "data analysis",
+   "data visualization",
+   "power bi",
+   "python",
+   "sql"
+  ],
+  "preferred_skills": [
+   "tableau"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J009",
+  "domain": "data",
+  "subrole": "analytics",
+  "title": "Reporting Analyst Intern",
+  "text": "Reporting Analyst Intern at a credit union.\nWhat you will do: Track weekly performance indicators. Create recurring reports for regional managers.\nRequired: Python, Excel, R, data viz, SQL.\nNice to have: statistics.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "data visualization",
+   "excel",
+   "python",
+   "r",
+   "sql"
+  ],
+  "preferred_skills": [
+   "statistics"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J010",
+  "domain": "data",
+  "subrole": "ml",
+  "title": "Applied AI Engineering Intern",
+  "text": "Applied AI Engineering Intern at a regional logistics company.\nWhat you will do: Prototype predictive features for our product. Evaluate model accuracy and fairness.\nRequired: pandas, statistics, machine learning, sklearn, PyTorch.\nNice to have: SQL.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "machine learning",
+   "pandas",
+   "pytorch",
+   "scikit-learn",
+   "statistics"
+  ],
+  "preferred_skills": [
+   "sql"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J011",
+  "domain": "data",
+  "subrole": "ml",
+  "title": "Data Science Intern (Modeling)",
+  "text": "Data Science Intern (Modeling) at a university research center.\nWhat you will do: Prototype predictive features for our product. Evaluate model accuracy and fairness.\nRequired: Python3, scikit-learn, pandas, statistical analysis, Jupyter.\nNice to have: PyTorch.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "jupyter",
+   "pandas",
+   "python",
+   "scikit-learn",
+   "statistics"
+  ],
+  "preferred_skills": [
+   "pytorch"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J012",
+  "domain": "data",
+  "subrole": "ml",
+  "title": "AI Research Intern",
+  "text": "AI Research Intern at a university research center.\nWhat you will do: Prepare training sets from raw logs. Evaluate model accuracy and fairness.\nRequired: Structured query language SQL, machine learning, Python3, pandas, scikit-learn.\nNice to have: PyTorch.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "machine learning",
+   "pandas",
+   "python",
+   "scikit-learn",
+   "sql"
+  ],
+  "preferred_skills": [
+   "pytorch"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J013",
+  "domain": "cyber",
+  "subrole": "soc",
+  "title": "Security Operations Center Intern",
+  "text": "Security Operations Center Intern at an engineering consulting firm.\nWhat you will do: Write runbooks for common security events. Watch alerts and escalate real threats.\nRequired: Active Directory, Splunk, Linux, Bash, networking.\nNice to have: tshark.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "active directory",
+   "bash",
+   "linux",
+   "networking",
+   "splunk"
+  ],
+  "preferred_skills": [
+   "wireshark"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J014",
+  "domain": "cyber",
+  "subrole": "soc",
+  "title": "Cyber Defense Analyst Intern",
+  "text": "Cyber Defense Analyst Intern at a health-care technology startup.\nWhat you will do: Watch alerts and escalate real threats. Review login activity for unusual behavior.\nRequired: Shell script, Active Directory, Wireshark, incident response, networking.\nNice to have: Linux.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "active directory",
+   "bash",
+   "incident response",
+   "networking",
+   "wireshark"
+  ],
+  "preferred_skills": [
+   "linux"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J015",
+  "domain": "cyber",
+  "subrole": "soc",
+  "title": "Threat Monitoring Intern",
+  "text": "Threat Monitoring Intern at a state agency.\nWhat you will do: Watch alerts and escalate real threats. Review login activity for unusual behavior.\nRequired: Python3, incident handling, Active Directory, SIEM, Linux.\nNice to have: networking.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "active directory",
+   "incident response",
+   "linux",
+   "python",
+   "siem"
+  ],
+  "preferred_skills": [
+   "networking"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J016",
+  "domain": "cyber",
+  "subrole": "netsec",
+  "title": "Network Security Intern",
+  "text": "Network Security Intern at a health-care technology startup.\nWhat you will do: Help test our defenses before attackers do. Harden servers and remote access.\nRequired: cloud computing, penetration testing, networking, firewalls, vulnerability assessment.\nNice to have: Linux.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "cloud computing",
+   "firewalls",
+   "networking",
+   "penetration testing",
+   "vulnerability assessment"
+  ],
+  "preferred_skills": [
+   "linux"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J017",
+  "domain": "cyber",
+  "subrole": "netsec",
+  "title": "Security Engineering Intern",
+  "text": "Security Engineering Intern at an automotive supplier.\nWhat you will do: Review network designs for weaknesses. Harden servers and remote access.\nRequired: TCP/IP, Linux, Wireshark, firewall, pentesting.\nNice to have: Nessus.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "firewalls",
+   "linux",
+   "networking",
+   "penetration testing",
+   "wireshark"
+  ],
+  "preferred_skills": [
+   "nessus"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J018",
+  "domain": "cyber",
+  "subrole": "netsec",
+  "title": "Infrastructure Security Intern",
+  "text": "Infrastructure Security Intern at a utility company.\nWhat you will do: Help test our defenses before attackers do. Harden servers and remote access.\nRequired: cloud platforms, vulnerability assessment, networking, Wireshark, Nessus.\nNice to have: Ubuntu.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "cloud computing",
+   "nessus",
+   "networking",
+   "vulnerability assessment",
+   "wireshark"
+  ],
+  "preferred_skills": [
+   "linux"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J019",
+  "domain": "business",
+  "subrole": "finance",
+  "title": "Corporate Finance Intern",
+  "text": "Corporate Finance Intern at a regional logistics company.\nWhat you will do: Prepare analysis for leadership reviews. Compare actual spending to plan.\nRequired: accounting, budgeting, SQL, slide decks, financial modeling.\nNice to have: Excel.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "accounting",
+   "budgeting",
+   "financial modeling",
+   "powerpoint",
+   "sql"
+  ],
+  "preferred_skills": [
+   "excel"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J020",
+  "domain": "business",
+  "subrole": "finance",
+  "title": "Financial Analyst Intern",
+  "text": "Financial Analyst Intern at a utility company.\nWhat you will do: Compare actual spending to plan. Support month-end close and forecasting.\nRequired: Power BI, financial modeling, PowerPoint, SQL, Visual Basic for Applications.\nNice to have: Excel.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "financial modeling",
+   "power bi",
+   "powerpoint",
+   "sql",
+   "vba"
+  ],
+  "preferred_skills": [
+   "excel"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J021",
+  "domain": "business",
+  "subrole": "finance",
+  "title": "FP&A Intern",
+  "text": "FP&A Intern at a regional logistics company.\nWhat you will do: Compare actual spending to plan. Prepare analysis for leadership reviews.\nRequired: bookkeeping, Microsoft Excel, budgeting, PowerBI, PowerPoint.\nNice to have: financial modelling.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "accounting",
+   "budgeting",
+   "excel",
+   "power bi",
+   "powerpoint"
+  ],
+  "preferred_skills": [
+   "financial modeling"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J022",
+  "domain": "business",
+  "subrole": "operations",
+  "title": "Business Operations Intern",
+  "text": "Business Operations Intern at a consumer products manufacturer.\nWhat you will do: Coordinate cross-team initiatives. Support client engagements with research.\nRequired: PowerPoint, SAP, Tableau, Excel, market research.\nNice to have: project management.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "excel",
+   "market research",
+   "powerpoint",
+   "sap",
+   "tableau"
+  ],
+  "preferred_skills": [
+   "project management"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J023",
+  "domain": "business",
+  "subrole": "operations",
+  "title": "Management Consulting Intern",
+  "text": "Management Consulting Intern at a consumer products manufacturer.\nWhat you will do: Support client engagements with research. Map current processes and find delays.\nRequired: SAP, project management, slide decks, Tableau, market research.\nNice to have: data analysis.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "market research",
+   "powerpoint",
+   "project management",
+   "sap",
+   "tableau"
+  ],
+  "preferred_skills": [
+   "data analysis"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J024",
+  "domain": "business",
+  "subrole": "operations",
+  "title": "Supply Chain Analyst Intern",
+  "text": "Supply Chain Analyst Intern at a health-care technology startup.\nWhat you will do: Support client engagements with research. Coordinate cross-team initiatives.\nRequired: SQL, market research, Tableau, project management, S/4HANA.\nNice to have: data analysis.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "market research",
+   "project management",
+   "sap",
+   "sql",
+   "tableau"
+  ],
+  "preferred_skills": [
+   "data analysis"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J025",
+  "domain": "mechanical",
+  "subrole": "mech_design",
+  "title": "Mechanical Design Engineering Intern",
+  "text": "Mechanical Design Engineering Intern at a utility company.\nWhat you will do: Prepare drawings for suppliers. Design brackets, housings, and fixtures.\nRequired: geometric dimensioning and tolerancing, SolidWorks, Creo, 3D printing, MATLAB.\nNice to have: finite element analysis.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "3d printing",
+   "creo",
+   "gd&t",
+   "matlab",
+   "solidworks"
+  ],
+  "preferred_skills": [
+   "finite element analysis"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J026",
+  "domain": "mechanical",
+  "subrole": "mech_design",
+  "title": "Product Design Engineering Intern",
+  "text": "Product Design Engineering Intern at a consumer products manufacturer.\nWhat you will do: Design brackets, housings, and fixtures. Prepare drawings for suppliers.\nRequired: Autodesk AutoCAD, Creo, finite element analysis, ANSYS, The MathWorks MATLAB.\nNice to have: 3D printing.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "ansys",
+   "autocad",
+   "creo",
+   "finite element analysis",
+   "matlab"
+  ],
+  "preferred_skills": [
+   "3d printing"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J027",
+  "domain": "mechanical",
+  "subrole": "mech_design",
+  "title": "CAE Analysis Intern",
+  "text": "CAE Analysis Intern at an automotive supplier.\nWhat you will do: Design brackets, housings, and fixtures. Check parts for strength and fit.\nRequired: Creo, SolidWorks, finite element analysis, geometric dimensioning and tolerancing, AutoCAD.\nNice to have: additive manufacturing.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "autocad",
+   "creo",
+   "finite element analysis",
+   "gd&t",
+   "solidworks"
+  ],
+  "preferred_skills": [
+   "3d printing"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J028",
+  "domain": "mechanical",
+  "subrole": "manufacturing",
+  "title": "Manufacturing Engineering Intern",
+  "text": "Manufacturing Engineering Intern at a health-care technology startup.\nWhat you will do: Reduce scrap and downtime on the line. Lead small improvement projects with operators.\nRequired: project management, Minitab, AutoCAD, 3D printing, lean manufacturing.\nNice to have: PLCs.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "3d printing",
+   "autocad",
+   "lean manufacturing",
+   "minitab",
+   "project management"
+  ],
+  "preferred_skills": [
+   "plc programming"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J029",
+  "domain": "mechanical",
+  "subrole": "manufacturing",
+  "title": "Quality Engineering Intern",
+  "text": "Quality Engineering Intern at a state agency.\nWhat you will do: Lead small improvement projects with operators. Reduce scrap and downtime on the line.\nRequired: AutoCAD, Minitab, lean manufacturing, SolidWorks, programmable logic controllers.\nNice to have: project management.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "autocad",
+   "lean manufacturing",
+   "minitab",
+   "plc programming",
+   "solidworks"
+  ],
+  "preferred_skills": [
+   "project management"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J030",
+  "domain": "mechanical",
+  "subrole": "manufacturing",
+  "title": "Process Improvement Intern",
+  "text": "Process Improvement Intern at a consumer products manufacturer.\nWhat you will do: Reduce scrap and downtime on the line. Support new equipment start-up.\nRequired: Minitab, project management, PLC programming, SolidWorks, lean principles.\nNice to have: Six Sigma.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "lean manufacturing",
+   "minitab",
+   "plc programming",
+   "project management",
+   "solidworks"
+  ],
+  "preferred_skills": [
+   "six sigma"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J031",
+  "domain": "electrical",
+  "subrole": "embedded",
+  "title": "Device Software Intern",
+  "text": "Device Software Intern at a state agency.\nWhat you will do: Write software that runs on our sensor products. Debug timing and memory issues.\nRequired: Arduino, Verilog, circuit design, Python3, C.\nNice to have: C++.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "c",
+   "circuit design",
+   "microcontrollers",
+   "python",
+   "verilog"
+  ],
+  "preferred_skills": [
+   "c++"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J032",
+  "domain": "electrical",
+  "subrole": "embedded",
+  "title": "Firmware Engineering Intern",
+  "text": "Firmware Engineering Intern at a credit union.\nWhat you will do: Debug timing and memory issues. Write software that runs on our sensor products.\nRequired: Python, circuit design, C, Verilog, embedded software.\nNice to have: Linux.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "c",
+   "circuit design",
+   "embedded systems",
+   "python",
+   "verilog"
+  ],
+  "preferred_skills": [
+   "linux"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J033",
+  "domain": "electrical",
+  "subrole": "embedded",
+  "title": "Hardware Design Intern",
+  "text": "Hardware Design Intern at a credit union.\nWhat you will do: Bring up new boards in the lab. Write software that runs on our sensor products.\nRequired: C, microcontrollers, circuit design, C++, embedded software.\nNice to have: Python.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "c",
+   "c++",
+   "circuit design",
+   "embedded systems",
+   "microcontrollers"
+  ],
+  "preferred_skills": [
+   "python"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J034",
+  "domain": "electrical",
+  "subrole": "controls",
+  "title": "Controls Engineering Intern",
+  "text": "Controls Engineering Intern at a health-care technology startup.\nWhat you will do: Develop and test control logic for equipment. Build automated test stations.\nRequired: signal processing, PCB design, Simulink, C, MATLAB.\nNice to have: PLC programming.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "c",
+   "matlab",
+   "pcb design",
+   "signal processing",
+   "simulink"
+  ],
+  "preferred_skills": [
+   "plc programming"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J035",
+  "domain": "electrical",
+  "subrole": "controls",
+  "title": "Power Electronics Intern",
+  "text": "Power Electronics Intern at a credit union.\nWhat you will do: Analyze measurements from prototype hardware. Develop and test control logic for equipment.\nRequired: Simulink, signal processing, circuit design, MATLAB, NI LabVIEW.\nNice to have: PLC programming.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "circuit design",
+   "labview",
+   "matlab",
+   "signal processing",
+   "simulink"
+  ],
+  "preferred_skills": [
+   "plc programming"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ },
+ {
+  "id": "J036",
+  "domain": "electrical",
+  "subrole": "controls",
+  "title": "Test and Automation Engineering Intern",
+  "text": "Test and Automation Engineering Intern at a state agency.\nWhat you will do: Develop and test control logic for equipment. Build automated test stations.\nRequired: PLC programming, circuit design, PCB design, ANSI C, LabVIEW.\nNice to have: Simulink.\nOpen to sophomores and juniors. Paid, 10-12 weeks.",
+  "required_skills": [
+   "c",
+   "circuit design",
+   "labview",
+   "pcb design",
+   "plc programming"
+  ],
+  "preferred_skills": [
+   "simulink"
+  ],
+  "source": "synthetic mock posting; not an employer or current vacancy"
+ }
 ]

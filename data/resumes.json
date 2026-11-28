@@ -1,767 +1,3478 @@
 [
-  {
-    "id": "R001",
-    "domain": "software",
-    "split": "development",
-    "text": "Synthetic student profile software-01. Education: undergraduate coursework. Project: campus resource tracker. Applied JavaScript, HTML, Java, Git, time management. Completed 2 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "javascript",
-      "html",
-      "java",
-      "git",
-      "time management"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R002",
-    "domain": "software",
-    "split": "development",
-    "text": "Synthetic student profile software-02. Education: undergraduate coursework. Project: student club dashboard. Applied Structured Query Language, CSS, Python, HTML, JS. Completed 3 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "sql",
-      "css",
-      "python",
-      "html",
-      "javascript"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R003",
-    "domain": "software",
-    "split": "development",
-    "text": "Synthetic student profile software-03. Education: undergraduate coursework. Project: coursework prototype. Applied Python, JavaScript, Java, HTML, version control with Git, quality assurance. Completed 4 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "python",
-      "javascript",
-      "java",
-      "html",
-      "git",
-      "testing"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R004",
-    "domain": "software",
-    "split": "development",
-    "text": "Synthetic student profile software-04. Education: undergraduate coursework. Project: community service tool. Applied SQL, CSS, JavaScript, Java, time management. Completed 5 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "sql",
-      "css",
-      "javascript",
-      "java",
-      "time management"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R005",
-    "domain": "software",
-    "split": "development",
-    "text": "Synthetic student profile software-05. Education: undergraduate coursework. Project: capstone design study. Applied CSS, quality assurance, Java, SQL, Python. Completed 6 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "css",
-      "testing",
-      "java",
-      "sql",
-      "python"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R006",
-    "domain": "software",
-    "split": "development",
-    "text": "Synthetic student profile software-06. Education: undergraduate coursework. Project: laboratory analysis. Applied SQL, Python, version control with Git, testing, HTML, Java. Completed 7 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "sql",
-      "python",
-      "git",
-      "testing",
-      "html",
-      "java"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R007",
-    "domain": "software",
-    "split": "test",
-    "text": "Synthetic student profile software-07. Education: undergraduate coursework. Project: team planning exercise. Applied CSS, Python, Java, SQL, time management. Completed 8 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "css",
-      "python",
-      "java",
-      "sql",
-      "time management"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R008",
-    "domain": "software",
-    "split": "test",
-    "text": "Synthetic student profile software-08. Education: undergraduate coursework. Project: independent portfolio project. Applied Git, Structured Query Language, CSS, Java, quality assurance. Completed 9 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "git",
-      "sql",
-      "css",
-      "java",
-      "testing"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R009",
-    "domain": "software",
-    "split": "test",
-    "text": "Synthetic student profile software-09. Education: undergraduate coursework. Project: workshop demonstration. Applied HTML, SQL, JS, Java, quality assurance, CSS. Completed 10 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "html",
-      "sql",
-      "javascript",
-      "java",
-      "testing",
-      "css"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R010",
-    "domain": "software",
-    "split": "test",
-    "text": "Synthetic student profile software-10. Education: undergraduate coursework. Project: research practice exercise. Applied quality assurance, SQL, Git, Java, time management. Completed 11 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "testing",
-      "sql",
-      "git",
-      "java",
-      "time management"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R011",
-    "domain": "data",
-    "split": "development",
-    "text": "Synthetic student profile data-01. Education: undergraduate coursework. Project: campus resource tracker. Applied pandas, statistics, visual analytics, Python, time management. Completed 2 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "pandas",
-      "statistics",
-      "data visualization",
-      "python",
-      "time management"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R012",
-    "domain": "data",
-    "split": "development",
-    "text": "Synthetic student profile data-02. Education: undergraduate coursework. Project: student club dashboard. Applied Tableau, machine learning, pandas, Python, visual analytics. Completed 3 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "tableau",
-      "machine learning",
-      "pandas",
-      "python",
-      "data visualization"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R013",
-    "domain": "data",
-    "split": "development",
-    "text": "Synthetic student profile data-03. Education: undergraduate coursework. Project: coursework prototype. Applied statistical analysis, visual analytics, Excel, ML, pandas, Structured Query Language. Completed 4 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "statistics",
-      "data visualization",
-      "excel",
-      "machine learning",
-      "pandas",
-      "sql"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R014",
-    "domain": "data",
-    "split": "development",
-    "text": "Synthetic student profile data-04. Education: undergraduate coursework. Project: community service tool. Applied Tableau, data visualization, Excel, machine learning, time management. Completed 5 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "tableau",
-      "data visualization",
-      "excel",
-      "machine learning",
-      "time management"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R015",
-    "domain": "data",
-    "split": "development",
-    "text": "Synthetic student profile data-05. Education: undergraduate coursework. Project: capstone design study. Applied Tableau, Python, visual analytics, Excel, statistical analysis. Completed 6 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "tableau",
-      "python",
-      "data visualization",
-      "excel",
-      "statistics"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R016",
-    "domain": "data",
-    "split": "development",
-    "text": "Synthetic student profile data-06. Education: undergraduate coursework. Project: laboratory analysis. Applied pandas, Microsoft Excel, machine learning, SQL, data visualization, Python. Completed 7 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "pandas",
-      "excel",
-      "machine learning",
-      "sql",
-      "data visualization",
-      "python"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R017",
-    "domain": "data",
-    "split": "test",
-    "text": "Synthetic student profile data-07. Education: undergraduate coursework. Project: team planning exercise. Applied visual analytics, Structured Query Language, Microsoft Excel, Tableau, time management. Completed 8 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "data visualization",
-      "sql",
-      "excel",
-      "tableau",
-      "time management"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R018",
-    "domain": "data",
-    "split": "test",
-    "text": "Synthetic student profile data-08. Education: undergraduate coursework. Project: independent portfolio project. Applied SQL, statistics, Microsoft Excel, Python, pandas. Completed 9 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "sql",
-      "statistics",
-      "excel",
-      "python",
-      "pandas"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R019",
-    "domain": "data",
-    "split": "test",
-    "text": "Synthetic student profile data-09. Education: undergraduate coursework. Project: workshop demonstration. Applied Python, Microsoft Excel, statistics, pandas, machine learning, SQL. Completed 10 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "python",
-      "excel",
-      "statistics",
-      "pandas",
-      "machine learning",
-      "sql"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R020",
-    "domain": "data",
-    "split": "test",
-    "text": "Synthetic student profile data-10. Education: undergraduate coursework. Project: research practice exercise. Applied Structured Query Language, pandas, statistical analysis, Tableau, time management. Completed 11 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "sql",
-      "pandas",
-      "statistics",
-      "tableau",
-      "time management"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R021",
-    "domain": "cybersecurity",
-    "split": "development",
-    "text": "Synthetic student profile cybersecurity-01. Education: undergraduate coursework. Project: campus resource tracker. Applied Python, incident response, Linux, Wireshark, time management. Completed 2 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "python",
-      "incident response",
-      "linux",
-      "wireshark",
-      "time management"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R022",
-    "domain": "cybersecurity",
-    "split": "development",
-    "text": "Synthetic student profile cybersecurity-02. Education: undergraduate coursework. Project: student club dashboard. Applied version control with Git, incident response, security, Linux, Wireshark. Completed 3 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "git",
-      "incident response",
-      "security",
-      "linux",
-      "wireshark"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R023",
-    "domain": "cybersecurity",
-    "split": "development",
-    "text": "Synthetic student profile cybersecurity-03. Education: undergraduate coursework. Project: coursework prototype. Applied quality assurance, Python, Git, networking, Wireshark, security. Completed 4 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "testing",
-      "python",
-      "git",
-      "networking",
-      "wireshark",
-      "security"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R024",
-    "domain": "cybersecurity",
-    "split": "development",
-    "text": "Synthetic student profile cybersecurity-04. Education: undergraduate coursework. Project: community service tool. Applied Wireshark, computer networks, information protection, incident handling, time management. Completed 5 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "wireshark",
-      "networking",
-      "security",
-      "incident response",
-      "time management"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R025",
-    "domain": "cybersecurity",
-    "split": "development",
-    "text": "Synthetic student profile cybersecurity-05. Education: undergraduate coursework. Project: capstone design study. Applied Wireshark, security, networking, Linux, incident response. Completed 6 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "wireshark",
-      "security",
-      "networking",
-      "linux",
-      "incident response"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R026",
-    "domain": "cybersecurity",
-    "split": "development",
-    "text": "Synthetic student profile cybersecurity-06. Education: undergraduate coursework. Project: laboratory analysis. Applied Linux, incident handling, Python, quality assurance, computer networks, information protection. Completed 7 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "linux",
-      "incident response",
-      "python",
-      "testing",
-      "networking",
-      "security"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R027",
-    "domain": "cybersecurity",
-    "split": "test",
-    "text": "Synthetic student profile cybersecurity-07. Education: undergraduate coursework. Project: team planning exercise. Applied Python, information protection, computer networks, Wireshark, time management. Completed 8 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "python",
-      "security",
-      "networking",
-      "wireshark",
-      "time management"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R028",
-    "domain": "cybersecurity",
-    "split": "test",
-    "text": "Synthetic student profile cybersecurity-08. Education: undergraduate coursework. Project: independent portfolio project. Applied computer networks, Wireshark, Python, version control with Git, quality assurance. Completed 9 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "networking",
-      "wireshark",
-      "python",
-      "git",
-      "testing"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R029",
-    "domain": "cybersecurity",
-    "split": "test",
-    "text": "Synthetic student profile cybersecurity-09. Education: undergraduate coursework. Project: workshop demonstration. Applied information protection, incident response, version control with Git, Wireshark, Linux, Python. Completed 10 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "security",
-      "incident response",
-      "git",
-      "wireshark",
-      "linux",
-      "python"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R030",
-    "domain": "cybersecurity",
-    "split": "test",
-    "text": "Synthetic student profile cybersecurity-10. Education: undergraduate coursework. Project: research practice exercise. Applied networking, incident response, Linux, testing, time management. Completed 11 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "networking",
-      "incident response",
-      "linux",
-      "testing",
-      "time management"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R031",
-    "domain": "business",
-    "split": "development",
-    "text": "Synthetic student profile business-01. Education: undergraduate coursework. Project: campus resource tracker. Applied SQL, presentations, accounting, Microsoft Excel, time management. Completed 2 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "sql",
-      "communication",
-      "accounting",
-      "excel",
-      "time management"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R032",
-    "domain": "business",
-    "split": "development",
-    "text": "Synthetic student profile business-02. Education: undergraduate coursework. Project: student club dashboard. Applied Structured Query Language, presentations, statistics, data visualization, marketing. Completed 3 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "sql",
-      "communication",
-      "statistics",
-      "data visualization",
-      "marketing"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R033",
-    "domain": "business",
-    "split": "development",
-    "text": "Synthetic student profile business-03. Education: undergraduate coursework. Project: coursework prototype. Applied presentations, project coordination, Microsoft Excel, Structured Query Language, data visualization, statistics. Completed 4 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "communication",
-      "project management",
-      "excel",
-      "sql",
-      "data visualization",
-      "statistics"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R034",
-    "domain": "business",
-    "split": "development",
-    "text": "Synthetic student profile business-04. Education: undergraduate coursework. Project: community service tool. Applied Structured Query Language, Microsoft Excel, statistics, data visualization, time management. Completed 5 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "sql",
-      "excel",
-      "statistics",
-      "data visualization",
-      "time management"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R035",
-    "domain": "business",
-    "split": "development",
-    "text": "Synthetic student profile business-05. Education: undergraduate coursework. Project: capstone design study. Applied project management, presentations, bookkeeping, data visualization, statistics. Completed 6 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "project management",
-      "communication",
-      "accounting",
-      "data visualization",
-      "statistics"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R036",
-    "domain": "business",
-    "split": "development",
-    "text": "Synthetic student profile business-06. Education: undergraduate coursework. Project: laboratory analysis. Applied SQL, statistical analysis, project coordination, marketing, bookkeeping, Excel. Completed 7 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "sql",
-      "statistics",
-      "project management",
-      "marketing",
-      "accounting",
-      "excel"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R037",
-    "domain": "business",
-    "split": "test",
-    "text": "Synthetic student profile business-07. Education: undergraduate coursework. Project: team planning exercise. Applied data visualization, SQL, Microsoft Excel, statistics, time management. Completed 8 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "data visualization",
-      "sql",
-      "excel",
-      "statistics",
-      "time management"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R038",
-    "domain": "business",
-    "split": "test",
-    "text": "Synthetic student profile business-08. Education: undergraduate coursework. Project: independent portfolio project. Applied statistics, presentations, marketing, Excel, Structured Query Language. Completed 9 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "statistics",
-      "communication",
-      "marketing",
-      "excel",
-      "sql"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R039",
-    "domain": "business",
-    "split": "test",
-    "text": "Synthetic student profile business-09. Education: undergraduate coursework. Project: workshop demonstration. Applied Excel, marketing, project coordination, accounting, presentations, statistics. Completed 10 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "excel",
-      "marketing",
-      "project management",
-      "accounting",
-      "communication",
-      "statistics"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R040",
-    "domain": "business",
-    "split": "test",
-    "text": "Synthetic student profile business-10. Education: undergraduate coursework. Project: research practice exercise. Applied Structured Query Language, marketing, visual analytics, accounting, time management. Completed 11 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "sql",
-      "marketing",
-      "data visualization",
-      "accounting",
-      "time management"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R041",
-    "domain": "mechanical",
-    "split": "development",
-    "text": "Synthetic student profile mechanical-01. Education: undergraduate coursework. Project: campus resource tracker. Applied testing, thermal science, SolidWorks, Excel, time management. Completed 2 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "testing",
-      "thermodynamics",
-      "solidworks",
-      "excel",
-      "time management"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R042",
-    "domain": "mechanical",
-    "split": "development",
-    "text": "Synthetic student profile mechanical-02. Education: undergraduate coursework. Project: student club dashboard. Applied MATLAB, project management, computer-aided design, SolidWorks, thermal science. Completed 3 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "matlab",
-      "project management",
-      "cad",
-      "solidworks",
-      "thermodynamics"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R043",
-    "domain": "mechanical",
-    "split": "development",
-    "text": "Synthetic student profile mechanical-03. Education: undergraduate coursework. Project: coursework prototype. Applied SolidWorks, Microsoft Excel, thermal science, project management, manufacturing, CAD. Completed 4 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "solidworks",
-      "excel",
-      "thermodynamics",
-      "project management",
-      "manufacturing",
-      "cad"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R044",
-    "domain": "mechanical",
-    "split": "development",
-    "text": "Synthetic student profile mechanical-04. Education: undergraduate coursework. Project: community service tool. Applied Microsoft Excel, MATLAB, production processes, quality assurance, time management. Completed 5 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "excel",
-      "matlab",
-      "manufacturing",
-      "testing",
-      "time management"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R045",
-    "domain": "mechanical",
-    "split": "development",
-    "text": "Synthetic student profile mechanical-05. Education: undergraduate coursework. Project: capstone design study. Applied CAD, SolidWorks, Excel, quality assurance, production processes. Completed 6 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "cad",
-      "solidworks",
-      "excel",
-      "testing",
-      "manufacturing"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R046",
-    "domain": "mechanical",
-    "split": "development",
-    "text": "Synthetic student profile mechanical-06. Education: undergraduate coursework. Project: laboratory analysis. Applied thermodynamics, production processes, SolidWorks, testing, Excel, CAD. Completed 7 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "thermodynamics",
-      "manufacturing",
-      "solidworks",
-      "testing",
-      "excel",
-      "cad"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R047",
-    "domain": "mechanical",
-    "split": "test",
-    "text": "Synthetic student profile mechanical-07. Education: undergraduate coursework. Project: team planning exercise. Applied testing, manufacturing, project management, MATLAB, time management. Completed 8 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "testing",
-      "manufacturing",
-      "project management",
-      "matlab",
-      "time management"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R048",
-    "domain": "mechanical",
-    "split": "test",
-    "text": "Synthetic student profile mechanical-08. Education: undergraduate coursework. Project: independent portfolio project. Applied thermal science, SolidWorks, MATLAB, testing, project coordination. Completed 9 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "thermodynamics",
-      "solidworks",
-      "matlab",
-      "testing",
-      "project management"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R049",
-    "domain": "mechanical",
-    "split": "test",
-    "text": "Synthetic student profile mechanical-09. Education: undergraduate coursework. Project: workshop demonstration. Applied thermodynamics, CAD, quality assurance, SolidWorks, MATLAB, production processes. Completed 10 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "thermodynamics",
-      "cad",
-      "testing",
-      "solidworks",
-      "matlab",
-      "manufacturing"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  },
-  {
-    "id": "R050",
-    "domain": "mechanical",
-    "split": "test",
-    "text": "Synthetic student profile mechanical-10. Education: undergraduate coursework. Project: research practice exercise. Applied SolidWorks, Excel, testing, MATLAB, time management. Completed 11 deliverables and documented the project workflow.",
-    "expected_skills": [
-      "solidworks",
-      "excel",
-      "testing",
-      "matlab",
-      "time management"
-    ],
-    "source": "synthetic fixture authored for checkpoint; no real person",
-    "label_method": "generator-authored skill list and domain; not independent human labels"
-  }
+ {
+  "id": "R001",
+  "domain": "software",
+  "target_subrole": "frontend",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 001\nObjective: Seeking a summer internship building user-facing web interfaces.\nEducation: B.S. Computer Science, State University, expected 2028. Coursework: Software Engineering, Web Programming, Operating Systems.\nProjects:\n- Created an accessible recipe finder using JS and stored the code with tracked code changes with branches and pull requests.\n- Rewrote a course planner in TypeScript and added JUnit for the form logic.\nExperience: Teaching assistant for intro programming; helped students debug Python3.\nSkills: Hypertext markup language HTML, CSS3, REST APIs.",
+  "expected_skills": [
+   "css",
+   "git",
+   "html",
+   "javascript",
+   "python",
+   "rest api",
+   "typescript",
+   "unit testing"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "javascript",
+    "form": "alias",
+    "text": "JS"
+   },
+   {
+    "skill": "git",
+    "form": "paraphrase",
+    "text": "tracked code changes with branches and pull requests"
+   },
+   {
+    "skill": "typescript",
+    "form": "literal",
+    "text": "TypeScript"
+   },
+   {
+    "skill": "unit testing",
+    "form": "alias",
+    "text": "JUnit"
+   },
+   {
+    "skill": "python",
+    "form": "alias",
+    "text": "Python3"
+   },
+   {
+    "skill": "html",
+    "form": "alias",
+    "text": "Hypertext markup language HTML"
+   },
+   {
+    "skill": "css",
+    "form": "alias",
+    "text": "CSS3"
+   },
+   {
+    "skill": "rest api",
+    "form": "alias",
+    "text": "REST APIs"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R002",
+  "domain": "software",
+  "target_subrole": "backend",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 002\nEducation: B.S. Software Engineering, State University, expected 2027. Coursework: Web Programming, Operating Systems, Software Engineering.\nProjects:\n- Built a library checkout service in Python3 backed by SQL, exposed as REST API.\n- Wrote unit tests for a scheduling service and ran it on a Unix server.\nExperience: Teaching assistant for intro programming; helped students debug Python.\nSkills: containerization, Unix, Git.\nNo hands-on experience with Express.js yet, but planning to learn it.",
+  "expected_skills": [
+   "docker",
+   "git",
+   "linux",
+   "python",
+   "rest api",
+   "sql",
+   "unit testing"
+  ],
+  "negated_skills": [
+   "node.js"
+  ],
+  "mentions": [
+   {
+    "skill": "python",
+    "form": "alias",
+    "text": "Python3"
+   },
+   {
+    "skill": "sql",
+    "form": "literal",
+    "text": "SQL"
+   },
+   {
+    "skill": "rest api",
+    "form": "literal",
+    "text": "REST API"
+   },
+   {
+    "skill": "unit testing",
+    "form": "alias",
+    "text": "unit tests"
+   },
+   {
+    "skill": "linux",
+    "form": "alias",
+    "text": "Unix"
+   },
+   {
+    "skill": "python",
+    "form": "literal",
+    "text": "Python"
+   },
+   {
+    "skill": "docker",
+    "form": "alias",
+    "text": "containerization"
+   },
+   {
+    "skill": "linux",
+    "form": "alias",
+    "text": "Unix"
+   },
+   {
+    "skill": "git",
+    "form": "literal",
+    "text": "Git"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R003",
+  "domain": "software",
+  "target_subrole": "frontend",
+  "secondary_domain": "data",
+  "split": "development",
+  "text": "Resume 003\nEducation: B.S. Software Engineering, State University, expected 2027. Coursework: Software Engineering, Web Programming, Database Systems.\nProjects:\n- Created an accessible recipe finder using JavaScript and stored the code with tracked code changes with branches and pull requests.\n- Designed screens in Figma and turned them into Hypertext markup language HTML pages for a student club.\n- Cleaned enrollment records in Excel and presented data viz to the dean's office.\nExperience: Teaching assistant for intro programming; helped students debug Python3.",
+  "expected_skills": [
+   "data visualization",
+   "excel",
+   "figma",
+   "git",
+   "html",
+   "javascript",
+   "python"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "javascript",
+    "form": "literal",
+    "text": "JavaScript"
+   },
+   {
+    "skill": "git",
+    "form": "paraphrase",
+    "text": "tracked code changes with branches and pull requests"
+   },
+   {
+    "skill": "figma",
+    "form": "literal",
+    "text": "Figma"
+   },
+   {
+    "skill": "html",
+    "form": "alias",
+    "text": "Hypertext markup language HTML"
+   },
+   {
+    "skill": "excel",
+    "form": "literal",
+    "text": "Excel"
+   },
+   {
+    "skill": "data visualization",
+    "form": "alias",
+    "text": "data viz"
+   },
+   {
+    "skill": "python",
+    "form": "alias",
+    "text": "Python3"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R004",
+  "domain": "software",
+  "target_subrole": "backend",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 004\nObjective: Seeking a back-end software engineering internship.\nEducation: B.S. Software Engineering, State University, expected 2028. Coursework: Software Engineering, Data Structures, Operating Systems.\nProjects:\n- Wrote automated tests for each function for a scheduling service and ran it on a Linux server.\n- Implemented a parking permit system in Oracle Java using object-oriented design.\nExperience: Teaching assistant for intro programming; helped students debug Python3.\nSkills: unit testing, Python3, version control.",
+  "expected_skills": [
+   "git",
+   "java",
+   "linux",
+   "object-oriented programming",
+   "python",
+   "unit testing"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "unit testing",
+    "form": "paraphrase",
+    "text": "automated tests for each function"
+   },
+   {
+    "skill": "linux",
+    "form": "literal",
+    "text": "Linux"
+   },
+   {
+    "skill": "java",
+    "form": "alias",
+    "text": "Oracle Java"
+   },
+   {
+    "skill": "object-oriented programming",
+    "form": "alias",
+    "text": "object-oriented design"
+   },
+   {
+    "skill": "python",
+    "form": "alias",
+    "text": "Python3"
+   },
+   {
+    "skill": "unit testing",
+    "form": "literal",
+    "text": "unit testing"
+   },
+   {
+    "skill": "python",
+    "form": "alias",
+    "text": "Python3"
+   },
+   {
+    "skill": "git",
+    "form": "alias",
+    "text": "version control"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R005",
+  "domain": "software",
+  "target_subrole": "frontend",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 005\nObjective: Seeking a summer internship building user-facing web interfaces.\nEducation: B.S. Software Engineering, State University, expected 2028. Coursework: Data Structures, Web Programming, Operating Systems.\nProjects:\n- Designed screens in FigJam and turned them into Hypertext markup language HTML pages for a student club.\n- Created an accessible recipe finder using ECMAScript and stored the code with GitHub.\nExperience: Web assistant for the campus newspaper; updated pages with HTML5.\nNo hands-on experience with React yet, but planning to learn it.",
+  "expected_skills": [
+   "figma",
+   "git",
+   "html",
+   "javascript"
+  ],
+  "negated_skills": [
+   "react"
+  ],
+  "mentions": [
+   {
+    "skill": "figma",
+    "form": "alias",
+    "text": "FigJam"
+   },
+   {
+    "skill": "html",
+    "form": "alias",
+    "text": "Hypertext markup language HTML"
+   },
+   {
+    "skill": "javascript",
+    "form": "alias",
+    "text": "ECMAScript"
+   },
+   {
+    "skill": "git",
+    "form": "alias",
+    "text": "GitHub"
+   },
+   {
+    "skill": "html",
+    "form": "alias",
+    "text": "HTML5"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R006",
+  "domain": "software",
+  "target_subrole": "backend",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 006\nObjective: Seeking a back-end software engineering internship.\nEducation: B.S. Computer Science, State University, expected 2028. Coursework: Operating Systems, Software Engineering, Database Systems.\nProjects:\n- Implemented a parking permit system in Java using classes, inheritance, and interfaces.\n- Hosted a grade-tracking service on AWS and used packaged the service into portable containers for deployment.\nExperience: Web assistant for the campus newspaper; updated pages with Hypertext markup language HTML.\nSkills: Linux, Docker, SQL.",
+  "expected_skills": [
+   "aws",
+   "docker",
+   "html",
+   "java",
+   "linux",
+   "object-oriented programming",
+   "sql"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "java",
+    "form": "literal",
+    "text": "Java"
+   },
+   {
+    "skill": "object-oriented programming",
+    "form": "paraphrase",
+    "text": "classes, inheritance, and interfaces"
+   },
+   {
+    "skill": "aws",
+    "form": "literal",
+    "text": "AWS"
+   },
+   {
+    "skill": "docker",
+    "form": "paraphrase",
+    "text": "packaged the service into portable containers"
+   },
+   {
+    "skill": "html",
+    "form": "alias",
+    "text": "Hypertext markup language HTML"
+   },
+   {
+    "skill": "linux",
+    "form": "literal",
+    "text": "Linux"
+   },
+   {
+    "skill": "docker",
+    "form": "literal",
+    "text": "Docker"
+   },
+   {
+    "skill": "sql",
+    "form": "literal",
+    "text": "SQL"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R007",
+  "domain": "software",
+  "target_subrole": "frontend",
+  "secondary_domain": null,
+  "split": "test",
+  "text": "Resume 007\nObjective: Looking for a front-end web development internship.\nEducation: B.S. Computer Science, State University, expected 2028. Coursework: Software Engineering, Database Systems, Web Programming.\nProjects:\n- Converted wireframes from Figma into a responsive storefront built on HTML5 and JavaScript.\n- Developed a volunteer sign-up portal using React.js and TypeScript, with styles written in CSS.\nExperience: IT help desk student worker; reset accounts and kept notes in Git.",
+  "expected_skills": [
+   "css",
+   "figma",
+   "git",
+   "html",
+   "javascript",
+   "react",
+   "typescript"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "figma",
+    "form": "literal",
+    "text": "Figma"
+   },
+   {
+    "skill": "html",
+    "form": "alias",
+    "text": "HTML5"
+   },
+   {
+    "skill": "javascript",
+    "form": "literal",
+    "text": "JavaScript"
+   },
+   {
+    "skill": "react",
+    "form": "alias",
+    "text": "React.js"
+   },
+   {
+    "skill": "typescript",
+    "form": "literal",
+    "text": "TypeScript"
+   },
+   {
+    "skill": "css",
+    "form": "literal",
+    "text": "CSS"
+   },
+   {
+    "skill": "git",
+    "form": "literal",
+    "text": "Git"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R008",
+  "domain": "software",
+  "target_subrole": "backend",
+  "secondary_domain": "data",
+  "split": "test",
+  "text": "Resume 008\nObjective: Interested in server-side development roles for summer.\nEducation: B.S. Software Engineering, State University, expected 2027. Coursework: Operating Systems, Software Engineering, Web Programming.\nProjects:\n- Wrote a chat server in NodeJS, deployed on Linux, and kept history with Git.\n- Created an inventory service in Java that stores orders with queried tables with joins and aggregations and offers web service endpoints returning JSON.\n- Built Tableau views and data visualization for a nonprofit's donor report.\nExperience: Peer tutor for data structures in Oracle Java.\nSkills: EC2, Linux, web APIs.",
+  "expected_skills": [
+   "aws",
+   "data visualization",
+   "git",
+   "java",
+   "linux",
+   "node.js",
+   "rest api",
+   "sql",
+   "tableau"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "node.js",
+    "form": "alias",
+    "text": "NodeJS"
+   },
+   {
+    "skill": "linux",
+    "form": "literal",
+    "text": "Linux"
+   },
+   {
+    "skill": "git",
+    "form": "literal",
+    "text": "Git"
+   },
+   {
+    "skill": "java",
+    "form": "literal",
+    "text": "Java"
+   },
+   {
+    "skill": "sql",
+    "form": "paraphrase",
+    "text": "queried tables with joins and aggregations"
+   },
+   {
+    "skill": "rest api",
+    "form": "paraphrase",
+    "text": "web service endpoints returning JSON"
+   },
+   {
+    "skill": "tableau",
+    "form": "literal",
+    "text": "Tableau"
+   },
+   {
+    "skill": "data visualization",
+    "form": "literal",
+    "text": "data visualization"
+   },
+   {
+    "skill": "java",
+    "form": "alias",
+    "text": "Oracle Java"
+   },
+   {
+    "skill": "aws",
+    "form": "alias",
+    "text": "EC2"
+   },
+   {
+    "skill": "linux",
+    "form": "literal",
+    "text": "Linux"
+   },
+   {
+    "skill": "rest api",
+    "form": "alias",
+    "text": "web APIs"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R009",
+  "domain": "software",
+  "target_subrole": "frontend",
+  "secondary_domain": null,
+  "split": "test",
+  "text": "Resume 009\nObjective: Looking for a front-end web development internship.\nEducation: B.S. Computer Science, State University, expected 2028. Coursework: Data Structures, Software Engineering, Database Systems.\nProjects:\n- Maintained a team portfolio site and handled releases through Git.\n- Developed a volunteer sign-up portal using React and TypeScript, with styles written in CSS.\nExperience: Peer tutor for data structures in Java.\nSkills: Sass, RESTful, HTML.\nHave not used FigJam in a project so far.",
+  "expected_skills": [
+   "css",
+   "git",
+   "html",
+   "java",
+   "react",
+   "rest api",
+   "typescript"
+  ],
+  "negated_skills": [
+   "figma"
+  ],
+  "mentions": [
+   {
+    "skill": "git",
+    "form": "literal",
+    "text": "Git"
+   },
+   {
+    "skill": "react",
+    "form": "literal",
+    "text": "React"
+   },
+   {
+    "skill": "typescript",
+    "form": "literal",
+    "text": "TypeScript"
+   },
+   {
+    "skill": "css",
+    "form": "literal",
+    "text": "CSS"
+   },
+   {
+    "skill": "java",
+    "form": "literal",
+    "text": "Java"
+   },
+   {
+    "skill": "css",
+    "form": "alias",
+    "text": "Sass"
+   },
+   {
+    "skill": "rest api",
+    "form": "alias",
+    "text": "RESTful"
+   },
+   {
+    "skill": "html",
+    "form": "literal",
+    "text": "HTML"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R010",
+  "domain": "software",
+  "target_subrole": "backend",
+  "secondary_domain": null,
+  "split": "test",
+  "text": "Resume 010\nEducation: B.S. Computer Science, State University, expected 2028. Coursework: Operating Systems, Web Programming, Software Engineering.\nProjects:\n- Designed a ride-share matching engine in Python with encapsulated logic in reusable classes.\n- Created an inventory service in Java that stores orders with SQL and offers REST API.\nExperience: IT help desk student worker; reset accounts and kept notes in Git.\nSkills: Node.js, JUnit, object-oriented design.",
+  "expected_skills": [
+   "git",
+   "java",
+   "node.js",
+   "object-oriented programming",
+   "python",
+   "rest api",
+   "sql",
+   "unit testing"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "python",
+    "form": "literal",
+    "text": "Python"
+   },
+   {
+    "skill": "object-oriented programming",
+    "form": "paraphrase",
+    "text": "encapsulated logic in reusable classes"
+   },
+   {
+    "skill": "java",
+    "form": "literal",
+    "text": "Java"
+   },
+   {
+    "skill": "sql",
+    "form": "literal",
+    "text": "SQL"
+   },
+   {
+    "skill": "rest api",
+    "form": "literal",
+    "text": "REST API"
+   },
+   {
+    "skill": "git",
+    "form": "literal",
+    "text": "Git"
+   },
+   {
+    "skill": "node.js",
+    "form": "literal",
+    "text": "Node.js"
+   },
+   {
+    "skill": "unit testing",
+    "form": "alias",
+    "text": "JUnit"
+   },
+   {
+    "skill": "object-oriented programming",
+    "form": "alias",
+    "text": "object-oriented design"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R011",
+  "domain": "data",
+  "target_subrole": "analytics",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 011\nEducation: B.S. Economics, State University, expected 2028. Coursework: Probability, Econometrics, Linear Algebra.\nProjects:\n- Used Python3 for analyzing data of bike-share trips across the city.\n- Built Tableau reports on dining hall traffic using PostgreSQL extracts.\nExperience: Student assistant in institutional research using relational database queries.",
+  "expected_skills": [
+   "data analysis",
+   "python",
+   "sql",
+   "tableau"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "python",
+    "form": "alias",
+    "text": "Python3"
+   },
+   {
+    "skill": "data analysis",
+    "form": "alias",
+    "text": "analyzing data"
+   },
+   {
+    "skill": "tableau",
+    "form": "literal",
+    "text": "Tableau"
+   },
+   {
+    "skill": "sql",
+    "form": "alias",
+    "text": "PostgreSQL"
+   },
+   {
+    "skill": "sql",
+    "form": "paraphrase",
+    "text": "relational database queries"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R012",
+  "domain": "data",
+  "target_subrole": "ml",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 012\nObjective: Seeking an internship in applied artificial intelligence.\nEducation: B.S. Economics, State University, expected 2028. Coursework: Intro to Data Science, Database Systems, Probability.\nProjects:\n- Trained an image classifier in PyTorch inside Jupyter Notebook for a plant-disease project.\n- Queried survey tables with SQL and built machine learning for course demand.\nExperience: Research assistant in the economics department; maintained spreadsheets workbooks.\nSkills: scikit-learn, DataFrames, Jupyter Notebook.\nNo hands-on experience with Python yet, but planning to learn it.",
+  "expected_skills": [
+   "excel",
+   "jupyter",
+   "machine learning",
+   "pandas",
+   "pytorch",
+   "scikit-learn",
+   "sql"
+  ],
+  "negated_skills": [
+   "python"
+  ],
+  "mentions": [
+   {
+    "skill": "pytorch",
+    "form": "literal",
+    "text": "PyTorch"
+   },
+   {
+    "skill": "jupyter",
+    "form": "alias",
+    "text": "Jupyter Notebook"
+   },
+   {
+    "skill": "sql",
+    "form": "literal",
+    "text": "SQL"
+   },
+   {
+    "skill": "machine learning",
+    "form": "literal",
+    "text": "machine learning"
+   },
+   {
+    "skill": "excel",
+    "form": "alias",
+    "text": "spreadsheets"
+   },
+   {
+    "skill": "scikit-learn",
+    "form": "literal",
+    "text": "scikit-learn"
+   },
+   {
+    "skill": "pandas",
+    "form": "alias",
+    "text": "DataFrames"
+   },
+   {
+    "skill": "jupyter",
+    "form": "alias",
+    "text": "Jupyter Notebook"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R013",
+  "domain": "data",
+  "target_subrole": "analytics",
+  "secondary_domain": "business",
+  "split": "development",
+  "text": "Resume 013\nEducation: B.S. Data Science, State University, expected 2027. Coursework: Econometrics, Database Systems, Probability.\nProjects:\n- Cleaned enrollment records in Excel and presented charts that summarize trends to the dean's office.\n- Used Python3 for data analysis of bike-share trips across the city.\n- Automated a monthly report with VBA and helped with budgeting.\nExperience: Research assistant in the economics department; maintained Excel workbooks.",
+  "expected_skills": [
+   "budgeting",
+   "data analysis",
+   "data visualization",
+   "excel",
+   "python",
+   "vba"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "excel",
+    "form": "literal",
+    "text": "Excel"
+   },
+   {
+    "skill": "data visualization",
+    "form": "paraphrase",
+    "text": "charts that summarize trends"
+   },
+   {
+    "skill": "python",
+    "form": "alias",
+    "text": "Python3"
+   },
+   {
+    "skill": "data analysis",
+    "form": "literal",
+    "text": "data analysis"
+   },
+   {
+    "skill": "vba",
+    "form": "literal",
+    "text": "VBA"
+   },
+   {
+    "skill": "budgeting",
+    "form": "literal",
+    "text": "budgeting"
+   },
+   {
+    "skill": "excel",
+    "form": "literal",
+    "text": "Excel"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R014",
+  "domain": "data",
+  "target_subrole": "ml",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 014\nEducation: B.S. Economics, State University, expected 2027. Coursework: Econometrics, Linear Algebra, Database Systems.\nProjects:\n- Trained an image classifier in PyTorch inside Jupyter Notebook for a plant-disease project.\n- Prepared housing records with DataFrames and applied statistics before modeling.\nExperience: Research assistant in the economics department; maintained Excel workbooks.\nSkills: scikit-learn, ML, MySQL.",
+  "expected_skills": [
+   "excel",
+   "jupyter",
+   "machine learning",
+   "pandas",
+   "pytorch",
+   "scikit-learn",
+   "sql",
+   "statistics"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "pytorch",
+    "form": "literal",
+    "text": "PyTorch"
+   },
+   {
+    "skill": "jupyter",
+    "form": "alias",
+    "text": "Jupyter Notebook"
+   },
+   {
+    "skill": "pandas",
+    "form": "alias",
+    "text": "DataFrames"
+   },
+   {
+    "skill": "statistics",
+    "form": "literal",
+    "text": "statistics"
+   },
+   {
+    "skill": "excel",
+    "form": "literal",
+    "text": "Excel"
+   },
+   {
+    "skill": "scikit-learn",
+    "form": "literal",
+    "text": "scikit-learn"
+   },
+   {
+    "skill": "machine learning",
+    "form": "alias",
+    "text": "ML"
+   },
+   {
+    "skill": "sql",
+    "form": "alias",
+    "text": "MySQL"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R015",
+  "domain": "data",
+  "target_subrole": "analytics",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 015\nEducation: B.S. Data Science, State University, expected 2028. Coursework: Econometrics, Linear Algebra, Intro to Data Science.\nProjects:\n- Built Tableau reports on dining hall traffic using PostgreSQL extracts.\n- Used Python3 for data analysis of bike-share trips across the city.\nExperience: Research assistant in the economics department; maintained Excel workbooks.\nNo hands-on experience with regression analysis yet, but planning to learn it.",
+  "expected_skills": [
+   "data analysis",
+   "excel",
+   "python",
+   "sql",
+   "tableau"
+  ],
+  "negated_skills": [
+   "statistics"
+  ],
+  "mentions": [
+   {
+    "skill": "tableau",
+    "form": "literal",
+    "text": "Tableau"
+   },
+   {
+    "skill": "sql",
+    "form": "alias",
+    "text": "PostgreSQL"
+   },
+   {
+    "skill": "python",
+    "form": "alias",
+    "text": "Python3"
+   },
+   {
+    "skill": "data analysis",
+    "form": "literal",
+    "text": "data analysis"
+   },
+   {
+    "skill": "excel",
+    "form": "literal",
+    "text": "Excel"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R016",
+  "domain": "data",
+  "target_subrole": "ml",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 016\nObjective: Seeking an internship in applied artificial intelligence.\nEducation: B.S. Economics, State University, expected 2027. Coursework: Probability, Database Systems, Linear Algebra.\nProjects:\n- Prepared housing records with DataFrames and applied regression analysis before modeling.\n- Used Python3 and sklearn to build trained a classification model that flags late assignments.\nExperience: Research assistant in the economics department; maintained spreadsheets workbooks.\nSkills: JupyterLab, sklearn, machine learning.",
+  "expected_skills": [
+   "excel",
+   "jupyter",
+   "machine learning",
+   "pandas",
+   "python",
+   "scikit-learn",
+   "statistics"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "pandas",
+    "form": "alias",
+    "text": "DataFrames"
+   },
+   {
+    "skill": "statistics",
+    "form": "alias",
+    "text": "regression analysis"
+   },
+   {
+    "skill": "python",
+    "form": "alias",
+    "text": "Python3"
+   },
+   {
+    "skill": "scikit-learn",
+    "form": "alias",
+    "text": "sklearn"
+   },
+   {
+    "skill": "machine learning",
+    "form": "paraphrase",
+    "text": "trained a classification model"
+   },
+   {
+    "skill": "excel",
+    "form": "alias",
+    "text": "spreadsheets"
+   },
+   {
+    "skill": "jupyter",
+    "form": "alias",
+    "text": "JupyterLab"
+   },
+   {
+    "skill": "scikit-learn",
+    "form": "alias",
+    "text": "sklearn"
+   },
+   {
+    "skill": "machine learning",
+    "form": "literal",
+    "text": "machine learning"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R017",
+  "domain": "data",
+  "target_subrole": "analytics",
+  "secondary_domain": null,
+  "split": "test",
+  "text": "Resume 017\nObjective: Looking for an analyst internship turning raw numbers into decisions.\nEducation: B.S. Economics, State University, expected 2027. Coursework: Linear Algebra, Intro to Data Science, Probability.\nProjects:\n- Used spreadsheets and statistics to evaluate a campus recycling pilot.\n- Produced a sales scorecard in PowerBI with Structured query language SQL as the source.\nExperience: Intern at a county office preparing Microsoft Excel summaries.\nSkills: data visualisation, Power BI, R.",
+  "expected_skills": [
+   "data visualization",
+   "excel",
+   "power bi",
+   "r",
+   "sql",
+   "statistics"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "excel",
+    "form": "alias",
+    "text": "spreadsheets"
+   },
+   {
+    "skill": "statistics",
+    "form": "literal",
+    "text": "statistics"
+   },
+   {
+    "skill": "power bi",
+    "form": "alias",
+    "text": "PowerBI"
+   },
+   {
+    "skill": "sql",
+    "form": "alias",
+    "text": "Structured query language SQL"
+   },
+   {
+    "skill": "excel",
+    "form": "alias",
+    "text": "Microsoft Excel"
+   },
+   {
+    "skill": "data visualization",
+    "form": "alias",
+    "text": "data visualisation"
+   },
+   {
+    "skill": "power bi",
+    "form": "literal",
+    "text": "Power BI"
+   },
+   {
+    "skill": "r",
+    "form": "literal",
+    "text": "R"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R018",
+  "domain": "data",
+  "target_subrole": "ml",
+  "secondary_domain": "software",
+  "split": "test",
+  "text": "Resume 018\nObjective: Interested in research or engineering roles that build predictive systems.\nEducation: B.S. Applied Mathematics, State University, expected 2028. Coursework: Linear Algebra, Econometrics, Intro to Data Science.\nProjects:\n- Pulled training records via Structured query language SQL and compared ML against a simple average.\n- Fine-tuned a small text model with PyTorch and tracked experiments in JupyterLab.\n- Connected a weather widget to web service endpoints returning JSON and wrote test cases that check individual modules for edge cases.\nExperience: Intern at a county office preparing Microsoft Excel summaries.\nSkills: machine learning, PyTorch, Python.",
+  "expected_skills": [
+   "excel",
+   "jupyter",
+   "machine learning",
+   "python",
+   "pytorch",
+   "rest api",
+   "sql",
+   "unit testing"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "sql",
+    "form": "alias",
+    "text": "Structured query language SQL"
+   },
+   {
+    "skill": "machine learning",
+    "form": "alias",
+    "text": "ML"
+   },
+   {
+    "skill": "pytorch",
+    "form": "literal",
+    "text": "PyTorch"
+   },
+   {
+    "skill": "jupyter",
+    "form": "alias",
+    "text": "JupyterLab"
+   },
+   {
+    "skill": "rest api",
+    "form": "paraphrase",
+    "text": "web service endpoints returning JSON"
+   },
+   {
+    "skill": "unit testing",
+    "form": "paraphrase",
+    "text": "test cases that check individual modules"
+   },
+   {
+    "skill": "excel",
+    "form": "alias",
+    "text": "Microsoft Excel"
+   },
+   {
+    "skill": "machine learning",
+    "form": "literal",
+    "text": "machine learning"
+   },
+   {
+    "skill": "pytorch",
+    "form": "literal",
+    "text": "PyTorch"
+   },
+   {
+    "skill": "python",
+    "form": "literal",
+    "text": "Python"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R019",
+  "domain": "data",
+  "target_subrole": "analytics",
+  "secondary_domain": null,
+  "split": "test",
+  "text": "Resume 019\nObjective: Looking for an analyst internship turning raw numbers into decisions.\nEducation: B.S. Applied Mathematics, State University, expected 2027. Coursework: Linear Algebra, Database Systems, Probability.\nProjects:\n- Used Excel and significance tests and confidence intervals to evaluate a campus recycling pilot.\n- Built Tableau views and data visualization for a nonprofit's donor report.\nExperience: Intern at a county office preparing spreadsheets summaries.\nSkills: Python3, SQL, regression analysis.\nHave not used data analytics in a project so far.",
+  "expected_skills": [
+   "data visualization",
+   "excel",
+   "python",
+   "sql",
+   "statistics",
+   "tableau"
+  ],
+  "negated_skills": [
+   "data analysis"
+  ],
+  "mentions": [
+   {
+    "skill": "excel",
+    "form": "literal",
+    "text": "Excel"
+   },
+   {
+    "skill": "statistics",
+    "form": "paraphrase",
+    "text": "significance tests and confidence intervals"
+   },
+   {
+    "skill": "tableau",
+    "form": "literal",
+    "text": "Tableau"
+   },
+   {
+    "skill": "data visualization",
+    "form": "literal",
+    "text": "data visualization"
+   },
+   {
+    "skill": "excel",
+    "form": "alias",
+    "text": "spreadsheets"
+   },
+   {
+    "skill": "python",
+    "form": "alias",
+    "text": "Python3"
+   },
+   {
+    "skill": "sql",
+    "form": "literal",
+    "text": "SQL"
+   },
+   {
+    "skill": "statistics",
+    "form": "alias",
+    "text": "regression analysis"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R020",
+  "domain": "data",
+  "target_subrole": "ml",
+  "secondary_domain": null,
+  "split": "test",
+  "text": "Resume 020\nObjective: Interested in research or engineering roles that build predictive systems.\nEducation: B.S. Economics, State University, expected 2027. Coursework: Linear Algebra, Database Systems, Probability.\nProjects:\n- Fine-tuned a small text model with PyTorch and tracked experiments in Jupyter.\n- Merged sensor logs with DataFrames and checked results with statistics.\nExperience: Intern at a county office preparing pivot tables summaries.\nSkills: SQL, DataFrames, PyTorch.",
+  "expected_skills": [
+   "excel",
+   "jupyter",
+   "pandas",
+   "pytorch",
+   "sql",
+   "statistics"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "pytorch",
+    "form": "literal",
+    "text": "PyTorch"
+   },
+   {
+    "skill": "jupyter",
+    "form": "literal",
+    "text": "Jupyter"
+   },
+   {
+    "skill": "pandas",
+    "form": "alias",
+    "text": "DataFrames"
+   },
+   {
+    "skill": "statistics",
+    "form": "literal",
+    "text": "statistics"
+   },
+   {
+    "skill": "excel",
+    "form": "alias",
+    "text": "pivot tables"
+   },
+   {
+    "skill": "sql",
+    "form": "literal",
+    "text": "SQL"
+   },
+   {
+    "skill": "pandas",
+    "form": "alias",
+    "text": "DataFrames"
+   },
+   {
+    "skill": "pytorch",
+    "form": "literal",
+    "text": "PyTorch"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R021",
+  "domain": "cyber",
+  "target_subrole": "soc",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 021\nObjective: Seeking a security operations center internship.\nEducation: B.S. Information Technology, State University, expected 2027. Coursework: Operating Systems, Cryptography, Ethical Hacking.\nProjects:\n- Configured Entra ID users for a mock company and sent events to SIEM.\n- Captured traffic with tshark to explain TCP/IP behavior in a lab report.\nExperience: Help desk technician supporting Active Directory accounts.\nSkills: Entra ID, Wireshark, shell scripting.",
+  "expected_skills": [
+   "active directory",
+   "bash",
+   "networking",
+   "siem",
+   "wireshark"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "active directory",
+    "form": "alias",
+    "text": "Entra ID"
+   },
+   {
+    "skill": "siem",
+    "form": "literal",
+    "text": "SIEM"
+   },
+   {
+    "skill": "wireshark",
+    "form": "alias",
+    "text": "tshark"
+   },
+   {
+    "skill": "networking",
+    "form": "alias",
+    "text": "TCP/IP"
+   },
+   {
+    "skill": "active directory",
+    "form": "literal",
+    "text": "Active Directory"
+   },
+   {
+    "skill": "active directory",
+    "form": "alias",
+    "text": "Entra ID"
+   },
+   {
+    "skill": "wireshark",
+    "form": "literal",
+    "text": "Wireshark"
+   },
+   {
+    "skill": "bash",
+    "form": "alias",
+    "text": "shell scripting"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R022",
+  "domain": "cyber",
+  "target_subrole": "netsec",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 022\nObjective: Seeking an internship in network and infrastructure security.\nEducation: B.S. Cybersecurity, State University, expected 2028. Coursework: Operating Systems, Cryptography, Digital Forensics.\nProjects:\n- Set up firewalls for a lab network and documented subnetting and routing tables choices.\n- Completed ethical hacking exercises against a practice range running Linux.\nExperience: Member of the cyber defense club practicing Linux administration.\nNo hands-on experience with cloud computing yet, but planning to learn it.",
+  "expected_skills": [
+   "firewalls",
+   "linux",
+   "networking",
+   "penetration testing"
+  ],
+  "negated_skills": [
+   "cloud computing"
+  ],
+  "mentions": [
+   {
+    "skill": "firewalls",
+    "form": "literal",
+    "text": "firewalls"
+   },
+   {
+    "skill": "networking",
+    "form": "paraphrase",
+    "text": "subnetting and routing tables"
+   },
+   {
+    "skill": "penetration testing",
+    "form": "paraphrase",
+    "text": "ethical hacking exercises"
+   },
+   {
+    "skill": "linux",
+    "form": "literal",
+    "text": "Linux"
+   },
+   {
+    "skill": "linux",
+    "form": "literal",
+    "text": "Linux"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R023",
+  "domain": "cyber",
+  "target_subrole": "soc",
+  "secondary_domain": "software",
+  "split": "development",
+  "text": "Resume 023\nObjective: Seeking a security operations center internship.\nEducation: B.S. Information Technology, State University, expected 2027. Coursework: Ethical Hacking, Network Security, Digital Forensics.\nProjects:\n- Monitored a home lab with Splunk Enterprise and practiced incident handling playbooks.\n- Configured Entra ID users for a mock company and sent events to security information and event management.\n- Rewrote a course planner in TypeScript and added unit testing for the form logic.\nExperience: Help desk technician supporting Active Directory accounts.",
+  "expected_skills": [
+   "active directory",
+   "incident response",
+   "siem",
+   "splunk",
+   "typescript",
+   "unit testing"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "splunk",
+    "form": "alias",
+    "text": "Splunk Enterprise"
+   },
+   {
+    "skill": "incident response",
+    "form": "alias",
+    "text": "incident handling"
+   },
+   {
+    "skill": "active directory",
+    "form": "alias",
+    "text": "Entra ID"
+   },
+   {
+    "skill": "siem",
+    "form": "alias",
+    "text": "security information and event management"
+   },
+   {
+    "skill": "typescript",
+    "form": "literal",
+    "text": "TypeScript"
+   },
+   {
+    "skill": "unit testing",
+    "form": "literal",
+    "text": "unit testing"
+   },
+   {
+    "skill": "active directory",
+    "form": "literal",
+    "text": "Active Directory"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R024",
+  "domain": "cyber",
+  "target_subrole": "netsec",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 024\nObjective: Seeking an internship in network and infrastructure security.\nEducation: B.S. Cybersecurity, State University, expected 2028. Coursework: Network Security, Cryptography, Operating Systems.\nProjects:\n- Ran Nessus as part of vulnerability management on a virtual lab.\n- Hardened a web server on EC2 and reviewed cloud computing access settings.\nExperience: Help desk technician supporting Active Directory accounts.",
+  "expected_skills": [
+   "active directory",
+   "aws",
+   "cloud computing",
+   "nessus",
+   "vulnerability assessment"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "nessus",
+    "form": "literal",
+    "text": "Nessus"
+   },
+   {
+    "skill": "vulnerability assessment",
+    "form": "alias",
+    "text": "vulnerability management"
+   },
+   {
+    "skill": "aws",
+    "form": "alias",
+    "text": "EC2"
+   },
+   {
+    "skill": "cloud computing",
+    "form": "literal",
+    "text": "cloud computing"
+   },
+   {
+    "skill": "active directory",
+    "form": "literal",
+    "text": "Active Directory"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R025",
+  "domain": "cyber",
+  "target_subrole": "soc",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 025\nObjective: Seeking a security operations center internship.\nEducation: B.S. Information Technology, State University, expected 2027. Coursework: Ethical Hacking, Operating Systems, Digital Forensics.\nProjects:\n- Wrote shell scripting and Python3 scripts to parse login records on UNIX.\n- Configured Active Directory users for a mock company and sent events to SIEM.\nExperience: Member of the cyber defense club practicing Linux administration.\nNo hands-on experience with network protocols yet, but planning to learn it.",
+  "expected_skills": [
+   "active directory",
+   "bash",
+   "linux",
+   "python",
+   "siem"
+  ],
+  "negated_skills": [
+   "networking"
+  ],
+  "mentions": [
+   {
+    "skill": "bash",
+    "form": "alias",
+    "text": "shell scripting"
+   },
+   {
+    "skill": "python",
+    "form": "alias",
+    "text": "Python3"
+   },
+   {
+    "skill": "linux",
+    "form": "alias",
+    "text": "UNIX"
+   },
+   {
+    "skill": "active directory",
+    "form": "literal",
+    "text": "Active Directory"
+   },
+   {
+    "skill": "siem",
+    "form": "literal",
+    "text": "SIEM"
+   },
+   {
+    "skill": "linux",
+    "form": "literal",
+    "text": "Linux"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R026",
+  "domain": "cyber",
+  "target_subrole": "netsec",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 026\nObjective: Seeking an internship in network and infrastructure security.\nEducation: B.S. Information Technology, State University, expected 2027. Coursework: Cryptography, Ethical Hacking, Digital Forensics.\nProjects:\n- Set up firewall for a lab network and documented network protocols choices.\n- Completed pentesting against a practice range running Ubuntu.\nExperience: Help desk technician supporting Microsoft Active Directory accounts.\nSkills: cloud services, Linux, Tenable Nessus.",
+  "expected_skills": [
+   "active directory",
+   "cloud computing",
+   "firewalls",
+   "linux",
+   "nessus",
+   "networking",
+   "penetration testing"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "firewalls",
+    "form": "alias",
+    "text": "firewall"
+   },
+   {
+    "skill": "networking",
+    "form": "alias",
+    "text": "network protocols"
+   },
+   {
+    "skill": "penetration testing",
+    "form": "alias",
+    "text": "pentesting"
+   },
+   {
+    "skill": "linux",
+    "form": "alias",
+    "text": "Ubuntu"
+   },
+   {
+    "skill": "active directory",
+    "form": "alias",
+    "text": "Microsoft Active Directory"
+   },
+   {
+    "skill": "cloud computing",
+    "form": "alias",
+    "text": "cloud services"
+   },
+   {
+    "skill": "linux",
+    "form": "literal",
+    "text": "Linux"
+   },
+   {
+    "skill": "nessus",
+    "form": "alias",
+    "text": "Tenable Nessus"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R027",
+  "domain": "cyber",
+  "target_subrole": "soc",
+  "secondary_domain": null,
+  "split": "test",
+  "text": "Resume 027\nObjective: Looking for a cyber defense internship monitoring threats.\nEducation: B.S. Cybersecurity, State University, expected 2027. Coursework: Ethical Hacking, Operating Systems, Network Security.\nProjects:\n- Built alert searches in Splunk Enterprise and documented investigated suspicious activity and coordinated containment steps for a club exercise.\n- Fed lab events into SIEM and wrote Python to enrich alerts.\nExperience: Student network technician at the residence halls, troubleshooting configured switches, VLANs, and IP addressing.\nSkills: Splunk Enterprise, tshark, networking.",
+  "expected_skills": [
+   "incident response",
+   "networking",
+   "python",
+   "siem",
+   "splunk",
+   "wireshark"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "splunk",
+    "form": "alias",
+    "text": "Splunk Enterprise"
+   },
+   {
+    "skill": "incident response",
+    "form": "paraphrase",
+    "text": "investigated suspicious activity and coordinated containment"
+   },
+   {
+    "skill": "siem",
+    "form": "literal",
+    "text": "SIEM"
+   },
+   {
+    "skill": "python",
+    "form": "literal",
+    "text": "Python"
+   },
+   {
+    "skill": "networking",
+    "form": "paraphrase",
+    "text": "configured switches, VLANs, and IP addressing"
+   },
+   {
+    "skill": "splunk",
+    "form": "alias",
+    "text": "Splunk Enterprise"
+   },
+   {
+    "skill": "wireshark",
+    "form": "alias",
+    "text": "tshark"
+   },
+   {
+    "skill": "networking",
+    "form": "literal",
+    "text": "networking"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R028",
+  "domain": "cyber",
+  "target_subrole": "netsec",
+  "secondary_domain": "software",
+  "split": "test",
+  "text": "Resume 028\nEducation: B.S. Information Technology, State University, expected 2028. Coursework: Digital Forensics, Network Security, Ethical Hacking.\nProjects:\n- Performed Metasploit in a sandbox and reported fixes for configured switches, VLANs, and IP addressing issues.\n- Wrote firewalls for a small office network and validated them with tshark.\n- Converted wireframes from FigJam into a responsive storefront built on HTML5 and JS.\nExperience: Volunteer at a capture-the-flag event writing Bash helpers.\nSkills: pentesting, Linux, AWS.",
+  "expected_skills": [
+   "aws",
+   "bash",
+   "figma",
+   "firewalls",
+   "html",
+   "javascript",
+   "linux",
+   "networking",
+   "penetration testing",
+   "wireshark"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "penetration testing",
+    "form": "alias",
+    "text": "Metasploit"
+   },
+   {
+    "skill": "networking",
+    "form": "paraphrase",
+    "text": "configured switches, VLANs, and IP addressing"
+   },
+   {
+    "skill": "firewalls",
+    "form": "literal",
+    "text": "firewalls"
+   },
+   {
+    "skill": "wireshark",
+    "form": "alias",
+    "text": "tshark"
+   },
+   {
+    "skill": "figma",
+    "form": "alias",
+    "text": "FigJam"
+   },
+   {
+    "skill": "html",
+    "form": "alias",
+    "text": "HTML5"
+   },
+   {
+    "skill": "javascript",
+    "form": "alias",
+    "text": "JS"
+   },
+   {
+    "skill": "bash",
+    "form": "literal",
+    "text": "Bash"
+   },
+   {
+    "skill": "penetration testing",
+    "form": "alias",
+    "text": "pentesting"
+   },
+   {
+    "skill": "linux",
+    "form": "literal",
+    "text": "Linux"
+   },
+   {
+    "skill": "aws",
+    "form": "literal",
+    "text": "AWS"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R029",
+  "domain": "cyber",
+  "target_subrole": "soc",
+  "secondary_domain": null,
+  "split": "test",
+  "text": "Resume 029\nObjective: Looking for a cyber defense internship monitoring threats.\nEducation: B.S. Cybersecurity, State University, expected 2028. Coursework: Operating Systems, Cryptography, Ethical Hacking.\nProjects:\n- Built alert searches in Splunk Enterprise and documented incident response steps for a club exercise.\n- Fed lab events into security event correlation console and wrote Python to enrich alerts.\nExperience: Volunteer at a capture-the-flag event writing shell scripts helpers.\nHave not used Microsoft Active Directory in a project so far.",
+  "expected_skills": [
+   "bash",
+   "incident response",
+   "python",
+   "siem",
+   "splunk"
+  ],
+  "negated_skills": [
+   "active directory"
+  ],
+  "mentions": [
+   {
+    "skill": "splunk",
+    "form": "alias",
+    "text": "Splunk Enterprise"
+   },
+   {
+    "skill": "incident response",
+    "form": "literal",
+    "text": "incident response"
+   },
+   {
+    "skill": "siem",
+    "form": "paraphrase",
+    "text": "security event correlation console"
+   },
+   {
+    "skill": "python",
+    "form": "literal",
+    "text": "Python"
+   },
+   {
+    "skill": "bash",
+    "form": "alias",
+    "text": "shell scripts"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R030",
+  "domain": "cyber",
+  "target_subrole": "netsec",
+  "secondary_domain": null,
+  "split": "test",
+  "text": "Resume 030\nObjective: Interested in offensive security and hardening roles.\nEducation: B.S. Cybersecurity, State University, expected 2028. Coursework: Digital Forensics, Network Security, Cryptography.\nProjects:\n- Locked down storage buckets on EC2 following cloud computing guidance.\n- Wrote access-control rules on the perimeter gateway for a small office network and validated them with tshark.\nExperience: Volunteer at a capture-the-flag event writing Bash helpers.",
+  "expected_skills": [
+   "aws",
+   "bash",
+   "cloud computing",
+   "firewalls",
+   "wireshark"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "aws",
+    "form": "alias",
+    "text": "EC2"
+   },
+   {
+    "skill": "cloud computing",
+    "form": "literal",
+    "text": "cloud computing"
+   },
+   {
+    "skill": "firewalls",
+    "form": "paraphrase",
+    "text": "access-control rules on the perimeter gateway"
+   },
+   {
+    "skill": "wireshark",
+    "form": "alias",
+    "text": "tshark"
+   },
+   {
+    "skill": "bash",
+    "form": "literal",
+    "text": "Bash"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R031",
+  "domain": "business",
+  "target_subrole": "finance",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 031\nObjective: Seeking a corporate finance internship.\nEducation: B.S. Finance, State University, expected 2028. Coursework: Operations Management, Corporate Finance, Quantitative Methods.\nProjects:\n- Pulled transaction history with SQL and built a Microsoft Power BI summary for treasurers.\n- Handled accounting for a campus organization and reported results in slide decks.\nExperience: Treasurer of the marketing club managing Excel records.\nSkills: PowerPoint, budgeting, Visual Basic for Applications.",
+  "expected_skills": [
+   "accounting",
+   "budgeting",
+   "excel",
+   "power bi",
+   "powerpoint",
+   "sql",
+   "vba"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "sql",
+    "form": "literal",
+    "text": "SQL"
+   },
+   {
+    "skill": "power bi",
+    "form": "alias",
+    "text": "Microsoft Power BI"
+   },
+   {
+    "skill": "accounting",
+    "form": "literal",
+    "text": "accounting"
+   },
+   {
+    "skill": "powerpoint",
+    "form": "alias",
+    "text": "slide decks"
+   },
+   {
+    "skill": "excel",
+    "form": "literal",
+    "text": "Excel"
+   },
+   {
+    "skill": "powerpoint",
+    "form": "literal",
+    "text": "PowerPoint"
+   },
+   {
+    "skill": "budgeting",
+    "form": "literal",
+    "text": "budgeting"
+   },
+   {
+    "skill": "vba",
+    "form": "alias",
+    "text": "Visual Basic for Applications"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R032",
+  "domain": "business",
+  "target_subrole": "operations",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 032\nObjective: Seeking a business operations internship.\nEducation: B.S. Supply Chain Management, State University, expected 2027. Coursework: Corporate Finance, Marketing Principles, Operations Management.\nProjects:\n- Conducted competitive analysis for a startup idea and summarized it in slide decks.\n- Ran coordinated timelines and deliverables for a team for a campus food drive and reported progress in pivot tables.\nExperience: Retail shift lead handling slide decks briefings for staff.\nSkills: Tableau, data analysis, market research.\nNo hands-on experience with SQL yet, but planning to learn it.",
+  "expected_skills": [
+   "data analysis",
+   "excel",
+   "market research",
+   "powerpoint",
+   "project management",
+   "tableau"
+  ],
+  "negated_skills": [
+   "sql"
+  ],
+  "mentions": [
+   {
+    "skill": "market research",
+    "form": "alias",
+    "text": "competitive analysis"
+   },
+   {
+    "skill": "powerpoint",
+    "form": "alias",
+    "text": "slide decks"
+   },
+   {
+    "skill": "project management",
+    "form": "paraphrase",
+    "text": "coordinated timelines and deliverables for a team"
+   },
+   {
+    "skill": "excel",
+    "form": "alias",
+    "text": "pivot tables"
+   },
+   {
+    "skill": "powerpoint",
+    "form": "alias",
+    "text": "slide decks"
+   },
+   {
+    "skill": "tableau",
+    "form": "literal",
+    "text": "Tableau"
+   },
+   {
+    "skill": "data analysis",
+    "form": "literal",
+    "text": "data analysis"
+   },
+   {
+    "skill": "market research",
+    "form": "literal",
+    "text": "market research"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R033",
+  "domain": "business",
+  "target_subrole": "finance",
+  "secondary_domain": "data",
+  "split": "development",
+  "text": "Resume 033\nObjective: Seeking a corporate finance internship.\nEducation: B.S. Supply Chain Management, State University, expected 2027. Coursework: Quantitative Methods, Corporate Finance, Managerial Economics.\nProjects:\n- Automated a monthly report with Visual Basic for Applications and helped with budget forecasting.\n- Pulled transaction history with SQL and built a Microsoft Power BI summary for treasurers.\n- Trained an image classifier in PyTorch inside Jupyter for a plant-disease project.\nExperience: Retail shift lead handling PowerPoint briefings for staff.",
+  "expected_skills": [
+   "budgeting",
+   "jupyter",
+   "power bi",
+   "powerpoint",
+   "pytorch",
+   "sql",
+   "vba"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "vba",
+    "form": "alias",
+    "text": "Visual Basic for Applications"
+   },
+   {
+    "skill": "budgeting",
+    "form": "alias",
+    "text": "budget forecasting"
+   },
+   {
+    "skill": "sql",
+    "form": "literal",
+    "text": "SQL"
+   },
+   {
+    "skill": "power bi",
+    "form": "alias",
+    "text": "Microsoft Power BI"
+   },
+   {
+    "skill": "pytorch",
+    "form": "literal",
+    "text": "PyTorch"
+   },
+   {
+    "skill": "jupyter",
+    "form": "literal",
+    "text": "Jupyter"
+   },
+   {
+    "skill": "powerpoint",
+    "form": "literal",
+    "text": "PowerPoint"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R034",
+  "domain": "business",
+  "target_subrole": "operations",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 034\nObjective: Seeking a business operations internship.\nEducation: B.S. Finance, State University, expected 2027. Coursework: Operations Management, Marketing Principles, Corporate Finance.\nProjects:\n- Entered purchase orders in SAP during a part-time job and did data analysis on lead times.\n- Ran Microsoft Project for a campus food drive and reported progress in spreadsheets.\nExperience: Treasurer of the marketing club managing Excel records.\nSkills: Excel, competitive analysis, data analysis.",
+  "expected_skills": [
+   "data analysis",
+   "excel",
+   "market research",
+   "project management",
+   "sap"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "sap",
+    "form": "literal",
+    "text": "SAP"
+   },
+   {
+    "skill": "data analysis",
+    "form": "literal",
+    "text": "data analysis"
+   },
+   {
+    "skill": "project management",
+    "form": "alias",
+    "text": "Microsoft Project"
+   },
+   {
+    "skill": "excel",
+    "form": "alias",
+    "text": "spreadsheets"
+   },
+   {
+    "skill": "excel",
+    "form": "literal",
+    "text": "Excel"
+   },
+   {
+    "skill": "excel",
+    "form": "literal",
+    "text": "Excel"
+   },
+   {
+    "skill": "market research",
+    "form": "alias",
+    "text": "competitive analysis"
+   },
+   {
+    "skill": "data analysis",
+    "form": "literal",
+    "text": "data analysis"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R035",
+  "domain": "business",
+  "target_subrole": "finance",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 035\nEducation: B.S. Supply Chain Management, State University, expected 2028. Coursework: Marketing Principles, Quantitative Methods, Operations Management.\nProjects:\n- Automated a monthly report with VBA and helped with budgeting.\n- Pulled transaction history with SQL and built a Microsoft Power BI summary for treasurers.\nExperience: Treasurer of the marketing club managing Excel records.\nSkills: financial models, budget planning, accounting.\nNo hands-on experience with slide decks yet, but planning to learn it.",
+  "expected_skills": [
+   "accounting",
+   "budgeting",
+   "excel",
+   "financial modeling",
+   "power bi",
+   "sql",
+   "vba"
+  ],
+  "negated_skills": [
+   "powerpoint"
+  ],
+  "mentions": [
+   {
+    "skill": "vba",
+    "form": "literal",
+    "text": "VBA"
+   },
+   {
+    "skill": "budgeting",
+    "form": "literal",
+    "text": "budgeting"
+   },
+   {
+    "skill": "sql",
+    "form": "literal",
+    "text": "SQL"
+   },
+   {
+    "skill": "power bi",
+    "form": "alias",
+    "text": "Microsoft Power BI"
+   },
+   {
+    "skill": "excel",
+    "form": "literal",
+    "text": "Excel"
+   },
+   {
+    "skill": "financial modeling",
+    "form": "alias",
+    "text": "financial models"
+   },
+   {
+    "skill": "budgeting",
+    "form": "alias",
+    "text": "budget planning"
+   },
+   {
+    "skill": "accounting",
+    "form": "literal",
+    "text": "accounting"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R036",
+  "domain": "business",
+  "target_subrole": "operations",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 036\nObjective: Seeking a business operations internship.\nEducation: B.S. Finance, State University, expected 2027. Coursework: Corporate Finance, Managerial Economics, Quantitative Methods.\nProjects:\n- Entered purchase orders in SAP during a part-time job and did analyzed large datasets to find trends on lead times.\n- Used SQL and Tableau to review delivery delays for a local shop.\nExperience: Treasurer of the marketing club managing Excel records.\nSkills: PostgreSQL, SAP, project management.",
+  "expected_skills": [
+   "data analysis",
+   "excel",
+   "project management",
+   "sap",
+   "sql",
+   "tableau"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "sap",
+    "form": "literal",
+    "text": "SAP"
+   },
+   {
+    "skill": "data analysis",
+    "form": "paraphrase",
+    "text": "analyzed large datasets to find trends"
+   },
+   {
+    "skill": "sql",
+    "form": "literal",
+    "text": "SQL"
+   },
+   {
+    "skill": "tableau",
+    "form": "literal",
+    "text": "Tableau"
+   },
+   {
+    "skill": "excel",
+    "form": "literal",
+    "text": "Excel"
+   },
+   {
+    "skill": "sql",
+    "form": "alias",
+    "text": "PostgreSQL"
+   },
+   {
+    "skill": "sap",
+    "form": "literal",
+    "text": "SAP"
+   },
+   {
+    "skill": "project management",
+    "form": "literal",
+    "text": "project management"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R037",
+  "domain": "business",
+  "target_subrole": "finance",
+  "secondary_domain": null,
+  "split": "test",
+  "text": "Resume 037\nEducation: B.S. Supply Chain Management, State University, expected 2027. Coursework: Marketing Principles, Quantitative Methods, Managerial Economics.\nProjects:\n- Built a Power BI report of spending trends sourced from MySQL.\n- Kept the books for a small business using recorded ledger transactions and prepared trial balances and tracked budget planning in Microsoft Excel.\nExperience: Front office assistant tracking invoices in Excel.",
+  "expected_skills": [
+   "accounting",
+   "budgeting",
+   "excel",
+   "power bi",
+   "sql"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "power bi",
+    "form": "literal",
+    "text": "Power BI"
+   },
+   {
+    "skill": "sql",
+    "form": "alias",
+    "text": "MySQL"
+   },
+   {
+    "skill": "accounting",
+    "form": "paraphrase",
+    "text": "recorded ledger transactions and prepared trial balances"
+   },
+   {
+    "skill": "budgeting",
+    "form": "alias",
+    "text": "budget planning"
+   },
+   {
+    "skill": "excel",
+    "form": "alias",
+    "text": "Microsoft Excel"
+   },
+   {
+    "skill": "excel",
+    "form": "literal",
+    "text": "Excel"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R038",
+  "domain": "business",
+  "target_subrole": "operations",
+  "secondary_domain": "data",
+  "split": "test",
+  "text": "Resume 038\nEducation: B.S. Finance, State University, expected 2027. Coursework: Quantitative Methods, Operations Management, Corporate Finance.\nProjects:\n- Performed studied competitor pricing and consumer demand on campus coffee demand for a business class.\n- Used PMP to launch a peer mentoring program and kept a tracker in Microsoft Excel.\n- Built Tableau views and visual summaries of key metrics for a nonprofit's donor report.\nExperience: Campus bookstore associate preparing Microsoft PowerPoint slides for training.\nSkills: project management, Microsoft Excel, SAP.",
+  "expected_skills": [
+   "data visualization",
+   "excel",
+   "market research",
+   "powerpoint",
+   "project management",
+   "sap",
+   "tableau"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "market research",
+    "form": "paraphrase",
+    "text": "studied competitor pricing and consumer demand"
+   },
+   {
+    "skill": "project management",
+    "form": "alias",
+    "text": "PMP"
+   },
+   {
+    "skill": "excel",
+    "form": "alias",
+    "text": "Microsoft Excel"
+   },
+   {
+    "skill": "tableau",
+    "form": "literal",
+    "text": "Tableau"
+   },
+   {
+    "skill": "data visualization",
+    "form": "paraphrase",
+    "text": "visual summaries of key metrics"
+   },
+   {
+    "skill": "powerpoint",
+    "form": "alias",
+    "text": "Microsoft PowerPoint"
+   },
+   {
+    "skill": "project management",
+    "form": "literal",
+    "text": "project management"
+   },
+   {
+    "skill": "excel",
+    "form": "alias",
+    "text": "Microsoft Excel"
+   },
+   {
+    "skill": "sap",
+    "form": "literal",
+    "text": "SAP"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R039",
+  "domain": "business",
+  "target_subrole": "finance",
+  "secondary_domain": null,
+  "split": "test",
+  "text": "Resume 039\nObjective: Looking for an investment or financial planning internship.\nEducation: B.S. Supply Chain Management, State University, expected 2027. Coursework: Managerial Economics, Corporate Finance, Operations Management.\nProjects:\n- Wrote Excel macros to speed up reconciliation for a church office.\n- Built a Power BI report of spending trends sourced from PostgreSQL.\nExperience: Front office assistant tracking invoices in Excel.\nHave not used accounting in a project so far.",
+  "expected_skills": [
+   "excel",
+   "power bi",
+   "sql",
+   "vba"
+  ],
+  "negated_skills": [
+   "accounting"
+  ],
+  "mentions": [
+   {
+    "skill": "vba",
+    "form": "alias",
+    "text": "Excel macros"
+   },
+   {
+    "skill": "power bi",
+    "form": "literal",
+    "text": "Power BI"
+   },
+   {
+    "skill": "sql",
+    "form": "alias",
+    "text": "PostgreSQL"
+   },
+   {
+    "skill": "excel",
+    "form": "literal",
+    "text": "Excel"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R040",
+  "domain": "business",
+  "target_subrole": "operations",
+  "secondary_domain": null,
+  "split": "test",
+  "text": "Resume 040\nEducation: B.S. Finance, State University, expected 2028. Coursework: Operations Management, Marketing Principles, Quantitative Methods.\nProjects:\n- Built a Tableau view of warehouse throughput using SQL.\n- Performed studied competitor pricing and consumer demand on campus coffee demand for a business class.\nExperience: Campus bookstore associate preparing Microsoft PowerPoint slides for training.\nSkills: analyzing data, pivot tables, SAP ERP.",
+  "expected_skills": [
+   "data analysis",
+   "excel",
+   "market research",
+   "powerpoint",
+   "sap",
+   "sql",
+   "tableau"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "tableau",
+    "form": "literal",
+    "text": "Tableau"
+   },
+   {
+    "skill": "sql",
+    "form": "literal",
+    "text": "SQL"
+   },
+   {
+    "skill": "market research",
+    "form": "paraphrase",
+    "text": "studied competitor pricing and consumer demand"
+   },
+   {
+    "skill": "powerpoint",
+    "form": "alias",
+    "text": "Microsoft PowerPoint"
+   },
+   {
+    "skill": "data analysis",
+    "form": "alias",
+    "text": "analyzing data"
+   },
+   {
+    "skill": "excel",
+    "form": "alias",
+    "text": "pivot tables"
+   },
+   {
+    "skill": "sap",
+    "form": "alias",
+    "text": "SAP ERP"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R041",
+  "domain": "mechanical",
+  "target_subrole": "mech_design",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 041\nObjective: Seeking a mechanical design engineering internship.\nEducation: B.S. Mechanical Engineering, State University, expected 2027. Coursework: Manufacturing Processes, Thermodynamics, Machine Design.\nProjects:\n- Prototyped a phone stand with 3-D printing after drafting it in AutoCAD.\n- Modeled a bike rack in Dassault Systemes SolidWorks and produced drawings with geometric dimensioning and tolerancing.\nExperience: Machine shop monitor helping students with Dassault Systemes SolidWorks files.\nSkills: stress analysis, SolidWorks, additive manufacturing.",
+  "expected_skills": [
+   "3d printing",
+   "autocad",
+   "finite element analysis",
+   "gd&t",
+   "solidworks"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "3d printing",
+    "form": "alias",
+    "text": "3-D printing"
+   },
+   {
+    "skill": "autocad",
+    "form": "literal",
+    "text": "AutoCAD"
+   },
+   {
+    "skill": "solidworks",
+    "form": "alias",
+    "text": "Dassault Systemes SolidWorks"
+   },
+   {
+    "skill": "gd&t",
+    "form": "alias",
+    "text": "geometric dimensioning and tolerancing"
+   },
+   {
+    "skill": "solidworks",
+    "form": "alias",
+    "text": "Dassault Systemes SolidWorks"
+   },
+   {
+    "skill": "finite element analysis",
+    "form": "alias",
+    "text": "stress analysis"
+   },
+   {
+    "skill": "solidworks",
+    "form": "literal",
+    "text": "SolidWorks"
+   },
+   {
+    "skill": "3d printing",
+    "form": "alias",
+    "text": "additive manufacturing"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R042",
+  "domain": "mechanical",
+  "target_subrole": "manufacturing",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 042\nEducation: B.S. Mechanical Engineering, State University, expected 2028. Coursework: Fluid Mechanics, Machine Design, Manufacturing Processes.\nProjects:\n- Applied waste reduction and value stream mapping on a student assembly line and tracked results in Minitab.\n- Supported a Six Sigma project to cut scrap on a molding press.\nExperience: Formula racing team member drafting parts in AutoCAD.\nSkills: Minitab, SolidWorks, lean manufacturing.\nNo hands-on experience with PLC yet, but planning to learn it.",
+  "expected_skills": [
+   "autocad",
+   "lean manufacturing",
+   "minitab",
+   "six sigma",
+   "solidworks"
+  ],
+  "negated_skills": [
+   "plc programming"
+  ],
+  "mentions": [
+   {
+    "skill": "lean manufacturing",
+    "form": "paraphrase",
+    "text": "waste reduction and value stream mapping"
+   },
+   {
+    "skill": "minitab",
+    "form": "literal",
+    "text": "Minitab"
+   },
+   {
+    "skill": "six sigma",
+    "form": "literal",
+    "text": "Six Sigma"
+   },
+   {
+    "skill": "autocad",
+    "form": "literal",
+    "text": "AutoCAD"
+   },
+   {
+    "skill": "minitab",
+    "form": "literal",
+    "text": "Minitab"
+   },
+   {
+    "skill": "solidworks",
+    "form": "literal",
+    "text": "SolidWorks"
+   },
+   {
+    "skill": "lean manufacturing",
+    "form": "literal",
+    "text": "lean manufacturing"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R043",
+  "domain": "mechanical",
+  "target_subrole": "mech_design",
+  "secondary_domain": "electrical",
+  "split": "development",
+  "text": "Resume 043\nEducation: B.S. Mechanical Engineering, State University, expected 2028. Coursework: Machine Design, Fluid Mechanics, Statics.\nProjects:\n- Used The MathWorks MATLAB to size springs for a capstone fixture.\n- Modeled a bike rack in Dassault Systemes SolidWorks and produced drawings with geometric dimensioning and tolerancing.\n- Built a test bench in National Instruments LabVIEW that records voltage and current.\nExperience: Formula racing team member drafting parts in Autodesk AutoCAD.\nSkills: The MathWorks MATLAB, ANSYS simulation software, stress analysis.",
+  "expected_skills": [
+   "ansys",
+   "autocad",
+   "finite element analysis",
+   "gd&t",
+   "labview",
+   "matlab",
+   "solidworks"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "matlab",
+    "form": "alias",
+    "text": "The MathWorks MATLAB"
+   },
+   {
+    "skill": "solidworks",
+    "form": "alias",
+    "text": "Dassault Systemes SolidWorks"
+   },
+   {
+    "skill": "gd&t",
+    "form": "alias",
+    "text": "geometric dimensioning and tolerancing"
+   },
+   {
+    "skill": "labview",
+    "form": "alias",
+    "text": "National Instruments LabVIEW"
+   },
+   {
+    "skill": "autocad",
+    "form": "alias",
+    "text": "Autodesk AutoCAD"
+   },
+   {
+    "skill": "matlab",
+    "form": "alias",
+    "text": "The MathWorks MATLAB"
+   },
+   {
+    "skill": "ansys",
+    "form": "alias",
+    "text": "ANSYS simulation software"
+   },
+   {
+    "skill": "finite element analysis",
+    "form": "alias",
+    "text": "stress analysis"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R044",
+  "domain": "mechanical",
+  "target_subrole": "manufacturing",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 044\nEducation: B.S. Mechanical Engineering, State University, expected 2028. Coursework: Machine Design, Thermodynamics, Fluid Mechanics.\nProjects:\n- Programmed a sorting station with PLC in a lab course.\n- Updated plant layouts in AutoCAD and fixtures in SolidWorks.\nExperience: Formula racing team member drafting parts in AutoCAD Mechanical.\nSkills: 3D printing, PLC programming, SolidWorks.",
+  "expected_skills": [
+   "3d printing",
+   "autocad",
+   "plc programming",
+   "solidworks"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "plc programming",
+    "form": "alias",
+    "text": "PLC"
+   },
+   {
+    "skill": "autocad",
+    "form": "literal",
+    "text": "AutoCAD"
+   },
+   {
+    "skill": "solidworks",
+    "form": "literal",
+    "text": "SolidWorks"
+   },
+   {
+    "skill": "autocad",
+    "form": "alias",
+    "text": "AutoCAD Mechanical"
+   },
+   {
+    "skill": "3d printing",
+    "form": "literal",
+    "text": "3D printing"
+   },
+   {
+    "skill": "plc programming",
+    "form": "literal",
+    "text": "PLC programming"
+   },
+   {
+    "skill": "solidworks",
+    "form": "literal",
+    "text": "SolidWorks"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R045",
+  "domain": "mechanical",
+  "target_subrole": "mech_design",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 045\nObjective: Seeking a mechanical design engineering internship.\nEducation: B.S. Mechanical Engineering, State University, expected 2028. Coursework: Thermodynamics, Manufacturing Processes, Machine Design.\nProjects:\n- Prototyped a phone stand with 3-D printing after drafting it in Autodesk AutoCAD.\n- Used The MathWorks MATLAB to size springs for a capstone fixture.\nExperience: Machine shop monitor helping students with SolidWorks files.\nSkills: geometric dimensioning and tolerancing, AutoCAD, 3-D printing.\nNo hands-on experience with Pro/ENGINEER yet, but planning to learn it.",
+  "expected_skills": [
+   "3d printing",
+   "autocad",
+   "gd&t",
+   "matlab",
+   "solidworks"
+  ],
+  "negated_skills": [
+   "creo"
+  ],
+  "mentions": [
+   {
+    "skill": "3d printing",
+    "form": "alias",
+    "text": "3-D printing"
+   },
+   {
+    "skill": "autocad",
+    "form": "alias",
+    "text": "Autodesk AutoCAD"
+   },
+   {
+    "skill": "matlab",
+    "form": "alias",
+    "text": "The MathWorks MATLAB"
+   },
+   {
+    "skill": "solidworks",
+    "form": "literal",
+    "text": "SolidWorks"
+   },
+   {
+    "skill": "gd&t",
+    "form": "alias",
+    "text": "geometric dimensioning and tolerancing"
+   },
+   {
+    "skill": "autocad",
+    "form": "literal",
+    "text": "AutoCAD"
+   },
+   {
+    "skill": "3d printing",
+    "form": "alias",
+    "text": "3-D printing"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R046",
+  "domain": "mechanical",
+  "target_subrole": "manufacturing",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 046\nEducation: B.S. Mechanical Engineering, State University, expected 2027. Coursework: Thermodynamics, Machine Design, Fluid Mechanics.\nProjects:\n- Supported a DMAIC process improvement project to cut scrap on a molding press.\n- Updated plant layouts in AutoCAD Mechanical and fixtures in Dassault Systemes SolidWorks.\nExperience: Formula racing team member drafting parts in AutoCAD.\nSkills: SolidWorks, Minitab, Green Belt.",
+  "expected_skills": [
+   "autocad",
+   "minitab",
+   "six sigma",
+   "solidworks"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "six sigma",
+    "form": "paraphrase",
+    "text": "DMAIC process improvement"
+   },
+   {
+    "skill": "autocad",
+    "form": "alias",
+    "text": "AutoCAD Mechanical"
+   },
+   {
+    "skill": "solidworks",
+    "form": "alias",
+    "text": "Dassault Systemes SolidWorks"
+   },
+   {
+    "skill": "autocad",
+    "form": "literal",
+    "text": "AutoCAD"
+   },
+   {
+    "skill": "solidworks",
+    "form": "literal",
+    "text": "SolidWorks"
+   },
+   {
+    "skill": "minitab",
+    "form": "literal",
+    "text": "Minitab"
+   },
+   {
+    "skill": "six sigma",
+    "form": "alias",
+    "text": "Green Belt"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R047",
+  "domain": "mechanical",
+  "target_subrole": "mech_design",
+  "secondary_domain": null,
+  "split": "test",
+  "text": "Resume 047\nObjective: Looking for a product design internship in mechanical engineering.\nEducation: B.S. Industrial Engineering, State University, expected 2028. Coursework: Statics, Fluid Mechanics, Manufacturing Processes.\nProjects:\n- Built a robot gripper using additive manufacturing.\n- Simulated airflow over a heat sink using ANSYS and post-processed in MATLAB.\nExperience: Engineering tutor for statics using The MathWorks MATLAB.\nSkills: additive manufacturing, stress analysis, The MathWorks MATLAB.",
+  "expected_skills": [
+   "3d printing",
+   "ansys",
+   "finite element analysis",
+   "matlab"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "3d printing",
+    "form": "alias",
+    "text": "additive manufacturing"
+   },
+   {
+    "skill": "ansys",
+    "form": "literal",
+    "text": "ANSYS"
+   },
+   {
+    "skill": "matlab",
+    "form": "literal",
+    "text": "MATLAB"
+   },
+   {
+    "skill": "matlab",
+    "form": "alias",
+    "text": "The MathWorks MATLAB"
+   },
+   {
+    "skill": "3d printing",
+    "form": "alias",
+    "text": "additive manufacturing"
+   },
+   {
+    "skill": "finite element analysis",
+    "form": "alias",
+    "text": "stress analysis"
+   },
+   {
+    "skill": "matlab",
+    "form": "alias",
+    "text": "The MathWorks MATLAB"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R048",
+  "domain": "mechanical",
+  "target_subrole": "manufacturing",
+  "secondary_domain": "electrical",
+  "split": "test",
+  "text": "Resume 048\nObjective: Interested in production and quality engineering roles on the plant floor.\nEducation: B.S. Industrial Engineering, State University, expected 2027. Coursework: Thermodynamics, Manufacturing Processes, Fluid Mechanics.\nProjects:\n- Built a conveyor demo with PLC and parts made by 3-D printing.\n- Led lean manufacturing for a machine shop and used PMP to schedule changes.\n- Wrote programmed industrial controllers for a packaging line for a traffic light trainer and documented the wiring.\nExperience: Makerspace assistant running printed prototype parts on an FDM machine jobs.\nSkills: Dassault Systemes SolidWorks, Six Sigma, lean manufacturing.",
+  "expected_skills": [
+   "3d printing",
+   "lean manufacturing",
+   "plc programming",
+   "project management",
+   "six sigma",
+   "solidworks"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "plc programming",
+    "form": "alias",
+    "text": "PLC"
+   },
+   {
+    "skill": "3d printing",
+    "form": "alias",
+    "text": "3-D printing"
+   },
+   {
+    "skill": "lean manufacturing",
+    "form": "literal",
+    "text": "lean manufacturing"
+   },
+   {
+    "skill": "project management",
+    "form": "alias",
+    "text": "PMP"
+   },
+   {
+    "skill": "plc programming",
+    "form": "paraphrase",
+    "text": "programmed industrial controllers for a packaging line"
+   },
+   {
+    "skill": "3d printing",
+    "form": "paraphrase",
+    "text": "printed prototype parts on an FDM machine"
+   },
+   {
+    "skill": "solidworks",
+    "form": "alias",
+    "text": "Dassault Systemes SolidWorks"
+   },
+   {
+    "skill": "six sigma",
+    "form": "literal",
+    "text": "Six Sigma"
+   },
+   {
+    "skill": "lean manufacturing",
+    "form": "literal",
+    "text": "lean manufacturing"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R049",
+  "domain": "mechanical",
+  "target_subrole": "mech_design",
+  "secondary_domain": null,
+  "split": "test",
+  "text": "Resume 049\nEducation: B.S. Industrial Engineering, State University, expected 2027. Coursework: Fluid Mechanics, Thermodynamics, Manufacturing Processes.\nProjects:\n- Built a robot gripper using 3D printing.\n- Designed a gearbox housing in Pro/ENGINEER and checked it with stress analysis.\nExperience: Engineering tutor for statics using MATLAB.\nHave not used geometric dimensioning and tolerancing in a project so far.",
+  "expected_skills": [
+   "3d printing",
+   "creo",
+   "finite element analysis",
+   "matlab"
+  ],
+  "negated_skills": [
+   "gd&t"
+  ],
+  "mentions": [
+   {
+    "skill": "3d printing",
+    "form": "literal",
+    "text": "3D printing"
+   },
+   {
+    "skill": "creo",
+    "form": "alias",
+    "text": "Pro/ENGINEER"
+   },
+   {
+    "skill": "finite element analysis",
+    "form": "alias",
+    "text": "stress analysis"
+   },
+   {
+    "skill": "matlab",
+    "form": "literal",
+    "text": "MATLAB"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R050",
+  "domain": "mechanical",
+  "target_subrole": "manufacturing",
+  "secondary_domain": null,
+  "split": "test",
+  "text": "Resume 050\nObjective: Interested in production and quality engineering roles on the plant floor.\nEducation: B.S. Mechanical Engineering, State University, expected 2028. Coursework: Thermodynamics, Fluid Mechanics, Manufacturing Processes.\nProjects:\n- Built a conveyor demo with programmed industrial controllers for a packaging line and parts made by 3D printing.\n- Led kaizen events to cut cycle time for a machine shop and used led scheduling and milestone tracking to schedule changes.\nExperience: Engineering tutor for statics using MATLAB.\nSkills: Minitab, SolidWorks, project management.",
+  "expected_skills": [
+   "3d printing",
+   "lean manufacturing",
+   "matlab",
+   "minitab",
+   "plc programming",
+   "project management",
+   "solidworks"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "plc programming",
+    "form": "paraphrase",
+    "text": "programmed industrial controllers for a packaging line"
+   },
+   {
+    "skill": "3d printing",
+    "form": "literal",
+    "text": "3D printing"
+   },
+   {
+    "skill": "lean manufacturing",
+    "form": "paraphrase",
+    "text": "kaizen events to cut cycle time"
+   },
+   {
+    "skill": "project management",
+    "form": "paraphrase",
+    "text": "led scheduling and milestone tracking"
+   },
+   {
+    "skill": "matlab",
+    "form": "literal",
+    "text": "MATLAB"
+   },
+   {
+    "skill": "minitab",
+    "form": "literal",
+    "text": "Minitab"
+   },
+   {
+    "skill": "solidworks",
+    "form": "literal",
+    "text": "SolidWorks"
+   },
+   {
+    "skill": "project management",
+    "form": "literal",
+    "text": "project management"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R051",
+  "domain": "electrical",
+  "target_subrole": "embedded",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 051\nEducation: B.S. Computer Engineering, State University, expected 2027. Coursework: Signals and Systems, Digital Logic, Control Systems.\nProjects:\n- Implemented a UART module in Verilog for a digital logic course.\n- Built a motor driver with CPP and documented the circuit analysis.\nExperience: Robotics club member writing ANSI C for sensors.\nSkills: Python3, Verilog, Ubuntu.",
+  "expected_skills": [
+   "c",
+   "c++",
+   "circuit design",
+   "linux",
+   "python",
+   "verilog"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "verilog",
+    "form": "literal",
+    "text": "Verilog"
+   },
+   {
+    "skill": "c++",
+    "form": "alias",
+    "text": "CPP"
+   },
+   {
+    "skill": "circuit design",
+    "form": "alias",
+    "text": "circuit analysis"
+   },
+   {
+    "skill": "c",
+    "form": "alias",
+    "text": "ANSI C"
+   },
+   {
+    "skill": "python",
+    "form": "alias",
+    "text": "Python3"
+   },
+   {
+    "skill": "verilog",
+    "form": "literal",
+    "text": "Verilog"
+   },
+   {
+    "skill": "linux",
+    "form": "alias",
+    "text": "Ubuntu"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R052",
+  "domain": "electrical",
+  "target_subrole": "controls",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 052\nEducation: B.S. Electrical Engineering, State University, expected 2027. Coursework: Computer Architecture, Digital Logic, Electronics I.\nProjects:\n- Built a test bench in NI LabVIEW that records voltage and current.\n- Tuned a motor speed loop in MathWorks Simulink and validated it in The MathWorks MATLAB.\nExperience: Electronics lab assistant maintaining NI LabVIEW stations.\nNo hands-on experience with C yet, but planning to learn it.",
+  "expected_skills": [
+   "labview",
+   "matlab",
+   "simulink"
+  ],
+  "negated_skills": [
+   "c"
+  ],
+  "mentions": [
+   {
+    "skill": "labview",
+    "form": "alias",
+    "text": "NI LabVIEW"
+   },
+   {
+    "skill": "simulink",
+    "form": "alias",
+    "text": "MathWorks Simulink"
+   },
+   {
+    "skill": "matlab",
+    "form": "alias",
+    "text": "The MathWorks MATLAB"
+   },
+   {
+    "skill": "labview",
+    "form": "alias",
+    "text": "NI LabVIEW"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R053",
+  "domain": "electrical",
+  "target_subrole": "embedded",
+  "secondary_domain": "mechanical",
+  "split": "development",
+  "text": "Resume 053\nObjective: Seeking an internship writing software for hardware devices.\nEducation: B.S. Computer Engineering, State University, expected 2027. Coursework: Digital Logic, Control Systems, Signals and Systems.\nProjects:\n- Built a motor driver with CPP and documented the circuit design.\n- Wrote firmware for a sensor board code in ANSI C for a weather station using microcontroller.\n- Supported a DMAIC process improvement project to cut scrap on a molding press.\nExperience: Electronics lab assistant maintaining National Instruments LabVIEW stations.\nSkills: embedded systems, VHDL, UNIX.",
+  "expected_skills": [
+   "c",
+   "c++",
+   "circuit design",
+   "embedded systems",
+   "labview",
+   "linux",
+   "microcontrollers",
+   "six sigma",
+   "verilog"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "c++",
+    "form": "alias",
+    "text": "CPP"
+   },
+   {
+    "skill": "circuit design",
+    "form": "literal",
+    "text": "circuit design"
+   },
+   {
+    "skill": "embedded systems",
+    "form": "paraphrase",
+    "text": "firmware for a sensor board"
+   },
+   {
+    "skill": "c",
+    "form": "alias",
+    "text": "ANSI C"
+   },
+   {
+    "skill": "microcontrollers",
+    "form": "alias",
+    "text": "microcontroller"
+   },
+   {
+    "skill": "six sigma",
+    "form": "paraphrase",
+    "text": "DMAIC process improvement"
+   },
+   {
+    "skill": "labview",
+    "form": "alias",
+    "text": "National Instruments LabVIEW"
+   },
+   {
+    "skill": "embedded systems",
+    "form": "literal",
+    "text": "embedded systems"
+   },
+   {
+    "skill": "verilog",
+    "form": "alias",
+    "text": "VHDL"
+   },
+   {
+    "skill": "linux",
+    "form": "alias",
+    "text": "UNIX"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R054",
+  "domain": "electrical",
+  "target_subrole": "controls",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 054\nObjective: Seeking a controls or power engineering internship.\nEducation: B.S. Computer Engineering, State University, expected 2028. Coursework: Digital Logic, Control Systems, Electronics I.\nProjects:\n- Wrote programmable logic controllers for a mixing tank trainer.\n- Built a test bench in LabVIEW that records voltage and current.\nExperience: Electronics lab assistant maintaining LabVIEW stations.\nSkills: The MathWorks MATLAB, ANSI C, circuit design.",
+  "expected_skills": [
+   "c",
+   "circuit design",
+   "labview",
+   "matlab",
+   "plc programming"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "plc programming",
+    "form": "alias",
+    "text": "programmable logic controllers"
+   },
+   {
+    "skill": "labview",
+    "form": "literal",
+    "text": "LabVIEW"
+   },
+   {
+    "skill": "labview",
+    "form": "literal",
+    "text": "LabVIEW"
+   },
+   {
+    "skill": "matlab",
+    "form": "alias",
+    "text": "The MathWorks MATLAB"
+   },
+   {
+    "skill": "c",
+    "form": "alias",
+    "text": "ANSI C"
+   },
+   {
+    "skill": "circuit design",
+    "form": "literal",
+    "text": "circuit design"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R055",
+  "domain": "electrical",
+  "target_subrole": "embedded",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 055\nObjective: Seeking an internship writing software for hardware devices.\nEducation: B.S. Electrical Engineering, State University, expected 2028. Coursework: Computer Architecture, Signals and Systems, Control Systems.\nProjects:\n- Built a motor driver with C++ and documented the circuit design.\n- Ran sensor fusion in Python on a Linux single-board computer.\nExperience: Electronics lab assistant maintaining National Instruments LabVIEW stations.\nSkills: Python, embedded systems, C++.\nNo hands-on experience with ANSI C yet, but planning to learn it.",
+  "expected_skills": [
+   "c++",
+   "circuit design",
+   "embedded systems",
+   "labview",
+   "linux",
+   "python"
+  ],
+  "negated_skills": [
+   "c"
+  ],
+  "mentions": [
+   {
+    "skill": "c++",
+    "form": "literal",
+    "text": "C++"
+   },
+   {
+    "skill": "circuit design",
+    "form": "literal",
+    "text": "circuit design"
+   },
+   {
+    "skill": "python",
+    "form": "literal",
+    "text": "Python"
+   },
+   {
+    "skill": "linux",
+    "form": "literal",
+    "text": "Linux"
+   },
+   {
+    "skill": "labview",
+    "form": "alias",
+    "text": "National Instruments LabVIEW"
+   },
+   {
+    "skill": "python",
+    "form": "literal",
+    "text": "Python"
+   },
+   {
+    "skill": "embedded systems",
+    "form": "literal",
+    "text": "embedded systems"
+   },
+   {
+    "skill": "c++",
+    "form": "literal",
+    "text": "C++"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R056",
+  "domain": "electrical",
+  "target_subrole": "controls",
+  "secondary_domain": null,
+  "split": "development",
+  "text": "Resume 056\nObjective: Seeking a controls or power engineering internship.\nEducation: B.S. Computer Engineering, State University, expected 2027. Coursework: Control Systems, Signals and Systems, Computer Architecture.\nProjects:\n- Wrote PLC programming for a mixing tank trainer.\n- Completed PCB layout for a solar charge controller and its designed analog amplifier stages.\nExperience: Robotics club member writing C for sensors.\nSkills: LabVIEW, digital signal processing, The MathWorks MATLAB.",
+  "expected_skills": [
+   "c",
+   "circuit design",
+   "labview",
+   "matlab",
+   "pcb design",
+   "plc programming",
+   "signal processing"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "plc programming",
+    "form": "literal",
+    "text": "PLC programming"
+   },
+   {
+    "skill": "pcb design",
+    "form": "alias",
+    "text": "PCB layout"
+   },
+   {
+    "skill": "circuit design",
+    "form": "paraphrase",
+    "text": "designed analog amplifier stages"
+   },
+   {
+    "skill": "c",
+    "form": "literal",
+    "text": "C"
+   },
+   {
+    "skill": "labview",
+    "form": "literal",
+    "text": "LabVIEW"
+   },
+   {
+    "skill": "signal processing",
+    "form": "alias",
+    "text": "digital signal processing"
+   },
+   {
+    "skill": "matlab",
+    "form": "alias",
+    "text": "The MathWorks MATLAB"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R057",
+  "domain": "electrical",
+  "target_subrole": "embedded",
+  "secondary_domain": null,
+  "split": "test",
+  "text": "Resume 057\nObjective: Looking for a computer engineering internship close to the hardware.\nEducation: B.S. Computer Engineering, State University, expected 2027. Coursework: Computer Architecture, Electronics I, Control Systems.\nProjects:\n- Developed embedded systems for a wearable step counter in ANSI C.\n- Completed laid out schematics for a power regulator for a battery monitor and logged readings with Python3.\nExperience: Solar car team member writing CPP for the battery system.",
+  "expected_skills": [
+   "c",
+   "c++",
+   "circuit design",
+   "embedded systems",
+   "python"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "embedded systems",
+    "form": "literal",
+    "text": "embedded systems"
+   },
+   {
+    "skill": "c",
+    "form": "alias",
+    "text": "ANSI C"
+   },
+   {
+    "skill": "circuit design",
+    "form": "paraphrase",
+    "text": "laid out schematics for a power regulator"
+   },
+   {
+    "skill": "python",
+    "form": "alias",
+    "text": "Python3"
+   },
+   {
+    "skill": "c++",
+    "form": "alias",
+    "text": "CPP"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R058",
+  "domain": "electrical",
+  "target_subrole": "controls",
+  "secondary_domain": "mechanical",
+  "split": "test",
+  "text": "Resume 058\nObjective: Interested in automation and test engineering roles.\nEducation: B.S. Electrical Engineering, State University, expected 2027. Coursework: Computer Architecture, Digital Logic, Control Systems.\nProjects:\n- Wrote PLC programming for a traffic light trainer and documented the wiring.\n- Automated a lab measurement with LabVIEW and applied FFT-based filtering to audio.\n- Redrew a work cell in AutoCAD Mechanical to improve operator reach.\nExperience: Teaching assistant for circuits lab using MATLAB.\nSkills: LabVIEW, MathWorks Simulink, programmable logic controllers.",
+  "expected_skills": [
+   "autocad",
+   "labview",
+   "matlab",
+   "plc programming",
+   "signal processing",
+   "simulink"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "plc programming",
+    "form": "literal",
+    "text": "PLC programming"
+   },
+   {
+    "skill": "labview",
+    "form": "literal",
+    "text": "LabVIEW"
+   },
+   {
+    "skill": "signal processing",
+    "form": "paraphrase",
+    "text": "applied FFT-based filtering to audio"
+   },
+   {
+    "skill": "autocad",
+    "form": "alias",
+    "text": "AutoCAD Mechanical"
+   },
+   {
+    "skill": "matlab",
+    "form": "literal",
+    "text": "MATLAB"
+   },
+   {
+    "skill": "labview",
+    "form": "literal",
+    "text": "LabVIEW"
+   },
+   {
+    "skill": "simulink",
+    "form": "alias",
+    "text": "MathWorks Simulink"
+   },
+   {
+    "skill": "plc programming",
+    "form": "alias",
+    "text": "programmable logic controllers"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R059",
+  "domain": "electrical",
+  "target_subrole": "embedded",
+  "secondary_domain": null,
+  "split": "test",
+  "text": "Resume 059\nEducation: B.S. Electrical Engineering, State University, expected 2028. Coursework: Control Systems, Electronics I, Computer Architecture.\nProjects:\n- Synthesized a simple processor in SystemVerilog and verified it on an FPGA.\n- Completed circuit design for a battery monitor and logged readings with Python.\nExperience: Teaching assistant for circuits lab using The MathWorks MATLAB.\nSkills: Verilog, microcontrollers, Linux.\nHave not used embedded systems in a project so far.",
+  "expected_skills": [
+   "circuit design",
+   "linux",
+   "matlab",
+   "microcontrollers",
+   "python",
+   "verilog"
+  ],
+  "negated_skills": [
+   "embedded systems"
+  ],
+  "mentions": [
+   {
+    "skill": "verilog",
+    "form": "alias",
+    "text": "SystemVerilog"
+   },
+   {
+    "skill": "circuit design",
+    "form": "literal",
+    "text": "circuit design"
+   },
+   {
+    "skill": "python",
+    "form": "literal",
+    "text": "Python"
+   },
+   {
+    "skill": "matlab",
+    "form": "alias",
+    "text": "The MathWorks MATLAB"
+   },
+   {
+    "skill": "verilog",
+    "form": "literal",
+    "text": "Verilog"
+   },
+   {
+    "skill": "microcontrollers",
+    "form": "literal",
+    "text": "microcontrollers"
+   },
+   {
+    "skill": "linux",
+    "form": "literal",
+    "text": "Linux"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ },
+ {
+  "id": "R060",
+  "domain": "electrical",
+  "target_subrole": "controls",
+  "secondary_domain": null,
+  "split": "test",
+  "text": "Resume 060\nEducation: B.S. Electrical Engineering, State University, expected 2028. Coursework: Electronics I, Digital Logic, Computer Architecture.\nProjects:\n- Wrote programmable logic controllers for a traffic light trainer and documented the wiring.\n- Modeled a pendulum controller with The MathWorks MATLAB and Simulink.\nExperience: Solar car team member writing CPP for the battery system.",
+  "expected_skills": [
+   "c++",
+   "matlab",
+   "plc programming",
+   "simulink"
+  ],
+  "negated_skills": [],
+  "mentions": [
+   {
+    "skill": "plc programming",
+    "form": "alias",
+    "text": "programmable logic controllers"
+   },
+   {
+    "skill": "matlab",
+    "form": "alias",
+    "text": "The MathWorks MATLAB"
+   },
+   {
+    "skill": "simulink",
+    "form": "literal",
+    "text": "Simulink"
+   },
+   {
+    "skill": "c++",
+    "form": "alias",
+    "text": "CPP"
+   }
+  ],
+  "source": "synthetic resume generated for COMP 365 Team 4; no real person",
+  "label_method": "skills = mentions written by the generator; relevance = fixed target-role rubric"
+ }
 ]

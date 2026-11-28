@@ -1,104 +1,1514 @@
 {
-  "python": [
-    "Python"
+ "python": {
+  "label": "Python",
+  "aliases": [
+   "Python3"
   ],
-  "java": [
-    "Java"
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Python"
   ],
-  "git": [
-    "Git",
-    "version control with Git"
+  "onet_hot_technology_in": [
+   "Business Intelligence Analysts",
+   "Computer Hardware Engineers",
+   "Data Scientists",
+   "Electrical Engineers",
+   "Industrial Engineers",
+   "Information Security Analysts",
+   "Management Analysts",
+   "Mechanical Engineers",
+   "Network and Computer Systems Administrators",
+   "Software Developers",
+   "Web Developers"
   ],
-  "sql": [
-    "SQL",
-    "Structured Query Language"
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "java": {
+  "label": "Java",
+  "aliases": [
+   "Oracle Java"
   ],
-  "javascript": [
-    "JavaScript",
-    "JS"
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Oracle Java"
   ],
-  "html": [
-    "HTML"
+  "onet_hot_technology_in": [
+   "Business Intelligence Analysts",
+   "Computer Hardware Engineers",
+   "Data Scientists",
+   "Information Security Analysts",
+   "Management Analysts",
+   "Network and Computer Systems Administrators",
+   "Software Developers",
+   "Web Developers"
   ],
-  "css": [
-    "CSS"
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "javascript": {
+  "label": "JavaScript",
+  "aliases": [
+   "JS",
+   "ECMAScript"
   ],
-  "testing": [
-    "testing",
-    "quality assurance"
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "JavaScript"
   ],
-  "excel": [
-    "Excel",
-    "Microsoft Excel"
+  "onet_hot_technology_in": [
+   "Business Intelligence Analysts",
+   "Data Scientists",
+   "Information Security Analysts",
+   "Management Analysts",
+   "Network and Computer Systems Administrators",
+   "Software Developers",
+   "Web Developers"
   ],
-  "statistics": [
-    "statistics",
-    "statistical analysis"
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "typescript": {
+  "label": "TypeScript",
+  "aliases": [],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "TypeScript"
   ],
-  "tableau": [
-    "Tableau"
+  "onet_hot_technology_in": [
+   "Software Developers",
+   "Web Developers"
   ],
-  "pandas": [
-    "pandas"
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "react": {
+  "label": "React",
+  "aliases": [
+   "React.js",
+   "ReactJS"
   ],
-  "machine learning": [
-    "machine learning",
-    "ML"
+  "case_sensitive": true,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "React"
   ],
-  "data visualization": [
-    "data visualization",
-    "visual analytics"
+  "onet_hot_technology_in": [
+   "Software Developers",
+   "Web Developers"
   ],
-  "linux": [
-    "Linux"
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "node.js": {
+  "label": "Node.js",
+  "aliases": [
+   "NodeJS",
+   "Express.js"
   ],
-  "networking": [
-    "networking",
-    "computer networks"
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Node.js"
   ],
-  "security": [
-    "security",
-    "information protection"
+  "onet_hot_technology_in": [
+   "Information Security Analysts",
+   "Management Analysts",
+   "Network and Computer Systems Administrators",
+   "Software Developers",
+   "Web Developers"
   ],
-  "wireshark": [
-    "Wireshark"
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "html": {
+  "label": "HTML",
+  "aliases": [
+   "HTML5",
+   "Hypertext markup language HTML"
   ],
-  "incident response": [
-    "incident response",
-    "incident handling"
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Hypertext markup language HTML"
   ],
-  "communication": [
-    "communication",
-    "presentations"
+  "onet_hot_technology_in": [
+   "Business Intelligence Analysts",
+   "Information Security Analysts",
+   "Management Analysts",
+   "Network and Computer Systems Administrators",
+   "Software Developers",
+   "Web Developers"
   ],
-  "project management": [
-    "project management",
-    "project coordination"
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "css": {
+  "label": "CSS",
+  "aliases": [
+   "CSS3",
+   "Sass",
+   "Cascading style sheets CSS"
   ],
-  "accounting": [
-    "accounting",
-    "bookkeeping"
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Cascading style sheets CSS"
   ],
-  "marketing": [
-    "marketing",
-    "market research"
+  "onet_hot_technology_in": [
+   "Management Analysts",
+   "Software Developers",
+   "Web Developers"
   ],
-  "cad": [
-    "CAD",
-    "computer-aided design"
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "sql": {
+  "label": "SQL",
+  "aliases": [
+   "PostgreSQL",
+   "MySQL",
+   "T-SQL",
+   "Structured query language SQL"
   ],
-  "solidworks": [
-    "SolidWorks"
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Structured query language SQL"
   ],
-  "matlab": [
-    "MATLAB"
+  "onet_hot_technology_in": [
+   "Business Intelligence Analysts",
+   "Computer Hardware Engineers",
+   "Data Scientists",
+   "Financial and Investment Analysts",
+   "Industrial Engineers",
+   "Information Security Analysts",
+   "Management Analysts",
+   "Network and Computer Systems Administrators",
+   "Software Developers",
+   "Web Developers"
   ],
-  "manufacturing": [
-    "manufacturing",
-    "production processes"
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "git": {
+  "label": "Git",
+  "aliases": [
+   "version control",
+   "GitHub"
   ],
-  "thermodynamics": [
-    "thermodynamics",
-    "thermal science"
-  ]
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Git",
+   "GitHub"
+  ],
+  "onet_hot_technology_in": [
+   "Business Intelligence Analysts",
+   "Computer Hardware Engineers",
+   "Data Scientists",
+   "Industrial Engineers",
+   "Information Security Analysts",
+   "Management Analysts",
+   "Network and Computer Systems Administrators",
+   "Software Developers",
+   "Web Developers"
+  ],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "rest api": {
+  "label": "REST API",
+  "aliases": [
+   "RESTful",
+   "REST APIs",
+   "web APIs"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": null,
+  "source": "team-curated"
+ },
+ "docker": {
+  "label": "Docker",
+  "aliases": [
+   "containerization"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Docker"
+  ],
+  "onet_hot_technology_in": [
+   "Data Scientists",
+   "Information Security Analysts",
+   "Network and Computer Systems Administrators",
+   "Software Developers",
+   "Web Developers"
+  ],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "aws": {
+  "label": "AWS",
+  "aliases": [
+   "Amazon Web Services",
+   "EC2",
+   "Amazon S3",
+   "Amazon Web Services AWS software"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Amazon Web Services AWS software"
+  ],
+  "onet_hot_technology_in": [
+   "Business Intelligence Analysts",
+   "Data Scientists",
+   "Information Security Analysts",
+   "Management Analysts",
+   "Network and Computer Systems Administrators",
+   "Software Developers",
+   "Web Developers"
+  ],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "linux": {
+  "label": "Linux",
+  "aliases": [
+   "Ubuntu",
+   "Unix",
+   "UNIX"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Linux",
+   "UNIX"
+  ],
+  "onet_hot_technology_in": [
+   "Business Intelligence Analysts",
+   "Computer Hardware Engineers",
+   "Data Scientists",
+   "Electrical Engineers",
+   "Industrial Engineers",
+   "Information Security Analysts",
+   "Management Analysts",
+   "Network and Computer Systems Administrators",
+   "Software Developers",
+   "Web Developers"
+  ],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "unit testing": {
+  "label": "unit testing",
+  "aliases": [
+   "unit tests",
+   "pytest",
+   "JUnit",
+   "perform software unit testing"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "JUnit"
+  ],
+  "onet_hot_technology_in": [
+   "Industrial Engineers",
+   "Management Analysts",
+   "Software Developers",
+   "Web Developers"
+  ],
+  "esco": {
+   "uri": "http://data.europa.eu/esco/skill/7961413f-61d0-4722-9cd9-20a050a29899",
+   "title": "perform software unit testing",
+   "aliases_added": [
+    "perform software unit testing"
+   ]
+  },
+  "source": "O*NET 30.0"
+ },
+ "object-oriented programming": {
+  "label": "object-oriented programming",
+  "aliases": [
+   "OOP",
+   "object-oriented design",
+   "use object-oriented programming"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": {
+   "uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+   "title": "use object-oriented programming",
+   "aliases_added": [
+    "use object-oriented programming"
+   ]
+  },
+  "source": "ESCO + team"
+ },
+ "figma": {
+  "label": "Figma",
+  "aliases": [
+   "FigJam"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Figma"
+  ],
+  "onet_hot_technology_in": [
+   "Software Developers",
+   "Web Developers"
+  ],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "c": {
+  "label": "C",
+  "aliases": [
+   "ANSI C"
+  ],
+  "case_sensitive": true,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "C"
+  ],
+  "onet_hot_technology_in": [
+   "Business Intelligence Analysts",
+   "Computer Hardware Engineers",
+   "Data Scientists",
+   "Electrical Engineers",
+   "Information Security Analysts",
+   "Management Analysts",
+   "Mechanical Engineers",
+   "Network and Computer Systems Administrators",
+   "Software Developers",
+   "Web Developers"
+  ],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "c++": {
+  "label": "C++",
+  "aliases": [
+   "CPP"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "C++"
+  ],
+  "onet_hot_technology_in": [
+   "Business Intelligence Analysts",
+   "Computer Hardware Engineers",
+   "Data Scientists",
+   "Electrical Engineers",
+   "Industrial Engineers",
+   "Information Security Analysts",
+   "Management Analysts",
+   "Mechanical Engineers",
+   "Network and Computer Systems Administrators",
+   "Software Developers",
+   "Web Developers"
+  ],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "excel": {
+  "label": "Excel",
+  "aliases": [
+   "spreadsheets",
+   "pivot tables",
+   "Microsoft Excel"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Microsoft Excel"
+  ],
+  "onet_hot_technology_in": [
+   "Business Intelligence Analysts",
+   "Computer Hardware Engineers",
+   "Data Scientists",
+   "Electrical Engineers",
+   "Financial and Investment Analysts",
+   "Industrial Engineers",
+   "Information Security Analysts",
+   "Management Analysts",
+   "Mechanical Engineers",
+   "Network and Computer Systems Administrators",
+   "Software Developers",
+   "Web Developers"
+  ],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "tableau": {
+  "label": "Tableau",
+  "aliases": [],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Tableau"
+  ],
+  "onet_hot_technology_in": [
+   "Business Intelligence Analysts",
+   "Data Scientists",
+   "Financial and Investment Analysts",
+   "Information Security Analysts",
+   "Management Analysts",
+   "Network and Computer Systems Administrators",
+   "Software Developers",
+   "Web Developers"
+  ],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "power bi": {
+  "label": "Power BI",
+  "aliases": [
+   "PowerBI",
+   "Microsoft Power BI"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Microsoft Power BI"
+  ],
+  "onet_hot_technology_in": [
+   "Business Intelligence Analysts",
+   "Data Scientists",
+   "Financial and Investment Analysts",
+   "Management Analysts",
+   "Software Developers"
+  ],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "r": {
+  "label": "R",
+  "aliases": [
+   "RStudio",
+   "tidyverse"
+  ],
+  "case_sensitive": true,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "R"
+  ],
+  "onet_hot_technology_in": [
+   "Business Intelligence Analysts",
+   "Data Scientists",
+   "Financial and Investment Analysts",
+   "Industrial Engineers",
+   "Management Analysts",
+   "Mechanical Engineers",
+   "Software Developers",
+   "Web Developers"
+  ],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "statistics": {
+  "label": "statistics",
+  "aliases": [
+   "statistical analysis",
+   "regression analysis",
+   "data analysis",
+   "stats",
+   "use of statistics"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": {
+   "uri": "http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833",
+   "title": "statistics",
+   "aliases_added": [
+    "data analysis",
+    "stats",
+    "use of statistics"
+   ]
+  },
+  "source": "ESCO + team"
+ },
+ "data visualization": {
+  "label": "data visualization",
+  "aliases": [
+   "data viz",
+   "data visualisation",
+   "create data visualisation",
+   "visualise data"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": {
+   "uri": "http://data.europa.eu/esco/skill/c3e36d05-8ae8-447f-bb2b-6f9409f85389",
+   "title": "deliver visual presentation of data",
+   "aliases_added": [
+    "create data visualisation",
+    "visualise data"
+   ]
+  },
+  "source": "ESCO + team"
+ },
+ "data analysis": {
+  "label": "data analysis",
+  "aliases": [
+   "data analytics",
+   "analyzing data",
+   "perform data analysis",
+   "performing data analysis",
+   "analyse data performance",
+   "perform analysis of data",
+   "undertake data analysis",
+   "complete data analysis",
+   "implement data analysis"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": {
+   "uri": "http://data.europa.eu/esco/skill/2b92a5b2-6758-4ee3-9fb4-b6387a55cc8f",
+   "title": "perform data analysis",
+   "aliases_added": [
+    "perform data analysis",
+    "performing data analysis",
+    "analyse data performance",
+    "perform analysis of data",
+    "undertake data analysis",
+    "complete data analysis",
+    "implement data analysis"
+   ]
+  },
+  "source": "ESCO + team"
+ },
+ "machine learning": {
+  "label": "machine learning",
+  "aliases": [
+   "ML",
+   "predictive modeling",
+   "utilise machine learning"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [
+   "ML"
+  ],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": {
+   "uri": "http://data.europa.eu/esco/skill/8369c2d6-c100-4cf6-bd83-9668d8678433",
+   "title": "utilise machine learning",
+   "aliases_added": [
+    "utilise machine learning"
+   ]
+  },
+  "source": "ESCO + team"
+ },
+ "pytorch": {
+  "label": "PyTorch",
+  "aliases": [],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "PyTorch"
+  ],
+  "onet_hot_technology_in": [
+   "Data Scientists",
+   "Software Developers"
+  ],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "scikit-learn": {
+  "label": "scikit-learn",
+  "aliases": [
+   "sklearn"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Scikit-learn"
+  ],
+  "onet_hot_technology_in": [],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "pandas": {
+  "label": "pandas",
+  "aliases": [
+   "DataFrames"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "pandas"
+  ],
+  "onet_hot_technology_in": [],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "jupyter": {
+  "label": "Jupyter",
+  "aliases": [
+   "JupyterLab",
+   "Jupyter Notebook"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Jupyter Notebook"
+  ],
+  "onet_hot_technology_in": [],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "siem": {
+  "label": "SIEM",
+  "aliases": [
+   "security information and event management"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": null,
+  "source": "team-curated"
+ },
+ "splunk": {
+  "label": "Splunk",
+  "aliases": [
+   "Splunk Enterprise"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Splunk Enterprise"
+  ],
+  "onet_hot_technology_in": [
+   "Business Intelligence Analysts",
+   "Data Scientists",
+   "Information Security Analysts",
+   "Management Analysts",
+   "Network and Computer Systems Administrators",
+   "Software Developers",
+   "Web Developers"
+  ],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "incident response": {
+  "label": "incident response",
+  "aliases": [
+   "incident handling"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": null,
+  "source": "team-curated"
+ },
+ "wireshark": {
+  "label": "Wireshark",
+  "aliases": [
+   "tshark"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Wireshark"
+  ],
+  "onet_hot_technology_in": [],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "networking": {
+  "label": "networking",
+  "aliases": [
+   "computer networking",
+   "TCP/IP",
+   "network protocols"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": null,
+  "source": "team-curated"
+ },
+ "bash": {
+  "label": "Bash",
+  "aliases": [
+   "shell scripting",
+   "shell scripts",
+   "Shell script"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Bash",
+   "Shell script"
+  ],
+  "onet_hot_technology_in": [
+   "Business Intelligence Analysts",
+   "Computer Hardware Engineers",
+   "Data Scientists",
+   "Electrical Engineers",
+   "Industrial Engineers",
+   "Information Security Analysts",
+   "Management Analysts",
+   "Mechanical Engineers",
+   "Network and Computer Systems Administrators",
+   "Software Developers",
+   "Web Developers"
+  ],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "active directory": {
+  "label": "Active Directory",
+  "aliases": [
+   "Entra ID",
+   "Microsoft Active Directory"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Microsoft Active Directory"
+  ],
+  "onet_hot_technology_in": [
+   "Information Security Analysts",
+   "Network and Computer Systems Administrators",
+   "Software Developers"
+  ],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "firewalls": {
+  "label": "firewalls",
+  "aliases": [
+   "firewall",
+   "firewall rules",
+   "implement a firewall",
+   "install a firewall",
+   "installing a firewall",
+   "network firewall implementing",
+   "firewall implementing",
+   "implementing a firewall",
+   "implementing network firewall",
+   "implement network firewall"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": {
+   "uri": "http://data.europa.eu/esco/skill/e5b5053e-0ef6-4c4e-a3f2-42f955f4322c",
+   "title": "implement a firewall",
+   "aliases_added": [
+    "implement a firewall",
+    "install a firewall",
+    "installing a firewall",
+    "network firewall implementing",
+    "firewall implementing",
+    "implementing a firewall",
+    "implementing network firewall",
+    "implement network firewall"
+   ]
+  },
+  "source": "ESCO + team"
+ },
+ "vulnerability assessment": {
+  "label": "vulnerability assessment",
+  "aliases": [
+   "vulnerability scanning",
+   "vulnerability management",
+   "perform security vulnerability assessments"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": {
+   "uri": "http://data.europa.eu/esco/skill/f4a85869-1855-45d5-a43c-7ee8cd451996",
+   "title": "perform security vulnerability assessments",
+   "aliases_added": [
+    "perform security vulnerability assessments"
+   ]
+  },
+  "source": "ESCO + team"
+ },
+ "penetration testing": {
+  "label": "penetration testing",
+  "aliases": [
+   "pen testing",
+   "pentesting",
+   "Metasploit"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Metasploit"
+  ],
+  "onet_hot_technology_in": [],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "nessus": {
+  "label": "Nessus",
+  "aliases": [
+   "Tenable Nessus"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Tenable Nessus"
+  ],
+  "onet_hot_technology_in": [],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "cloud computing": {
+  "label": "cloud computing",
+  "aliases": [
+   "cloud platforms",
+   "cloud services",
+   "cloud technologies"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": {
+   "uri": "http://data.europa.eu/esco/skill/bd14968e-e409-45af-b362-3495ed7b10e0",
+   "title": "cloud technologies",
+   "aliases_added": [
+    "cloud technologies"
+   ]
+  },
+  "source": "ESCO + team"
+ },
+ "financial modeling": {
+  "label": "financial modeling",
+  "aliases": [
+   "financial models",
+   "financial modelling"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": null,
+  "source": "team-curated"
+ },
+ "accounting": {
+  "label": "accounting",
+  "aliases": [
+   "bookkeeping",
+   "QuickBooks",
+   "GAAP",
+   "Intuit QuickBooks"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Intuit QuickBooks"
+  ],
+  "onet_hot_technology_in": [
+   "Financial and Investment Analysts"
+  ],
+  "esco": {
+   "uri": "http://data.europa.eu/esco/skill/ecc18804-a466-40d9-98b4-fba5cd67dd4b",
+   "title": "accounting",
+   "aliases_added": []
+  },
+  "source": "O*NET 30.0"
+ },
+ "vba": {
+  "label": "VBA",
+  "aliases": [
+   "Visual Basic for Applications",
+   "Excel macros",
+   "Microsoft Visual Basic for Applications VBA"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Microsoft Visual Basic for Applications VBA"
+  ],
+  "onet_hot_technology_in": [
+   "Business Intelligence Analysts",
+   "Electrical Engineers",
+   "Financial and Investment Analysts",
+   "Industrial Engineers",
+   "Information Security Analysts",
+   "Management Analysts",
+   "Mechanical Engineers",
+   "Network and Computer Systems Administrators",
+   "Software Developers",
+   "Web Developers"
+  ],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "powerpoint": {
+  "label": "PowerPoint",
+  "aliases": [
+   "slide decks",
+   "Microsoft PowerPoint"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Microsoft PowerPoint"
+  ],
+  "onet_hot_technology_in": [
+   "Business Intelligence Analysts",
+   "Computer Hardware Engineers",
+   "Data Scientists",
+   "Electrical Engineers",
+   "Financial and Investment Analysts",
+   "Industrial Engineers",
+   "Information Security Analysts",
+   "Management Analysts",
+   "Mechanical Engineers",
+   "Network and Computer Systems Administrators",
+   "Software Developers"
+  ],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "budgeting": {
+  "label": "budgeting",
+  "aliases": [
+   "budget planning",
+   "budget forecasting",
+   "budgetary principles",
+   "use of budgetary principles",
+   "theory of budgeting principles",
+   "theory of budgetary principles",
+   "principles of budgeting",
+   "theories of budgeting",
+   "scope of budgetary principles",
+   "budgeting principles",
+   "range of budgetary principles"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": {
+   "uri": "http://data.europa.eu/esco/skill/74688c5d-2af1-4f7a-9d1c-00e808eaa1e6",
+   "title": "budgetary principles",
+   "aliases_added": [
+    "budgetary principles",
+    "use of budgetary principles",
+    "theory of budgeting principles",
+    "theory of budgetary principles",
+    "principles of budgeting",
+    "theories of budgeting",
+    "scope of budgetary principles",
+    "budgeting principles",
+    "range of budgetary principles"
+   ]
+  },
+  "source": "ESCO + team"
+ },
+ "project management": {
+  "label": "project management",
+  "aliases": [
+   "project planning",
+   "PMP",
+   "Microsoft Project",
+   "project management activities",
+   "management of projects",
+   "fundamentals of programme management",
+   "managing of programmes",
+   "management of programmes",
+   "principles of programme management",
+   "managing of projects",
+   "fundamentals of project management",
+   "programme management activities",
+   "programme management",
+   "principles of project management"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Microsoft Project"
+  ],
+  "onet_hot_technology_in": [
+   "Business Intelligence Analysts",
+   "Electrical Engineers",
+   "Financial and Investment Analysts",
+   "Industrial Engineers",
+   "Information Security Analysts",
+   "Management Analysts",
+   "Mechanical Engineers",
+   "Network and Computer Systems Administrators",
+   "Software Developers",
+   "Web Developers"
+  ],
+  "esco": {
+   "uri": "http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388",
+   "title": "project management",
+   "aliases_added": [
+    "project management activities",
+    "management of projects",
+    "fundamentals of programme management",
+    "managing of programmes",
+    "management of programmes",
+    "principles of programme management",
+    "managing of projects",
+    "fundamentals of project management",
+    "programme management activities",
+    "programme management",
+    "principles of project management"
+   ]
+  },
+  "source": "O*NET 30.0"
+ },
+ "sap": {
+  "label": "SAP",
+  "aliases": [
+   "SAP ERP",
+   "S/4HANA",
+   "SAP software"
+  ],
+  "case_sensitive": true,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "SAP software"
+  ],
+  "onet_hot_technology_in": [
+   "Business Intelligence Analysts",
+   "Electrical Engineers",
+   "Financial and Investment Analysts",
+   "Industrial Engineers",
+   "Information Security Analysts",
+   "Management Analysts",
+   "Mechanical Engineers",
+   "Network and Computer Systems Administrators",
+   "Software Developers",
+   "Web Developers"
+  ],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "market research": {
+  "label": "market research",
+  "aliases": [
+   "market analysis",
+   "competitive analysis",
+   "market studies"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": {
+   "uri": "http://data.europa.eu/esco/skill/8770350e-746f-4adb-9556-18ca68104be6",
+   "title": "market research",
+   "aliases_added": [
+    "market studies"
+   ]
+  },
+  "source": "ESCO + team"
+ },
+ "solidworks": {
+  "label": "SolidWorks",
+  "aliases": [
+   "Dassault Systemes SolidWorks"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Dassault Systemes SolidWorks"
+  ],
+  "onet_hot_technology_in": [
+   "Electrical Engineers",
+   "Industrial Engineers",
+   "Mechanical Engineers"
+  ],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "autocad": {
+  "label": "AutoCAD",
+  "aliases": [
+   "AutoCAD Mechanical",
+   "Autodesk AutoCAD"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Autodesk AutoCAD"
+  ],
+  "onet_hot_technology_in": [
+   "Computer Hardware Engineers",
+   "Electrical Engineers",
+   "Industrial Engineers",
+   "Mechanical Engineers"
+  ],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "gd&t": {
+  "label": "GD&T",
+  "aliases": [
+   "geometric dimensioning and tolerancing",
+   "interpret GD&T"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": {
+   "uri": "http://data.europa.eu/esco/skill/e3688cae-7a28-4405-88b5-6b87179e0d76",
+   "title": "interpret geometric dimensions and tolerances",
+   "aliases_added": [
+    "interpret GD&T"
+   ]
+  },
+  "source": "ESCO + team"
+ },
+ "finite element analysis": {
+  "label": "finite element analysis",
+  "aliases": [
+   "FEA",
+   "stress analysis"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": null,
+  "source": "team-curated"
+ },
+ "ansys": {
+  "label": "ANSYS",
+  "aliases": [
+   "Ansys Workbench",
+   "ANSYS simulation software",
+   "Ansys Fluent"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "ANSYS simulation software",
+   "Ansys Fluent"
+  ],
+  "onet_hot_technology_in": [],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "matlab": {
+  "label": "MATLAB",
+  "aliases": [
+   "The MathWorks MATLAB"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "The MathWorks MATLAB"
+  ],
+  "onet_hot_technology_in": [
+   "Business Intelligence Analysts",
+   "Computer Hardware Engineers",
+   "Data Scientists",
+   "Electrical Engineers",
+   "Financial and Investment Analysts",
+   "Industrial Engineers",
+   "Information Security Analysts",
+   "Management Analysts",
+   "Mechanical Engineers",
+   "Software Developers",
+   "Web Developers"
+  ],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "3d printing": {
+  "label": "3D printing",
+  "aliases": [
+   "additive manufacturing",
+   "3-D printing"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": null,
+  "source": "team-curated"
+ },
+ "creo": {
+  "label": "Creo",
+  "aliases": [
+   "Pro/ENGINEER",
+   "PTC Creo Parametric"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "PTC Creo Parametric"
+  ],
+  "onet_hot_technology_in": [],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "lean manufacturing": {
+  "label": "lean manufacturing",
+  "aliases": [
+   "lean principles",
+   "5S",
+   "continuous improvement philosophies",
+   "continuous improvement systems",
+   "continuous improvement processes",
+   "continuous improvement strategies",
+   "a continuous improvement philosophy",
+   "continuous improvement policies",
+   "continuous improvement philosophy"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": {
+   "uri": "http://data.europa.eu/esco/skill/0550431f-9c8b-4204-9c45-59bc5feacf06",
+   "title": "continuous improvement philosophies",
+   "aliases_added": [
+    "continuous improvement philosophies",
+    "continuous improvement systems",
+    "continuous improvement processes",
+    "continuous improvement strategies",
+    "a continuous improvement philosophy",
+    "continuous improvement policies",
+    "continuous improvement philosophy"
+   ]
+  },
+  "source": "ESCO + team"
+ },
+ "six sigma": {
+  "label": "Six Sigma",
+  "aliases": [
+   "Green Belt"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": null,
+  "source": "team-curated"
+ },
+ "minitab": {
+  "label": "Minitab",
+  "aliases": [],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Minitab"
+  ],
+  "onet_hot_technology_in": [],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "plc programming": {
+  "label": "PLC programming",
+  "aliases": [
+   "PLC",
+   "PLCs",
+   "programmable logic controllers",
+   "programmable logic controller",
+   "computer control system",
+   "PLC technology",
+   "technology of PLCs"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": {
+   "uri": "http://data.europa.eu/esco/skill/6468e5fb-f3be-4025-87be-4b6556755c61",
+   "title": "programmable logic controller",
+   "aliases_added": [
+    "programmable logic controller",
+    "computer control system",
+    "PLC technology",
+    "technology of PLCs"
+   ]
+  },
+  "source": "ESCO + team"
+ },
+ "embedded systems": {
+  "label": "embedded systems",
+  "aliases": [
+   "firmware development",
+   "embedded software",
+   "embedded systems software architectures"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": {
+   "uri": "http://data.europa.eu/esco/skill/2180bd8c-86de-4889-8165-adac902eee9d",
+   "title": "embedded systems",
+   "aliases_added": [
+    "embedded systems software architectures"
+   ]
+  },
+  "source": "ESCO + team"
+ },
+ "microcontrollers": {
+  "label": "microcontrollers",
+  "aliases": [
+   "microcontroller",
+   "Arduino",
+   "STM32"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": null,
+  "source": "team-curated"
+ },
+ "verilog": {
+  "label": "Verilog",
+  "aliases": [
+   "SystemVerilog",
+   "VHDL"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Verilog"
+  ],
+  "onet_hot_technology_in": [],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "circuit design": {
+  "label": "circuit design",
+  "aliases": [
+   "circuit analysis",
+   "schematic design",
+   "design circuits using CAD",
+   "designing circuits using CAD",
+   "circuit design using CAD",
+   "CAD circuit design"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": {
+   "uri": "http://data.europa.eu/esco/skill/9ba355be-f119-42b6-a7d6-52f6ce2e4a3f",
+   "title": "design circuits using CAD",
+   "aliases_added": [
+    "design circuits using CAD",
+    "designing circuits using CAD",
+    "circuit design using CAD",
+    "CAD circuit design"
+   ]
+  },
+  "source": "ESCO + team"
+ },
+ "pcb design": {
+  "label": "PCB design",
+  "aliases": [
+   "PCB layout",
+   "printed circuit board",
+   "Altium Designer",
+   "KiCad",
+   "design circuit boards",
+   "prepare circuit boards",
+   "create circuit boards",
+   "circuit board design",
+   "develop circuit boards",
+   "draft circuit boards",
+   "plan circuit boards"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "Altium Designer"
+  ],
+  "onet_hot_technology_in": [],
+  "esco": {
+   "uri": "http://data.europa.eu/esco/skill/77bf865e-6360-424f-9d77-ce03918c7dcf",
+   "title": "design circuit boards",
+   "aliases_added": [
+    "design circuit boards",
+    "prepare circuit boards",
+    "create circuit boards",
+    "circuit board design",
+    "develop circuit boards",
+    "draft circuit boards",
+    "plan circuit boards"
+   ]
+  },
+  "source": "O*NET 30.0"
+ },
+ "simulink": {
+  "label": "Simulink",
+  "aliases": [
+   "MathWorks Simulink"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "MathWorks Simulink"
+  ],
+  "onet_hot_technology_in": [],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "labview": {
+  "label": "LabVIEW",
+  "aliases": [
+   "NI LabVIEW",
+   "National Instruments LabVIEW"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [
+   "National Instruments LabVIEW"
+  ],
+  "onet_hot_technology_in": [],
+  "esco": null,
+  "source": "O*NET 30.0"
+ },
+ "signal processing": {
+  "label": "signal processing",
+  "aliases": [
+   "DSP",
+   "digital signal processing"
+  ],
+  "case_sensitive": false,
+  "case_sensitive_aliases": [],
+  "onet_examples": [],
+  "onet_hot_technology_in": [],
+  "esco": {
+   "uri": "http://data.europa.eu/esco/skill/cfa2be0d-96d5-4017-a866-962efb9c5070",
+   "title": "signal processing",
+   "aliases_added": []
+  },
+  "source": "ESCO + team"
+ }
 }

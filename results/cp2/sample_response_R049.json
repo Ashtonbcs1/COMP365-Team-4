@@ -1,0 +1,50 @@
+{
+  "method": "keyword_alias",
+  "rankings": [
+    {
+      "posting_id": "J025",
+      "title": "Mechanical Design Engineering Intern",
+      "score": 0.6666666666666666,
+      "matched_skills": [
+        "3d printing",
+        "creo",
+        "finite element analysis",
+        "matlab"
+      ],
+      "missing_skills": [
+        "gd&t",
+        "solidworks"
+      ]
+    },
+    {
+      "posting_id": "J026",
+      "title": "Product Design Engineering Intern",
+      "score": 0.6666666666666666,
+      "matched_skills": [
+        "3d printing",
+        "creo",
+        "finite element analysis",
+        "matlab"
+      ],
+      "missing_skills": [
+        "ansys",
+        "autocad"
+      ]
+    },
+    {
+      "posting_id": "J027",
+      "title": "CAE Analysis Intern",
+      "score": 0.5,
+      "matched_skills": [
+        "3d printing",
+        "creo",
+        "finite element analysis"
+      ],
+      "missing_skills": [
+        "autocad",
+        "gd&t",
+        "solidworks"
+      ]
+    }
+  ]
+}
