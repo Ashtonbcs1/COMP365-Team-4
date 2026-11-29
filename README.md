@@ -70,7 +70,7 @@ each window to its single closest skill if cosine >= 0.70 (threshold tuned on de
 
 | Method | P@3 | nDCG@3 (95% CI) | Target at rank 1 |
 |---|---|---|---|
-| Keyword, literal (baseline) | 0.92 | 0.86 (0.81-0.91) | 0.83 |
+| Keyword, literal (baseline) | 0.92 | 0.86 (0.81-0.90) | 0.83 |
 | Keyword + aliases + negation | 0.99 | 0.93 (0.88-0.98) | 0.92 |
 | TF-IDF | 0.93 | 0.82 (0.75-0.89) | 0.83 |
 | Sentence-BERT | 0.89 | 0.81 (0.72-0.89) | 0.75 |
