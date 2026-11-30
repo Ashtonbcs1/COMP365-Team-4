@@ -1,8 +1,5 @@
 # Usability study protocol (Pitch Aim 3: at least 10 student testers, mean clarity >= 4/5)
 
-Owner: Ashton Bell (interface and usability), with Samaii Hartley (evaluation).
-Status: ready to run. No sessions have been run yet, so no ratings are reported.
-
 ## Who
 At least 10 NC A&T students from at least 3 majors. Volunteers only. No names, student IDs, or real resumes are stored.
 

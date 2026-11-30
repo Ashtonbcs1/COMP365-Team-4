@@ -1,4 +1,4 @@
-"""Read resume text from .txt, .pdf, or .docx files (or uploaded bytes)."""
+# Read resume text from .txt, .pdf, or .docx files.
 import io
 from pathlib import Path
 

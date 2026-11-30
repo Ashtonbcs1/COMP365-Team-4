@@ -18,7 +18,7 @@ def vocab():
 
 
 def _pattern(term, case):
-    # (?<![\w.]) stops "js" matching inside "Node.js"; single letters also refuse "C++", "C#", "R&D".
+    # (?<![\w.]) stops "js" matching inside "Node.js".
     tail = r"(?![\w+#&])" if len(term) == 1 else r"(?!\w)"
     return re.compile(r"(?<![\w.])" + re.escape(term) + tail, 0 if case else re.I)
 
@@ -35,13 +35,13 @@ def _patterns(mode):
 
 
 def clauses(text):
-    """Split text into clauses on sentence punctuation, semicolons, and line breaks."""
+    # Split text into clauses on sentence punctuation, semicolons, and line breaks.
     parts = re.split(r"(?<=[.!?;:])\s+|\n+", text)
     return [p.strip() for p in parts if p.strip()]
 
 
 def extract_keywords(text, mode="literal", negation=False):
-    """Return {skill: [evidence clause, ...]} using literal labels or labels + aliases."""
+    # Return {skill: [evidence clause, ...]} using literal labels or labels + aliases.
     if mode not in {"literal", "aliases"}:
         raise ValueError("mode must be 'literal' or 'aliases'")
     found = {}
@@ -54,7 +54,7 @@ def extract_keywords(text, mode="literal", negation=False):
     return found
 
 
-# ---------------- semantic (Sentence-BERT) extraction ----------------
+# semantic (Sentence-BERT) extraction
 MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
 
 
@@ -66,7 +66,7 @@ def model(name=MODEL_NAME):
 
 @lru_cache(maxsize=1)
 def _skill_descriptor_matrix():
-    """One embedding per descriptor string (label, aliases, ESCO title); remembers owning skill."""
+    # One embedding per descriptor string (label, aliases, ESCO title); remembers owning skill.
     keys, texts = [], []
     for key, v in vocab().items():
         descs = {v["label"]} | set(v["aliases"])
@@ -81,7 +81,7 @@ def _skill_descriptor_matrix():
 
 
 def windows(text, size=8, stride=4):
-    """Clauses plus overlapping word windows so a short paraphrase inside a long sentence is not diluted."""
+    # Clauses plus overlapping word windows so a short paraphrase inside a long sentence is not diluted.
     out = []
     for cl in clauses(text):
         out.append(cl)
@@ -92,7 +92,7 @@ def windows(text, size=8, stride=4):
 
 
 def mask_keywords(text):
-    """Blank out every alias/label match so the semantic pass only looks at wording keywords missed."""
+    # Blank out every alias/label match so the semantic pass only looks at wording keywords missed.
     for pats in _patterns("aliases").values():
         for p in pats:
             text = p.sub(" ", text)
@@ -123,7 +123,7 @@ def semantic_scores(text, negation=True):
 
 
 def extract_semantic(text, threshold, negation=True):
-    """Alias keywords plus any skill whose best window clears the cosine threshold."""
+    # Alias keywords plus any skill whose best window clears the cosine threshold.
     found = {k: v for k, v in extract_keywords(text, "aliases", negation).items()}
     for key, (s, win) in semantic_scores(text, negation).items():
         if s >= threshold and key not in found:
