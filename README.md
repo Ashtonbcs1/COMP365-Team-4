@@ -32,7 +32,7 @@ The first run downloads two models from Hugging Face (about 90 MB and 440 MB).
 | `scripts/generate_data.py` | Builds 60 resumes, 36 postings, and relevance labels (seed 365) |
 | `scripts/evaluate.py` | Skill P/R/F1 and ranking P@3, nDCG@3, Hit@1, bootstrap CIs, ablation, error list |
 | `scripts/stress_test.py` | Red-team cases: negation, keyword stuffing, off-domain resume, typos, paraphrase-only |
-| `scripts/make_figures.py`, `scripts/screenshot_app.py` | Black-and-white report figure; app screenshot |
+| `scripts/make_figures.py` | Black-and-white report figure; app screenshot |
 | `usability/` | Study protocol and analysis script for the 10-student rating study (not yet run) |
 | `results/cp1`, `results/cp2`, `results/cp3` | Saved outputs at each checkpoint |
 
