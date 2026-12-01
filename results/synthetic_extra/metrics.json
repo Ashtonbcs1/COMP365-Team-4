@@ -1,0 +1,27 @@
+{
+ "dataset": {
+  "test_resumes": 24,
+  "postings": 36
+ },
+ "params": {
+  "semantic_threshold": 0.7,
+  "hybrid_weight": 0.2
+ },
+ "ranking_test": {
+  "hybrid_title": {
+   "p_at_3": 1.0,
+   "ndcg_at_3": 0.886539032452652,
+   "target_hit_at_1": 0.875,
+   "ndcg_at_3_95ci": [
+    0.8401178829085546,
+    0.9300343463798688
+   ],
+   "p_at_3_95ci": [
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "runtime_seconds": 55.2,
+ "note": "Same protocol as results/cp3/metrics.json (scripts/evaluate.py); methods added after Checkpoint 3."
+}

@@ -1,0 +1,580 @@
+{
+ "dataset": {
+  "real_postings": 34,
+  "test_resumes": 24,
+  "postings_per_subrole": {
+   "analytics": 3,
+   "backend": 3,
+   "controls": 3,
+   "embedded": 3,
+   "finance": 3,
+   "frontend": 3,
+   "manufacturing": 3,
+   "mech_design": 3,
+   "ml": 3,
+   "netsec": 3,
+   "operations": 3,
+   "soc": 1
+  },
+  "labels_confirmed": 0,
+  "retrieved": [
+   "2026-12-01"
+  ],
+  "words_raw_median": 748.5,
+  "words_clean_median": 433.0,
+  "postings_with_no_recognized_skills": [
+   "X003",
+   "X004",
+   "X017"
+  ]
+ },
+ "params_from_cp3_development": {
+  "semantic_threshold": 0.7,
+  "hybrid_weight": 0.2
+ },
+ "ranking": {
+  "keyword_literal": {
+   "raw": {
+    "p_at_3": 0.611,
+    "ndcg_at_3": 0.559,
+    "target_hit_at_1": 0.5,
+    "ndcg_at_3_95ci": [
+     0.475,
+     0.649
+    ]
+   },
+   "clean": {
+    "p_at_3": 0.611,
+    "ndcg_at_3": 0.559,
+    "target_hit_at_1": 0.5,
+    "ndcg_at_3_95ci": [
+     0.475,
+     0.649
+    ]
+   }
+  },
+  "keyword_alias": {
+   "raw": {
+    "p_at_3": 0.569,
+    "ndcg_at_3": 0.57,
+    "target_hit_at_1": 0.458,
+    "ndcg_at_3_95ci": [
+     0.469,
+     0.668
+    ]
+   },
+   "clean": {
+    "p_at_3": 0.569,
+    "ndcg_at_3": 0.57,
+    "target_hit_at_1": 0.458,
+    "ndcg_at_3_95ci": [
+     0.469,
+     0.668
+    ]
+   }
+  },
+  "tfidf": {
+   "raw": {
+    "p_at_3": 0.778,
+    "ndcg_at_3": 0.69,
+    "target_hit_at_1": 0.625,
+    "ndcg_at_3_95ci": [
+     0.6,
+     0.777
+    ]
+   },
+   "clean": {
+    "p_at_3": 0.708,
+    "ndcg_at_3": 0.648,
+    "target_hit_at_1": 0.583,
+    "ndcg_at_3_95ci": [
+     0.545,
+     0.75
+    ]
+   }
+  },
+  "sbert": {
+   "raw": {
+    "p_at_3": 0.653,
+    "ndcg_at_3": 0.603,
+    "target_hit_at_1": 0.667,
+    "ndcg_at_3_95ci": [
+     0.513,
+     0.695
+    ]
+   },
+   "clean": {
+    "p_at_3": 0.681,
+    "ndcg_at_3": 0.595,
+    "target_hit_at_1": 0.5,
+    "ndcg_at_3_95ci": [
+     0.491,
+     0.697
+    ]
+   }
+  },
+  "jobbert": {
+   "raw": {
+    "p_at_3": 0.75,
+    "ndcg_at_3": 0.633,
+    "target_hit_at_1": 0.625,
+    "ndcg_at_3_95ci": [
+     0.549,
+     0.719
+    ]
+   },
+   "clean": {
+    "p_at_3": 0.625,
+    "ndcg_at_3": 0.52,
+    "target_hit_at_1": 0.375,
+    "ndcg_at_3_95ci": [
+     0.428,
+     0.606
+    ]
+   }
+  },
+  "hybrid": {
+   "raw": {
+    "p_at_3": 0.639,
+    "ndcg_at_3": 0.619,
+    "target_hit_at_1": 0.542,
+    "ndcg_at_3_95ci": [
+     0.535,
+     0.7
+    ]
+   },
+   "clean": {
+    "p_at_3": 0.694,
+    "ndcg_at_3": 0.659,
+    "target_hit_at_1": 0.583,
+    "ndcg_at_3_95ci": [
+     0.567,
+     0.753
+    ]
+   },
+   "mask": {
+    "p_at_3": 0.625,
+    "ndcg_at_3": 0.63,
+    "target_hit_at_1": 0.583,
+    "ndcg_at_3_95ci": [
+     0.546,
+     0.712
+    ]
+   },
+   "trim": {
+    "p_at_3": 0.694,
+    "ndcg_at_3": 0.665,
+    "target_hit_at_1": 0.583,
+    "ndcg_at_3_95ci": [
+     0.573,
+     0.758
+    ]
+   }
+  },
+  "hybrid_no_semantic_skills": {
+   "raw": {
+    "p_at_3": 0.639,
+    "ndcg_at_3": 0.619,
+    "target_hit_at_1": 0.542,
+    "ndcg_at_3_95ci": [
+     0.535,
+     0.7
+    ]
+   },
+   "clean": {
+    "p_at_3": 0.694,
+    "ndcg_at_3": 0.659,
+    "target_hit_at_1": 0.583,
+    "ndcg_at_3_95ci": [
+     0.567,
+     0.753
+    ]
+   }
+  },
+  "hybrid_title": {
+   "raw": {
+    "p_at_3": 0.944,
+    "ndcg_at_3": 0.777,
+    "target_hit_at_1": 0.792,
+    "ndcg_at_3_95ci": [
+     0.705,
+     0.838
+    ]
+   },
+   "clean": {
+    "p_at_3": 0.972,
+    "ndcg_at_3": 0.79,
+    "target_hit_at_1": 0.708,
+    "ndcg_at_3_95ci": [
+     0.708,
+     0.859
+    ]
+   }
+  }
+ },
+ "paired_bootstrap_ndcg_diff": {
+  "hybrid_clean_minus_hybrid_raw": {
+   "mean": 0.039998962022782365,
+   "ci95": [
+    0.002194376712660262,
+    0.07801170156655218
+   ],
+   "wins": 12,
+   "ties": 9,
+   "losses": 3
+  },
+  "hybrid_trim_minus_hybrid_raw": {
+   "mean": 0.045623435706504685,
+   "ci95": [
+    0.006917059441966202,
+    0.08612665908346878
+   ],
+   "wins": 12,
+   "ties": 10,
+   "losses": 2
+  },
+  "hybrid_mask_minus_hybrid_raw": {
+   "mean": 0.011305812867286704,
+   "ci95": [
+    -0.008978926287881566,
+    0.03218950105993018
+   ],
+   "wins": 5,
+   "ties": 18,
+   "losses": 1
+  },
+  "hybrid_minus_keyword_literal_clean": {
+   "mean": 0.09969238487586302,
+   "ci95": [
+    0.0231727525885972,
+    0.17332400372969992
+   ],
+   "wins": 12,
+   "ties": 7,
+   "losses": 5
+  },
+  "hybrid_minus_keyword_alias_clean": {
+   "mean": 0.08967017468463105,
+   "ci95": [
+    0.03840205084424374,
+    0.14805412276710186
+   ],
+   "wins": 13,
+   "ties": 9,
+   "losses": 2
+  },
+  "hybrid_minus_tfidf_clean": {
+   "mean": 0.011429339651842433,
+   "ci95": [
+    -0.08497556627415893,
+    0.11836740995925543
+   ],
+   "wins": 10,
+   "ties": 5,
+   "losses": 9
+  },
+  "hybrid_minus_sbert_clean": {
+   "mean": 0.06398483991782929,
+   "ci95": [
+    -0.03578054064765815,
+    0.15958529720983103
+   ],
+   "wins": 11,
+   "ties": 3,
+   "losses": 10
+  },
+  "hybrid_minus_jobbert_clean": {
+   "mean": 0.1394660392033019,
+   "ci95": [
+    0.04751348699887018,
+    0.22819211013834595
+   ],
+   "wins": 16,
+   "ties": 2,
+   "losses": 6
+  },
+  "hybrid_minus_hybrid_no_semantic_skills_clean": {
+   "mean": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "wins": 0,
+   "ties": 24,
+   "losses": 0
+  },
+  "hybrid_minus_hybrid_title_clean": {
+   "mean": -0.13059904804216685,
+   "ci95": [
+    -0.19448205316910946,
+    -0.06139405085860513
+   ],
+   "wins": 4,
+   "ties": 2,
+   "losses": 18
+  }
+ },
+ "weak_match_calibration": {
+  "hybrid_raw": {
+   "test_resume_top1_min": 0.644,
+   "test_resume_top1_median": 0.734,
+   "test_resume_top1_max": 0.817,
+   "off_domain_top1": 0.325,
+   "test_resumes_below_0.50": 0
+  },
+  "hybrid_clean": {
+   "test_resume_top1_min": 0.685,
+   "test_resume_top1_median": 0.745,
+   "test_resume_top1_max": 0.834,
+   "off_domain_top1": 0.298,
+   "test_resumes_below_0.50": 0
+  },
+  "hybrid_title_raw": {
+   "test_resume_top1_min": 0.572,
+   "test_resume_top1_median": 0.637,
+   "test_resume_top1_max": 0.778,
+   "off_domain_top1": 0.293,
+   "test_resumes_below_0.50": 0
+  },
+  "hybrid_title_clean": {
+   "test_resume_top1_min": 0.592,
+   "test_resume_top1_median": 0.651,
+   "test_resume_top1_max": 0.782,
+   "off_domain_top1": 0.274,
+   "test_resumes_below_0.50": 0
+  }
+ },
+ "sample_plus_mine_pool": {
+  "rank_of_best_target_real_posting": {
+   "median": 3.0,
+   "min": 1,
+   "max": 12,
+   "share_in_top3": 0.542
+  },
+  "note": "3 synthetic target-sub-role postings exist in the pool, so rank 4 means only those beat it."
+ },
+ "posting_skills_clean": {
+  "X001": [
+   "css",
+   "html",
+   "javascript",
+   "react"
+  ],
+  "X002": [
+   "css",
+   "git",
+   "html",
+   "javascript",
+   "linux",
+   "python",
+   "react",
+   "typescript"
+  ],
+  "X003": [],
+  "X004": [],
+  "X005": [
+   "python"
+  ],
+  "X006": [
+   "aws",
+   "c",
+   "c++",
+   "docker",
+   "linux",
+   "networking",
+   "python"
+  ],
+  "X007": [
+   "data analysis",
+   "sql",
+   "statistics"
+  ],
+  "X008": [
+   "data analysis",
+   "excel",
+   "power bi",
+   "sql",
+   "statistics",
+   "tableau"
+  ],
+  "X009": [
+   "python",
+   "sql",
+   "statistics"
+  ],
+  "X010": [
+   "c++",
+   "docker",
+   "git",
+   "linux",
+   "machine learning",
+   "networking",
+   "python",
+   "pytorch",
+   "statistics"
+  ],
+  "X011": [
+   "git",
+   "machine learning",
+   "python",
+   "pytorch"
+  ],
+  "X012": [
+   "aws",
+   "data analysis",
+   "docker",
+   "git",
+   "machine learning",
+   "pandas",
+   "power bi",
+   "python",
+   "pytorch",
+   "rest api",
+   "scikit-learn",
+   "sql",
+   "statistics",
+   "tableau"
+  ],
+  "X013": [
+   "bash",
+   "python",
+   "siem"
+  ],
+  "X014": [
+   "aws",
+   "git",
+   "penetration testing",
+   "python"
+  ],
+  "X015": [
+   "aws"
+  ],
+  "X016": [
+   "c",
+   "c++",
+   "docker",
+   "embedded systems",
+   "git",
+   "java",
+   "javascript",
+   "linux",
+   "python",
+   "rest api",
+   "typescript"
+  ],
+  "X017": [],
+  "X018": [
+   "data visualization",
+   "excel",
+   "sap",
+   "tableau",
+   "vba"
+  ],
+  "X019": [
+   "accounting",
+   "financial modeling",
+   "sql"
+  ],
+  "X020": [
+   "aws",
+   "c++",
+   "docker",
+   "excel",
+   "java",
+   "javascript",
+   "networking",
+   "python",
+   "sql",
+   "tableau"
+  ],
+  "X021": [
+   "excel",
+   "powerpoint",
+   "project management"
+  ],
+  "X022": [
+   "data analysis",
+   "excel",
+   "statistics"
+  ],
+  "X023": [
+   "3d printing",
+   "finite element analysis",
+   "networking",
+   "solidworks"
+  ],
+  "X024": [
+   "solidworks"
+  ],
+  "X025": [
+   "finite element analysis",
+   "gd&t",
+   "matlab",
+   "python"
+  ],
+  "X026": [
+   "c",
+   "networking",
+   "r"
+  ],
+  "X027": [
+   "autocad",
+   "lean manufacturing",
+   "power bi",
+   "python",
+   "sql",
+   "tableau"
+  ],
+  "X028": [
+   "data analysis",
+   "solidworks",
+   "statistics"
+  ],
+  "X029": [
+   "c",
+   "embedded systems",
+   "microcontrollers",
+   "networking"
+  ],
+  "X030": [
+   "c",
+   "c++",
+   "embedded systems",
+   "networking",
+   "python",
+   "signal processing"
+  ],
+  "X031": [
+   "c",
+   "c++",
+   "embedded systems",
+   "linux",
+   "networking",
+   "python"
+  ],
+  "X032": [
+   "embedded systems",
+   "plc programming",
+   "python"
+  ],
+  "X033": [
+   "c",
+   "c++",
+   "data analysis",
+   "git",
+   "matlab",
+   "python",
+   "simulink",
+   "statistics"
+  ],
+  "X034": [
+   "c",
+   "embedded systems",
+   "matlab",
+   "microcontrollers",
+   "simulink"
+  ]
+ },
+ "caveat": "Real postings, synthetic resumes. Relevance comes from the field/sub-role rubric applied to draft posting labels, not from human judgments of each resume-posting pair. Small sample: 34 postings, 1 SOC posting.",
+ "runtime_seconds": 683.6
+}

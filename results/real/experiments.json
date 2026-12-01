@@ -1,0 +1,450 @@
+{
+ "protocol": "Accuracy experiments on the real postings, with tuning and testing kept apart.\n\n  python scripts/experiments_real.py                  # writes results/real/experiments.json (about 10 minutes)\n  python scripts/experiments_real.py --no-objective   # same with every resume's \"Objective:\" line removed\n                                                      # -> results/real/experiments_no_objective.json\n\nProtocol (no test data is used for tuning):\n  * Real postings are split BY COMPANY into two folds, so the same employer's wording never appears on both sides.\n  * Blend weights are tuned on the 36 DEVELOPMENT resumes ranking fold-1 postings, then scored on the 24 TEST\n    resumes ranking fold-2 postings; then the folds swap. Each test resume is scored twice (once per fold),\n    giving 48 nDCG@3 values per variant.\n  * Relevance: the same rubric as everywhere else (scripts/generate_data.py grade()) on data/real/labels.csv.\n  * Posting text is cleaned first (im/postings.py clean_posting), as the app does.",
+ "folds": [
+  [
+   "Figure AI",
+   "Lucid Motors",
+   "Lyft",
+   "Neuralink",
+   "Stripe"
+  ],
+  [
+   "Anduril",
+   "Astranis",
+   "Coinbase",
+   "Pinterest",
+   "Robinhood",
+   "Tanium"
+  ]
+ ],
+ "cross_encoder": "cross-encoder/ms-marco-MiniLM-L6-v2",
+ "objective_line_removed": false,
+ "variants": {
+  "V0 current hybrid (0.2 cov + 0.8 sbert, not re-tuned)": {
+   "features": [
+    "cov",
+    "sbert"
+   ],
+   "weights_per_fold": [
+    [
+     0.2,
+     0.8
+    ],
+    [
+     0.2,
+     0.8
+    ]
+   ],
+   "dev_ndcg3_in_sample": 0.736,
+   "test_ndcg3": 0.705
+  },
+  "A current features, weight re-tuned on real dev fold": {
+   "features": [
+    "cov",
+    "sbert"
+   ],
+   "weights_per_fold": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "dev_ndcg3_in_sample": 0.714,
+   "test_ndcg3": 0.669,
+   "test_minus_V0": {
+    "mean": -0.036,
+    "ci95": [
+     -0.07,
+     -0.008
+    ],
+    "wins": 3,
+    "ties": 39,
+    "losses": 6
+   }
+  },
+  "B requirement-section skills": {
+   "features": [
+    "cov_sec",
+    "sbert"
+   ],
+   "weights_per_fold": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "dev_ndcg3_in_sample": 0.714,
+   "test_ndcg3": 0.671,
+   "test_minus_V0": {
+    "mean": -0.034,
+    "ci95": [
+     -0.071,
+     -0.002
+    ],
+    "wins": 4,
+    "ties": 37,
+    "losses": 7
+   }
+  },
+  "C + requirement-section text similarity": {
+   "features": [
+    "cov_sec",
+    "sbert_sec"
+   ],
+   "weights_per_fold": [
+    [
+     0.3,
+     0.7
+    ],
+    [
+     0.3,
+     0.7
+    ]
+   ],
+   "dev_ndcg3_in_sample": 0.745,
+   "test_ndcg3": 0.695,
+   "test_minus_V0": {
+    "mean": -0.01,
+    "ci95": [
+     -0.06,
+     0.037
+    ],
+    "wins": 16,
+    "ties": 18,
+    "losses": 14
+   }
+  },
+  "D clause max-sim instead of mean": {
+   "features": [
+    "cov_sec",
+    "maxsim"
+   ],
+   "weights_per_fold": [
+    [
+     0.9,
+     0.1
+    ],
+    [
+     0.2,
+     0.8
+    ]
+   ],
+   "dev_ndcg3_in_sample": 0.71,
+   "test_ndcg3": 0.642,
+   "test_minus_V0": {
+    "mean": -0.062,
+    "ci95": [
+     -0.129,
+     0.005
+    ],
+    "wins": 17,
+    "ties": 10,
+    "losses": 21
+   }
+  },
+  "E D + title (JobBERT)": {
+   "features": [
+    "cov_sec",
+    "maxsim",
+    "title_jb"
+   ],
+   "weights_per_fold": [
+    [
+     0.1,
+     0.1,
+     0.8
+    ],
+    [
+     0.0,
+     0.2,
+     0.8
+    ]
+   ],
+   "dev_ndcg3_in_sample": 0.915,
+   "test_ndcg3": 0.862,
+   "test_minus_V0": {
+    "mean": 0.157,
+    "ci95": [
+     0.089,
+     0.227
+    ],
+    "wins": 35,
+    "ties": 1,
+    "losses": 12
+   }
+  },
+  "F D + title (Sentence-BERT)": {
+   "features": [
+    "cov_sec",
+    "maxsim",
+    "title_sb"
+   ],
+   "weights_per_fold": [
+    [
+     0.3,
+     0.1,
+     0.6
+    ],
+    [
+     0.1,
+     0.2,
+     0.7
+    ]
+   ],
+   "dev_ndcg3_in_sample": 0.892,
+   "test_ndcg3": 0.815,
+   "test_minus_V0": {
+    "mean": 0.111,
+    "ci95": [
+     0.034,
+     0.189
+    ],
+    "wins": 30,
+    "ties": 7,
+    "losses": 11
+   }
+  },
+  "G D + TF-IDF": {
+   "features": [
+    "cov_sec",
+    "maxsim",
+    "tfidf"
+   ],
+   "weights_per_fold": [
+    [
+     0.5,
+     0.0,
+     0.5
+    ],
+    [
+     0.3,
+     0.4,
+     0.3
+    ]
+   ],
+   "dev_ndcg3_in_sample": 0.747,
+   "test_ndcg3": 0.716,
+   "test_minus_V0": {
+    "mean": 0.011,
+    "ci95": [
+     -0.043,
+     0.068
+    ],
+    "wins": 19,
+    "ties": 13,
+    "losses": 16
+   }
+  },
+  "H D + title (JobBERT) + TF-IDF": {
+   "features": [
+    "cov_sec",
+    "maxsim",
+    "title_jb",
+    "tfidf"
+   ],
+   "weights_per_fold": [
+    [
+     0.2,
+     0.0,
+     0.6,
+     0.2
+    ],
+    [
+     0.0,
+     0.2,
+     0.8,
+     0.0
+    ]
+   ],
+   "dev_ndcg3_in_sample": 0.917,
+   "test_ndcg3": 0.847,
+   "test_minus_V0": {
+    "mean": 0.142,
+    "ci95": [
+     0.085,
+     0.206
+    ],
+    "wins": 35,
+    "ties": 2,
+    "losses": 11
+   }
+  },
+  "I cross-encoder alone": {
+   "features": [
+    "ce"
+   ],
+   "weights_per_fold": [
+    [
+     1.0
+    ],
+    [
+     1.0
+    ]
+   ],
+   "dev_ndcg3_in_sample": 0.409,
+   "test_ndcg3": 0.444,
+   "test_minus_V0": {
+    "mean": -0.26,
+    "ci95": [
+     -0.343,
+     -0.176
+    ],
+    "wins": 8,
+    "ties": 2,
+    "losses": 38
+   }
+  },
+  "J H + cross-encoder": {
+   "features": [
+    "cov_sec",
+    "maxsim",
+    "title_jb",
+    "tfidf",
+    "ce"
+   ],
+   "weights_per_fold": [
+    [
+     0.2,
+     0.0,
+     0.6,
+     0.2,
+     0.0
+    ],
+    [
+     0.0,
+     0.2,
+     0.8,
+     0.0,
+     0.0
+    ]
+   ],
+   "dev_ndcg3_in_sample": 0.917,
+   "test_ndcg3": 0.847,
+   "test_minus_V0": {
+    "mean": 0.142,
+    "ci95": [
+     0.085,
+     0.206
+    ],
+    "wins": 35,
+    "ties": 2,
+    "losses": 11
+   }
+  },
+  "K all features": {
+   "features": [
+    "cov_sec",
+    "sbert_sec",
+    "maxsim",
+    "title_jb",
+    "title_sb",
+    "tfidf",
+    "ce"
+   ],
+   "weights_per_fold": [
+    [
+     0.1,
+     0.1,
+     0.1,
+     0.5,
+     0.2,
+     0.0,
+     0.0
+    ],
+    [
+     0.1,
+     0.2,
+     0.0,
+     0.5,
+     0.2,
+     0.0,
+     0.0
+    ]
+   ],
+   "dev_ndcg3_in_sample": 0.93,
+   "test_ndcg3": 0.895,
+   "test_minus_V0": {
+    "mean": 0.19,
+    "ci95": [
+     0.13,
+     0.255
+    ],
+    "wins": 38,
+    "ties": 3,
+    "losses": 7
+   }
+  },
+  "L cov_sec + sbert + title (JobBERT) (raw)": {
+   "features": [
+    "cov_sec",
+    "sbert",
+    "title_jb"
+   ],
+   "weights_per_fold": [
+    [
+     0.1,
+     0.5,
+     0.4
+    ],
+    [
+     0.0,
+     0.2,
+     0.8
+    ]
+   ],
+   "dev_ndcg3_in_sample": 0.921,
+   "test_ndcg3": 0.866,
+   "test_minus_V0": {
+    "mean": 0.162,
+    "ci95": [
+     0.111,
+     0.217
+    ],
+    "wins": 37,
+    "ties": 5,
+    "losses": 6
+   }
+  },
+  "M cov_sec + maxsim + title (JobBERT) (raw)": {
+   "features": [
+    "cov_sec",
+    "maxsim",
+    "title_jb"
+   ],
+   "weights_per_fold": [
+    [
+     0.1,
+     0.2,
+     0.7
+    ],
+    [
+     0.0,
+     0.4,
+     0.6
+    ]
+   ],
+   "dev_ndcg3_in_sample": 0.914,
+   "test_ndcg3": 0.86,
+   "test_minus_V0": {
+    "mean": 0.155,
+    "ci95": [
+     0.096,
+     0.218
+    ],
+    "wins": 34,
+    "ties": 2,
+    "losses": 12
+   }
+  }
+ },
+ "runtime_seconds": 180.4,
+ "caveat": "48 test values (24 synthetic test resumes x 2 folds of ~17 real postings). Picking the best of 12 variants by test score overstates its gain; prefer variants that also lead on dev."
+}

@@ -1,6 +1,6 @@
 """Command-line matcher. Prints the top postings for one resume as JSON.
 
-  python matcher.py --resume-id R049 --method hybrid
+  python matcher.py --resume-id R049 --method hybrid_title
   python matcher.py --resume-file my_resume.pdf --method keyword_alias
 Scores are application guidance, not hiring probabilities.
 """
@@ -11,7 +11,7 @@ from im import rank as R
 from im.io import read_path
 
 ROOT = Path(__file__).resolve().parent
-METHODS = ["keyword_literal", "keyword_alias", "tfidf", "sbert", "jobbert", "hybrid"]
+METHODS = ["keyword_literal", "keyword_alias", "tfidf", "sbert", "jobbert", "hybrid", "hybrid_title"]
 
 
 def tuned_params():
@@ -30,7 +30,7 @@ def main():
     src.add_argument("--resume-id", default="R049")
     src.add_argument("--resume-file", type=Path, help=".txt, .pdf, or .docx you have permission to use")
     ap.add_argument("--postings", type=Path, default=ROOT / "data/postings.json")
-    ap.add_argument("--method", choices=METHODS, default="hybrid")
+    ap.add_argument("--method", choices=METHODS, default="hybrid_title")
     ap.add_argument("--top-k", type=int, default=3)
     a = ap.parse_args()
     postings = json.loads(a.postings.read_text())
