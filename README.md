@@ -3,14 +3,14 @@
 Ranks internship postings for one student resume, explains which skills matched and which are missing,
 and compares six matching methods against the Checkpoint 1 keyword baseline.
 
-> All resumes and postings are synthetic. No real applicant or employer is represented. Scores are
+> All bundled resumes and postings are synthetic. No real applicant or employer is represented. Scores are
 > application guidance, not hiring predictions. Relevance labels come from a fixed rubric, not human raters.
 
 ## Quick start
 
 ```
 pip install -r requirements.txt          # Python 3.10+; tested on 3.13, CPU only
-streamlit run app.py                     # web app: upload/paste a resume, see top matches
+streamlit run app.py                     # web app: add your own postings, upload/paste a resume, see top matches
 python matcher.py --resume-id R008       # command line, hybrid method, JSON output
 python matcher.py --resume-file my_resume.pdf --method keyword_alias
 python -m unittest discover -s tests     # 8 tests
@@ -18,11 +18,17 @@ python scripts/evaluate.py --stage cp3   # reproduces results/cp3/metrics.json (
 ```
 The first run downloads two models from Hugging Face (about 90 MB and 440 MB).
 
+To rank real internships, use **Your own postings (optional)** at the top of the app: paste a job title and the
+full ad (copied from Handshake, LinkedIn, or a company site), or upload one or more .pdf/.docx/.txt posting files
+(the file name becomes the title). Postings need at least 30 words. Each gets an id (P001, P002, ...) and is
+marked "(your posting)" in the results. Choose **Rank against: Sample postings + mine** or **Only my postings**.
+Added postings last for the browser session only and are not saved to disk.
+
 ## What is in the box
 
 | Path | What it does |
 |---|---|
-| `app.py` | Streamlit app: upload .pdf/.docx/.txt, paste text, or pick a sample; top matches; evidence; what to learn next; 1-5 rating form |
+| `app.py` | Streamlit app: paste or upload your own postings (.pdf/.docx/.txt) to rank alongside or instead of the samples; resume by upload (.pdf/.docx/.txt), pasted text, or a sample; top matches; evidence; what to learn next; 1-5 rating form. JSON posting upload is under "Advanced" in the sidebar |
 | `matcher.py` | Command-line ranking for one resume |
 | `im/skills.py` | Skill extraction: literal keywords, aliases, negation filter, Sentence-BERT semantic matching |
 | `im/rank.py` | Six ranking methods (see below) |

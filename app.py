@@ -45,25 +45,125 @@ def save_response(row):
         w.writerow(row)
 
 
+# Student-added postings ("your own postings"), kept across reruns.
+MIN_POSTING_WORDS = 30
+NO_SKILLS_MSG = "We didn't recognize any skills in this posting, so its score will rely on text similarity only."
+ss = st.session_state
+ss.setdefault("my_postings", [])     # [{"id", "title", "text"}]
+ss.setdefault("next_posting_no", 1)  # ids are never reused, so P003 stays P003 after P002 is removed
+ss.setdefault("seen_files", set())   # uploaded file ids already processed
+ss.setdefault("uploader_no", 0)      # bumping it resets the file uploader on "Clear all"
+ss.setdefault("posting_msgs", [])    # (level, text) shown once after an add
+
+
+def add_posting(title, text):
+    """Validate and store one posting. Returns a list of (level, message)."""
+    title, text = title.strip(), text.strip()
+    label = f'"{title}"' if title else "This posting"
+    if not title:
+        return [("error", "Add a job title before adding the posting.")]
+    n = len(text.split())
+    if n < MIN_POSTING_WORDS:
+        return [("error", f"{label} was not added: it has {n} words, and at least {MIN_POSTING_WORDS} are needed. "
+                          "Paste the full ad, including responsibilities and qualifications.")]
+    pid = f"P{ss.next_posting_no:03d}"
+    ss.next_posting_no += 1
+    ss.my_postings.append({"id": pid, "title": title, "text": text})
+    msgs = [("success", f"Added {pid}: {title}")]
+    if not S.extract_keywords(text, "aliases"):
+        msgs.append(("warning", f"{pid}: {NO_SKILLS_MSG}"))
+    return msgs
+
+
+def on_paste_submit():
+    msgs = add_posting(ss.paste_title, ss.paste_text)
+    ss.posting_msgs = msgs
+    if msgs[0][0] == "success":
+        ss.paste_title, ss.paste_text = "", ""
+
+
+def remove_posting(pid):
+    ss.my_postings = [p for p in ss.my_postings if p["id"] != pid]
+    ss.posting_msgs = []
+
+
+def clear_postings():
+    ss.my_postings, ss.posting_msgs, ss.seen_files = [], [], set()
+    ss.next_posting_no = 1
+    ss.uploader_no += 1
+
+
 vocab = S.vocab()
 params = tuned_params()
 resumes = load_json("resumes.json")
 
 st.title("Internship Match Tool")
 st.caption("COMP 365 Team 4. Ranks internship postings for one resume and explains matched and missing skills. "
-           "Scores are application guidance, not hiring predictions. Postings are synthetic examples.")
+           "Scores are application guidance, not hiring predictions. Sample postings are synthetic examples.")
 
 with st.sidebar:
     st.header("Settings")
     method = st.selectbox("Matching method", [m for m in LABELS if m in METHODS or m == "hybrid_no_semantic_skills"],
                           format_func=LABELS.get)
     top_k = st.slider("Postings to show", 1, 10, 3)
-    up_postings = st.file_uploader("Optional: your own postings (.json list with id, title, text)", type=["json"])
     st.markdown(f"Tuned on development resumes: semantic threshold **{params.get('semantic_threshold', 0.62)}**, "
                 f"hybrid weight **{params.get('hybrid_weight', 0.5)}** on skill coverage.")
     st.markdown("Skill list: 71 skills from O\\*NET 30.0 Technology Skills, ESCO, and team curation.")
+    with st.expander("Advanced: upload postings as JSON", expanded=False):
+        up_postings = st.file_uploader("A .json list of postings, each with id, title, and text. "
+                                       "Replaces the sample postings.", type=["json"])
 
-postings = json.loads(up_postings.getvalue()) if up_postings else load_json("postings.json")
+base_postings = json.loads(up_postings.getvalue()) if up_postings else load_json("postings.json")
+
+st.subheader("Your own postings (optional)")
+st.markdown("Add internships you are considering. Copy the full ad from Handshake, LinkedIn, or a company site.")
+paste_col, file_col = st.columns(2)
+with paste_col:
+    with st.form("paste_posting"):
+        st.markdown("**Paste a job posting**")
+        st.text_input("Job title", key="paste_title", placeholder="Data Analyst Intern")
+        st.text_area("Posting text", key="paste_text", height=200,
+                     placeholder="Paste the whole ad: about the role, responsibilities, qualifications...")
+        st.form_submit_button("Add posting", on_click=on_paste_submit)
+with file_col:
+    files = st.file_uploader("Or upload posting files (.pdf, .docx, .txt). The file name becomes the job title.",
+                             type=["pdf", "docx", "txt"], accept_multiple_files=True,
+                             key=f"posting_files_{ss.uploader_no}")
+    new_files = [f for f in files or [] if f.file_id not in ss.seen_files]
+    if new_files:
+        ss.posting_msgs = []
+        for f in new_files:
+            ss.seen_files.add(f.file_id)
+            try:
+                body = read_text(f.getvalue(), f.name)
+            except Exception as e:  # corrupt or scanned file
+                ss.posting_msgs.append(("error", f"Could not read {f.name}: {e}"))
+                continue
+            ss.posting_msgs += add_posting(Path(f.name).stem, body)
+
+for level, msg in ss.posting_msgs:
+    getattr(st, level)(msg)
+
+if ss.my_postings:
+    st.markdown(f"**Your postings ({len(ss.my_postings)})**")
+    for p in ss.my_postings:
+        c1, c2 = st.columns([6, 1])
+        snippet = " ".join(p["text"].split())
+        snippet = snippet[:80] + ("..." if len(snippet) > 80 else "")
+        c1.markdown(f"**{p['id']}: {p['title']}**  \n{snippet}")
+        c2.button("Remove", key=f"rm_{p['id']}", on_click=remove_posting, args=(p["id"],))
+    st.button("Clear all", on_click=clear_postings)
+
+source = st.radio("Rank against:", ["Sample postings + mine", "Only my postings"], horizontal=True)
+my_ids = {p["id"] for p in ss.my_postings}
+if source == "Only my postings":
+    if not ss.my_postings:
+        st.info("You have not added any postings yet. Paste or upload one above, or choose "
+                "\"Sample postings + mine\".")
+        st.stop()
+    postings = list(ss.my_postings)
+else:
+    postings = base_postings + ss.my_postings
 
 st.subheader("1. Add a resume")
 tab_up, tab_paste, tab_sample = st.tabs(["Upload file", "Paste text", "Use a sample"])
@@ -105,7 +205,8 @@ name = lambda k: vocab[k]["label"]  # noqa: E731
 for i, r in enumerate(rows[:top_k], 1):
     with st.container(border=True):
         c1, c2 = st.columns([3, 1])
-        c1.markdown(f"**{i}. {r['title']}** ({r['posting_id']})")
+        mine = " (your posting)" if r["posting_id"] in my_ids else ""
+        c1.markdown(f"**{i}. {r['title']}** ({r['posting_id']}){mine}")
         c2.metric("Match score", f"{r['score']:.2f}")
         if "skill_coverage" in r:
             st.caption(f"Score = {params.get('hybrid_weight', 0.5):.1f} x skill coverage ({r['skill_coverage']:.2f}) + "
