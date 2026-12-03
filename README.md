@@ -198,9 +198,3 @@ synthetic objectives name the target role that the relevance labels are built fr
 * Keyword methods reward keyword stuffing (a list of skill names scores 1.0); the hybrid does not (0.37).
 * Misspellings ("Pyhton") are missed by keywords. Proficiency level is ignored.
 * Usability study (10 testers, clarity >= 4/5) has not been run; the app and protocol are ready.
-
-## Provenance and AI assistance
-Built for COMP 365 (AI-use mode: Green). Code was written with help from Claude (Anthropic), an AI assistant;
-see the team's separate AI assistance disclosure. Libraries: sentence-transformers, PyTorch, scikit-learn,
-NumPy, pypdf, python-docx, Streamlit, Matplotlib. Models: sentence-transformers/all-MiniLM-L6-v2 (Apache 2.0),
-TechWolf/JobBERT-v2 (MIT). References: Reimers and Gurevych (2019) Sentence-BERT; O*NET 30.0; ESCO.
